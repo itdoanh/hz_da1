@@ -238,6 +238,13 @@ function answerCustomer(rawMsg,ctx){
   if(spCodes.length>=2||/so sanh|compare/.test(n)){
     var ca0=compareAnswer(msg); return {text:ca0.text,products:ca0.products,chips:suggestChips()};
   }
+  if(spCodes.length===1){
+    var one=S().getProduct(spCodes[0]);
+    if(one){
+      var detail=currentAnswer(one,msg,n);
+      return {text:detail.text,products:[one],chips:detail.chips||suggestChips()};
+    }
+  }
   if(!currentP&&/con hang|het hang|con bao nhieu|ton kho|cai nay con may|sp\d+.*(con|khong)|con.*sp\d+/.test(n)){
     var sa0=stockAnswer(msg); return {text:sa0.text,products:sa0.products,chips:['Tìm những sản phẩm tốt','Sản phẩm đang giảm giá']};
   }
@@ -258,7 +265,7 @@ function answerCustomer(rawMsg,ctx){
     if(rp0)return {text:'Mình lọc các mẫu '+catName(rp0.dm)+' bán tốt cho bạn:',products:rp0.products,chips:suggestChips()};
   }
   if(/ban la ai|la may tinh|chatbot|co phai nguoi|ai ho tro vay/.test(n)){
-    return {text:'Mình là trợ lý AI siêu nhẹ của Nội thất HZ, chạy ngay trên trình duyệt của bạn — phân tích nhu cầu và dữ liệu 153 sản phẩm để gợi ý đúng, không cần chờ tư vấn viên.',products:[],chips:suggestChips()};
+    return {text:'Mình là trợ lý AI siêu nhẹ của Nội thất HZ, chạy ngay trên trình duyệt của bạn — phân tích nhu cầu và dữ liệu '+S().getProducts().length+' sản phẩm để gợi ý đúng, không cần chờ tư vấn viên.',products:[],chips:suggestChips()};
   }
   if(/hang loi|san pham hong|loi roi|giao sai|giao nham|doi hang bi loi|nhan hang bi tre|giao hang cham/.test(n)){
     return {text:'Mình rất tiếc về trải nghiệm này. Bạn cho HZ mã đơn HZ-… và mô tả lỗi, HZ xử lý đổi trả theo chính sách 7 ngày lỗi nhà sản xuất. Hotline 1900 1234 hỗ trợ trực tiếp nhanh nhất.',products:[],chips:suggestChips()};
@@ -329,7 +336,7 @@ function answerCustomer(rawMsg,ctx){
     var cs=searchProducts(msg,4);
     if(cs.results.length)return {text:'Mình lọc theo màu/chất liệu bạn nhắc:',products:cs.results.map(function(r){return r.product;}),chips:suggestChips()};
   }
-  // Generic retrieval over 153-product corpus
+  // Generic retrieval over the full product corpus
   var sr=searchProducts(msg,4);
   if(sr.results.length){
     var budTxt=sr.budget?(' trong tầm '+sr.budget.label):'';
@@ -406,5 +413,5 @@ function proactive(){
   }
   return null;
 }
-global.HZAI={answerCustomer:answerCustomer,answerAdmin:answerAdmin,proactive:proactive,suggestChips:suggestChips,adminChips:adminChips,intentScores:intentScores,extractBudget:extractBudget,getCurrentProduct:getCurrentProduct,currentChips:currentChips,wantsCurrentProduct:wantsCurrentProduct,version:'hzai-v4-context-153sp'};
+global.HZAI={answerCustomer:answerCustomer,answerAdmin:answerAdmin,proactive:proactive,suggestChips:suggestChips,adminChips:adminChips,intentScores:intentScores,extractBudget:extractBudget,getCurrentProduct:getCurrentProduct,currentChips:currentChips,wantsCurrentProduct:wantsCurrentProduct,version:'hzai-v5-max-128sp'};
 })(window);
