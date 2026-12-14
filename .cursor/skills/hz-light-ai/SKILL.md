@@ -23,3 +23,11 @@ description: AI siêu nhẹ chạy trên trình duyệt cho Nội thất HZ — 
 - `answerCustomer(msg,{currentId})`: detail page truyền `?id=`; `wantsCurrentProduct/currentAnswer` trả giá/tồn/mô tả/chất liệu/màu/kích thước/công dụng/bảo hành/đánh giá/tương tự cho "sản phẩm này", nhớ `lastProduct` trong phiên.
 - `structuredSearch`: lọc cứng loại (cụm 2 từ) → phòng DM → chất liệu → ngân sách, rồi mới xếp vector — câu sofa không còn trả đèn bàn/giường. Corpus thêm intent `current_product` + `structured_room_budget` (`scripts/train-final.py`).
 - FAB SVG chat+sparkle, proactive chỉ badge không auto-open. Menu mega: top:100% + ::before bridge; search toggle chỉ mobile.
+
+## Cập nhật v6 — HZ Brain (lớp suy luận lai, on-device)
+- Module mới `js/hz-brain.js` (`window.HZBrain`) được nạp **trước** `js/hz-ai.js` trên 10 trang + 2 `.dwt`. `HZAI.answerCustomer` gọi Brain trước; nếu Brain trả `null` mới rơi về engine rule/TF-IDF cũ. `answerAdmin` giữ nguyên.
+- Năng lực: parser ràng buộc (loại/phòng/ngân sách/chất liệu/màu/số chỗ), **sofa ngồi ≠ bàn sofa** (hard type fit), xử lý phủ định ("không lấy bàn"), nhớ ngữ cảnh nhiều lượt ("cái đó rẻ hơn"), xếp hạng lai = cosine TF-IDF + độ khớp ràng buộc + tín hiệu thật (LuotBan/LaBanChay/LaNoiBat/TonKho) + cá nhân hoá HZReco, giải thích ngắn các điều kiện đã hiểu.
+- FAQ đa chủ đề: "phí ship và bảo hành thế nào?" trả **cả hai** (`HZ_AI_CORPUS.faq`), không bị intent đơn chặn.
+- Catalog 148 SP thật (thêm 20 sofa ngồi SP129–SP148), `STORE_KEY=hz_store_v5`; seed/corpus/vector index phải đồng bộ (`data/seed.json` → `js/seed-data.js`, `scripts/train-max.py`, `scripts/build-vector-index.py`).
+- Test tối thiểu mới: sofa dưới 20tr chỉ trả sofa ngồi; bàn sofa vẫn trả bàn; "sofa không phải bàn sofa"; "cái đó rẻ hơn" kế thừa ngữ cảnh; ship+bảo hành; chào/cảm ơn/sản phẩm này không bị hiểu nhầm là "bàn".
+- Khi đổi `hz-brain.js` / `hz-ai.js` / corpus: bump `?v=` trên 10 HTML + 2 `.dwt` (hiện v13 cho AI, v14 cho brain).

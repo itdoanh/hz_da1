@@ -272,6 +272,10 @@ function compareAnswer(msg){
   return {text:'Mình so sánh giúp bạn:\n'+lines.join('\n')+'\nNhắn "chọn '+list[0].MaSP+' cho tôi" nếu bạn muốn mình ưu tiên mẫu này nhé.',products:list};
 }
 function answerCustomer(rawMsg,ctx){
+  // HZ Brain (v6) — hybrid reasoning layer: context, constraints, hybrid rank.
+  if(global.HZBrain&&global.HZBrain.answer){
+    try{var brainAns=global.HZBrain.answer(rawMsg,ctx); if(brainAns)return brainAns;}catch(e){}
+  }
   var currentP=getCurrentProduct(ctx);
   var msg=String(rawMsg||'').trim(); var n=norm(msg);
   if(!msg)return {text:'Bạn cứ nhắn nhu cầu nhé — ví dụ: "sofa dưới 20 triệu", "ghế ăn gỗ cho phòng nhỏ", "sản phẩm tốt nhất cho tôi".',products:[],chips:suggestChips()};

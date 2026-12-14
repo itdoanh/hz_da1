@@ -53,3 +53,16 @@ Chạy lại khi đổi catalog: `python scripts/train-ai-corpus.py` rồi `pyth
 - 11 cảnh: intro HZ -> trang chủ -> tìm kiếm vectơ TF-IDF -> chi tiết SP001 -> AI nhận diện sản phẩm đang xem (chips giá/mô tả/chất liệu/còn hàng/tương tự) -> hỏi AI sofa phòng khách dưới 20 triệu (structuredSearch lọc loại+phòng+ngân sách) -> giỏ/mã HZMA10/thanh toán mô phỏng -> Admin admin/hz123 -> Admin AI + biểu đồ Chart.js -> công nghệ nền (localStorage `hz_store_v3`, TF-IDF cosine tự nạp theo hash, HZReco recency decay, Light AI intent+retrieval) -> outro.
 - Đã kiểm frame trích xuất thật: intro zoom, trang chủ mobile, chi tiết SP001, giỏ hàng có SP001 + nút Cập nhật giỏ, Admin dashboard + Admin AI trả đúng doanh thu hôm nay từ HZStats, thẻ công nghệ/outro có zoom. Cảnh tìm kiếm: mở được `.hz-search.is-open` trên mobile và gõ "sofa" nhưng dropdown autocomplete không hiện rõ trong frame quay (trang products dùng bộ lọc riêng) - caption vẫn mô tả đúng cơ chế khi ở trang chủ/search header.
 - Hạn chế trung thực: tổng video ~199s trong khi luồng audio ~183s do khoảng lặng đầu/cuối mỗi đoạn giọng (mỗi seg +0,6s) nên cuối video có vài giây gần lặng; muốn khớp tuyệt đối cần căn silencedetect từng đoạn. Kích thước "220 x 95 x 85 cm" là dòng chung của `js/pages.js`, không phải số đo riêng từng mẫu.
+
+## 10. Nâng cấp v6 — HZ Brain: suy luận lai trên trình duyệt
+`js/hz-brain.js` là lớp "bộ não" mới, chạy trước `js/hz-ai.js` trong `HZAI.answerCustomer` (Admin AI giữ nguyên). Mục tiêu: cùng dữ liệu sản phẩm thật nhưng hiểu sâu hơn, bớt đoán từ khoá đơn lẻ.
+
+**Kiến trúc**
+1. `HZBrain.parse`: bóc tách ràng buộc từ câu tự nhiên — loại sản phẩm, không gian, ngân sách, chất liệu, màu sắc, phủ định ("không lấy bàn trà"); bỏ dấu/đồng nghĩa/teencode.
+2. Bộ nhớ phiên: lưu intent, loại/phòng/ngân sách và danh sách sản phẩm vừa gợi ý. Câu tiếp theo như "cái đó rẻ hơn" kế thừa ngữ cảnh, thu ngân sách còn 80%.
+3. `HZBrain.rank`: điểm = 2.4 × độ khớp loại (sofa ≠ bàn sofa là 0/1 cứng) + 0.9 × khớp phòng + 1.6 × khớp ngân sách + 0.5 × chất liệu + 0.3 × màu + 1.4 × cosine TF-IDF + tín hiệu bán chạy/nổi bật/tồn kho + cá nhân hoá theo danh mục hay xem (`HZReco`).
+4. `HZBrain.answer`: FAQ nhiều chủ đề gộp đủ câu trả lời; mua hàng trả kèm giải thích "Mình hiểu bạn cần …" và chips tiếp theo (so sánh, rẻ hơn, sofa góc).
+
+**Khóa cứng vẫn giữ**: JavaScript ES6+ thuần, localStorage, không API/framework; chỉ đọc dữ liệu thật từ `HZStore`/`HZ_AI_CORPUS`, không bịa giá/tồn. `HZAI` vẫn là API công khai cho chat/Admin/video nên không phá tương thích.
+
+**Kiểm chứng**: 13 câu khách trên Chromium — sofa phòng khách dưới 20 triệu trả 4 sofa ngồi có ảnh thật; bàn sofa vẫn trả bàn; "sofa không phải bàn sofa" trả sofa; "phí ship và bảo hành thế nào?" trả cả 2 nội dung; follow-up "cái đó rẻ hơn" giữ ngữ cảnh giường; chào/cảm ơn/sản phẩm này không bị nhầm thành "bàn". Không có lỗi console.
