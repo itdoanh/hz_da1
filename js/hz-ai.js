@@ -429,6 +429,25 @@ function answerCustomer(rawMsg,ctx){
 function catName(id){var cats=S().getCategories();for(var i=0;i<cats.length;i++)if(cats[i].MaDM===id)return cats[i].TenDM;return id;}
 function suggestChips(){return ['Tìm sản phẩm phù hợp với tôi','Tìm những sản phẩm tốt','Sản phẩm đang giảm giá','Tôi cần sofa cho phòng khách dưới 20 triệu','Phí ship và bảo hành thế nào?'];}
 
+function adminMetricBlocks(k,st,money){
+  var items=[
+    {label:'Doanh thu',value:money(k.revenue)},
+    {label:'Đơn hàng',value:String(k.orders)},
+    {label:'Chờ xử lý',value:String(k.pending)},
+    {label:'AOV',value:money(k.aov)},
+    {label:'SP đang bán',value:String(k.products)},
+    {label:'Tồn kho',value:String(k.stockUnits)}
+  ];
+  var out=[{kind:'metrics',title:'KPI cửa hàng',items:items}];
+  if(st.revenueByDay&&st.revenueByDay.length){
+    out.push({kind:'chart',title:'Doanh thu 7 ngày gần nhất',unit:'₫',series:st.revenueByDay.map(function(d){return {label:String(d.day).slice(5),value:d.value,display:money(d.value)};})});
+  }
+  if(st.revenueByCategory&&st.revenueByCategory.length){
+    out.push({kind:'chart',title:'Doanh thu theo danh mục',unit:'₫',series:st.revenueByCategory.slice().sort(function(a,b){return b.value-a.value;}).map(function(c){return {label:c.label,value:c.value};})});
+  }
+  return out;
+}
+
 function answerAdmin(rawMsg){
   var msg=String(rawMsg||'').trim(); var n=norm(msg);
   if(!msg)return {text:'Chào quản trị viên! Hỏi mình: doanh thu, đơn chờ xử lý, sắp hết hàng, top bán chạy, danh mục tốt nhất, xu hướng tìm kiếm, hay "nên nhập hàng gì?".',products:[],chips:adminChips()};
@@ -449,9 +468,9 @@ function answerAdmin(rawMsg){
   }
   if(/doanh thu|bao nhieu tien|tien ban|revenue/.test(n)){
     var byCat=st.revenueByCategory.slice().sort(function(a,b){return b.value-a.value;});
-    return {text:'Doanh thu (đơn chưa huỷ): '+money(k.revenue)+' từ '+k.orders+' đơn'+(k.pending?', trong đó '+k.pending+' đơn đang chờ xác nhận':'')+'. AOV: '+money(k.aov)+'. Theo danh mục dẫn đầu: '+byCat.filter(function(c){return c.value>0;}).slice(0,3).map(function(c){return c.label+' '+money(c.value);}).join(' · ')+'.',products:[],chips:adminChips()};
+    return {text:'Doanh thu (đơn chưa huỷ): '+money(k.revenue)+' từ '+k.orders+' đơn'+(k.pending?', trong đó '+k.pending+' đơn đang chờ xác nhận':'')+'. AOV: '+money(k.aov)+'. Theo danh mục dẫn đầu: '+byCat.filter(function(c){return c.value>0;}).slice(0,3).map(function(c){return c.label+' '+money(c.value);}).join(' · ')+'.',products:[],chips:adminChips(),blocks:adminMetricBlocks(k,st,money)};
   }
-  if(/cho xu ly|cho xac nhan|don cho|pending/.test(n))return {text:'Hiện có '+k.pending+' đơn "Chờ xác nhận" cần duyệt. Tổng đơn: '+k.orders+'. Trạng thái: '+st.ordersByStatus.map(function(d){return d.label+' '+d.value;}).join(' · ')+'.',products:[],chips:adminChips()};
+  if(/cho xu ly|cho xac nhan|don cho|pending/.test(n))return {text:'Hiện có '+k.pending+' đơn "Chờ xác nhận" cần duyệt. Tổng đơn: '+k.orders+'. Trạng thái: '+st.ordersByStatus.map(function(d){return d.label+' '+d.value;}).join(' · ')+'.',products:[],chips:adminChips(),blocks:[{kind:'metrics',title:'Trạng thái đơn',items:st.ordersByStatus.map(function(d){return {label:d.label,value:String(d.value)};})}]};
   if(/nen nhap|nhap gi|goi y nhap|ke hoach|tiep theo|loi nhuan|tang truong|nhap hang gi/.test(n)){
     var bc2=st.revenueByCategory.slice().sort(function(a,b){return b.value-a.value;});
     var lowTxt=st.lowStock.length?('Ưu tiên nhập gấp: '+st.lowStock.slice(0,3).map(function(p){return p.TenSP+' (còn '+p.TonKho+')';}).join(', ')+'. '):'Không có mặt hàng sắp hết. ';
@@ -473,7 +492,7 @@ function answerAdmin(rawMsg){
     var idx=global.HZVector?global.HZVector.getIndex():null;
     return {text:'Xu hướng tìm kiếm trên thiết bị này: '+tr+'. Sự kiện hành vi đã học: '+(ins?ins.events:0)+'. Index vector: '+(idx&&idx.hash?(idx.count+' sản phẩm, '+idx.vocab+' từ vựng, tự nạp khi danh mục đổi'):'chưa dựng')+'.',products:[],chips:adminChips()};
   }
-  if(/tong quan|bao cao|hien trang|thong ke|kpi/.test(n))return {text:'Tổng quan: Doanh thu '+money(k.revenue)+' · '+k.orders+' đơn ('+k.pending+' chờ) · '+k.products+' SP đang bán · tồn kho '+k.stockUnits+' · AOV '+money(k.aov)+'.',products:[],chips:adminChips()};
+  if(/tong quan|bao cao|hien trang|thong ke|kpi/.test(n))return {text:'Tổng quan: Doanh thu '+money(k.revenue)+' · '+k.orders+' đơn ('+k.pending+' chờ) · '+k.products+' SP đang bán · tồn kho '+k.stockUnits+' · AOV '+money(k.aov)+'.',products:[],chips:adminChips(),blocks:adminMetricBlocks(k,st,money)};
   if(/^(hi|hello|chao.*|xin chao.*)$/.test(n.trim()))return {text:'Chào quản trị viên! Mình phân tích trực tiếp từ dữ liệu cửa hàng (sản phẩm, đơn hàng, hành vi tìm kiếm trên thiết bị này). Hỏi: "doanh thu thế nào?", "sắp hết hàng gì?", "nên nhập hàng gì?"',products:[],chips:adminChips()};
   // fallback: product search in admin context
   var sr=searchProducts(msg,3);

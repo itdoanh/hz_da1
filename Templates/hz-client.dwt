@@ -18,7 +18,7 @@
 <link rel="stylesheet" href="../css/reset.css">
 <link rel="stylesheet" href="../css/layout.css?v=8">
 <link rel="stylesheet" href="../css/components.css">
-<link rel="stylesheet" href="../css/pages.css?v=8">
+<link rel="stylesheet" href="../css/pages.css?v=9">
 </head>
 <body>
 <header class="hz-header">
@@ -84,10 +84,10 @@
 <script src="../js/vector-search.js"></script>
 <script src="../js/recommender.js"></script>
 <script src="../js/smart-search.js"></script>
-<script src="../js/hz-brain.js?v=17"></script>
+<script src="../js/hz-brain.js?v=18"></script>
 <script src="../js/ai-corpus.js?v=13"></script>
-<script src="../js/hz-ai.js?v=15"></script>
-<script src="../js/hz-chat.js?v=10"></script>
+<script src="../js/hz-ai.js?v=16"></script>
+<script src="../js/hz-chat.js?v=12"></script>
 <script src="../js/pages.js"></script>
 <!-- #BeginEditable "PageScripts" -->
 <!-- Dành cho script riêng từng trang; mặc định để trống vì js/pages.js xử lý theo id có mặt trên trang -->

@@ -236,18 +236,30 @@ function compareAnswer(raw){
   if(list.length<2){
     return {text:'Bạn gửi mình 2 tên/mã sản phẩm để so sánh, ví dụ: "so sánh giường gỗ Mori Base và giường gỗ Quinn". Mình sẽ đối chiếu giá, chất liệu, tồn kho và lượt bán.',products:list,chips:suggest(),intent:'compare'};
   }
-  var lines=list.map(function(p){
-    return '• '+p.TenSP+' ('+p.MaSP+')\n   Giá: '+money(price(p))+(p.GiaGoc>price(p)?' (giảm từ '+money(p.GiaGoc)+')':'')+
-      '\n   Chất liệu: '+String(p.ThanhPhan||'chưa ghi rõ').slice(0,90)+
-      '\n   Công dụng: '+String(p.CongDung||'').slice(0,90)+
-      '\n   Tồn kho: '+p.TonKho+' • Đã bán: '+(p.LuotBan||0)+' • '+p.TenDM+' • '+p.TenTH;
-  });
+  var rows=[
+    {label:'Giá hiện tại',key:'price',values:list.map(function(p){return {text:money(price(p)),raw:price(p)};}),better:'min'},
+    {label:'Giá gốc',key:'origin',values:list.map(function(p){return {text:money(p.GiaGoc||price(p)),raw:p.GiaGoc||price(p)};}),better:'min'},
+    {label:'Đã bán',key:'sales',values:list.map(function(p){return {text:(p.LuotBan||0)+' lượt',raw:p.LuotBan||0};}),better:'max'},
+    {label:'Tồn kho',key:'stock',values:list.map(function(p){return {text:String(p.TonKho)+' cái',raw:p.TonKho};}),better:'max'},
+    {label:'Chất liệu',key:'material',values:list.map(function(p){return {text:String(p.ThanhPhan||'—').replace(/^Chất liệu:\s*/,'').slice(0,70)};})},
+    {label:'Danh mục',key:'category',values:list.map(function(p){return {text:p.TenDM||'—'};})},
+    {label:'Thương hiệu',key:'brand',values:list.map(function(p){return {text:p.TenTH||'—'};})}
+  ];
   var cheaper=price(list[0])<=price(list[1])?list[0]:list[1];
   var hotter=(list[0].LuotBan||0)>=(list[1].LuotBan||0)?list[0]:list[1];
-  var txt='Mình đối chiếu 2 mẫu bạn hỏi:\n'+lines.join('\n')+
-    '\n\nKết luận nhanh: "'+cheaper.TenSP+'" rẻ hơn; "'+hotter.TenSP+'" được mua nhiều hơn. '+
-    (cheaper.MaSP===hotter.MaSP?'Mẫu này vừa rẻ vừa bán chạy hơn — đáng ưu tiên.':'Bạn ưu tiên ngân sách hay độ phổ biến? Mình chốt giúp.');
-  return {text:txt,products:list,chips:['Tìm mẫu tương tự '+list[0].MaSP,'Tìm mẫu tương tự '+list[1].MaSP,'Sản phẩm đang giảm giá'],intent:'compare'};
+  var verdict='"' + cheaper.TenSP + '" rẻ hơn; "' + hotter.TenSP + '" bán chạy hơn. ' +
+    (cheaper.MaSP===hotter.MaSP?'Mẫu này vừa rẻ vừa được mua nhiều — đáng ưu tiên.':'Bạn ưu tiên ngân sách hay độ phổ biến? Mình chốt giúp.');
+  return {
+    text:'Mình đối chiếu 2 mẫu bạn hỏi — bảng so sánh bên dưới:',
+    products:list,
+    chips:['Tìm mẫu tương tự '+list[0].MaSP,'Tìm mẫu tương tự '+list[1].MaSP,'Sản phẩm đang giảm giá'],
+    intent:'compare',
+    blocks:[
+      {kind:'compare',title:'Bảng so sánh nhanh',products:list.map(function(p){return {ma:p.MaSP,name:p.TenSP,image:(p.DanhSachHinhAnh||[])[0]||'',price:price(p)};}),rows:rows},
+      {kind:'chart',title:'Lượt bán',unit:'lượt',series:list.map(function(p){return {label:p.TenSP.split(' ').slice(-2).join(' '),value:p.LuotBan||0};})},
+      {kind:'insight',title:'Kết luận',text:verdict}
+    ]
+  };
 }
 function money(v){try{var u=U(); return u&&u.money?u.money(v):String(v)+'₫';}catch(e){return String(v)+'₫';}}
 function rankBest(raw,c,personalize){
@@ -298,7 +310,15 @@ function answer(raw,ctx){
       var head=forMe&&insight()&&insight().events>=2
         ? 'Mình học từ '+insight().events+' lượt bạn xem/tìm/thêm giỏ trên thiết bị này — đây là mẫu '+typeLabel(c.type)+' phù hợp nhất với bạn:'
         : 'Đây là các mẫu '+typeLabel(c.type)+' bán chạy/nổi bật nhất hiện tại:';
-      var br={text:head,products:picked,chips:['So sánh '+picked[0].MaSP+' và '+picked[1].MaSP,'Tìm theo ngân sách','Sản phẩm đang giảm giá'],intent:'best',constraints:c};
+      var br={text:head,products:picked,chips:['So sánh '+picked[0].MaSP+' và '+picked[1].MaSP,'Tìm theo ngân sách','Sản phẩm đang giảm giá'],intent:'best',constraints:c,
+        blocks:[
+          {kind:'metrics',title:'Tín hiệu nổi bật',items:[
+            {label:'Mẫu đề xuất',value:String(picked.length)},
+            {label:'Bán chạy nhất',value:String((picked[0].LuotBan||0))+' lượt'},
+            {label:'Tầm giá',value:money(Math.min.apply(null,picked.map(price)))+' – '+money(Math.max.apply(null,picked.map(price)))}
+          ]},
+          {kind:'chart',title:'Lượt bán các mẫu gợi ý',unit:'lượt',series:picked.map(function(p){return {label:p.TenSP.split(' ').slice(-2).join(' '),value:p.LuotBan||0};})}
+        ]};
       remember(msg,br); return br;
     }
   }
@@ -314,7 +334,13 @@ function answer(raw,ctx){
   if(c.color)bits.push('màu '+c.color);
   var exact=c.budget&&results.every(function(r){var p=price(r.product);return c.budget.type==='max'?p<=c.budget.value:(c.budget.type==='range'?(p>=c.budget.min&&p<=c.budget.max):p>=c.budget.value);});
   var lead=bits.length?('Mình hiểu bạn cần '+bits.join(' • ')+' — '+(exact?'dưới đây là các mẫu khớp toàn bộ điều kiện.':'đây là các mẫu gần nhất với yêu cầu của bạn.')):'Mình tìm được các mẫu phù hợp nhất với câu của bạn:';
-  var r3={text:lead,products:results.map(function(x){return x.product;}),chips:nextChips(c,results),intent:'shop',constraints:c,reasons:results.map(function(x){return x.score;})};
+  var r3={text:lead,products:results.map(function(x){return x.product;}),chips:nextChips(c,results),intent:'shop',constraints:c,reasons:results.map(function(x){return x.score;}),
+    blocks:[{kind:'specs',title:'Điểm khớp yêu cầu',items:[
+      {label:'Loại sản phẩm',value:c.type?typeLabel(c.type):'Mọi loại'},
+      {label:'Không gian',value:c.room?((S().getCategories().filter(function(x){return x.MaDM===c.room;})[0]||{}).TenDM||c.room):'Mọi phòng'},
+      {label:'Ngân sách',value:c.budget?c.budget.label:'Không giới hạn'},
+      {label:'Mẫu phù hợp',value:String(results.length)+' / '+S().getProducts().length}
+    ]}]};
   remember(msg,r3); return r3;
 }
 function nextChips(c,results){

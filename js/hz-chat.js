@@ -9,15 +9,77 @@ function productMini(p){
    +'<span><b>'+U.esc(p.TenSP)+'</b><small>'+U.esc(p.TenDM||'')+' • '+U.esc(p.TenTH||'')+'</small></span>'
    +'<span class="hz-chat-prod__price">'+money(p.GiaKhuyenMai||p.GiaGoc)+'</span></a>';
 }
-function addMsg(role,text,products,chips){
+function addMsg(role,text,products,chips,blocks){
   var $log=$('#hz-chat-log'); if(!$log.length)return;
   var wrap=$('<div class="hz-chat-msg hz-chat-msg--'+role+'"></div>');
   var clean=String(text||'').replace(/\n/g,'<br>');
   wrap.append('<div class="hz-chat-msg__bubble">'+clean+'</div>');
-  if(products&&products.length){var $box=$('<div class="hz-chat-prods"></div>'); products.forEach(function(p){$box.append(productMini(p));}); wrap.append($box);}
+  if(products&&products.length&&!(blocks&&blocks.some(function(b){return b.kind==='compare';}))){var $box=$('<div class="hz-chat-prods"></div>'); products.forEach(function(p){$box.append(productMini(p));}); wrap.append($box);}
+  renderBlocks(wrap,blocks);
   if(chips&&chips.length){var $ch=$('<div class="hz-chat-chips"></div>'); chips.forEach(function(c){$ch.append('<button type="button" class="hz-chip hz-chat-chip">'+U.esc(c)+'</button>');}); wrap.append($ch);}
   $log.append(wrap); $log.scrollTop($log[0].scrollHeight);
 }
+function esc(v){return String(v==null?'':v);}
+function blockCompare(b){
+  var heads=(b.products||[]).map(function(p){
+    return '<th scope="col"><div class="hz-cmp-head">'
+      +(p.image?'<img src="'+U.esc(p.image)+'" alt="" loading="lazy">':'')
+      +'<div><b>'+U.esc(p.name)+'</b><small>'+U.esc(p.ma)+'</small></div></div></th>';
+  }).join('');
+  var body=(b.rows||[]).map(function(r){
+    var bestIdx=-1;
+    if(r.better){var vals=(r.values||[]).map(function(v){return Number(v.raw)||0;});
+      bestIdx=r.better==='min'?vals.indexOf(Math.min.apply(null,vals)):vals.indexOf(Math.max.apply(null,vals));}
+    var cells=(r.values||[]).map(function(v,i){
+      var cls=i===bestIdx?' hz-cmp-cell--best':'';
+      var tag=i===bestIdx?' <span class="hz-cmp-badge">'+(r.better==='min'?'Rẻ hơn':'Tốt hơn')+'</span>':'';
+      return '<td class="hz-cmp-cell'+cls+'">'+U.esc(v.text)+tag+'</td>';
+    }).join('');
+    return '<tr><th scope="row">'+U.esc(r.label)+'</th>'+cells+'</tr>';
+  }).join('');
+  return '<div class="hz-block hz-block--compare"><div class="hz-block__title"><span aria-hidden="true">⚖️</span> '+U.esc(b.title||'So sánh')+'</div>'
+    +'<div class="hz-cmp-scroll"><table class="hz-cmp-table"><thead><tr><th scope="col">Tiêu chí</th>'+heads+'</tr></thead><tbody>'+body+'</tbody></table></div></div>';
+}
+function blockChart(b){
+  var max=Math.max.apply(null,(b.series||[]).map(function(x){return Number(x.value)||0;}))||1;
+  var bars=(b.series||[]).map(function(x){
+    var pct=Math.max(3,Math.round((Number(x.value)||0)/max*100));
+    return '<div class="hz-bar-row"><span class="hz-bar-label" title="'+U.esc(x.label)+'">'+U.esc(x.label)+'</span>'
+      +'<div class="hz-bar-track" role="img" aria-label="'+U.esc(x.label)+': '+U.esc(x.value)+' '+(b.unit||'')+'"><div class="hz-bar-fill" style="width:'+pct+'%"></div></div>'
+      +'<span class="hz-bar-value">'+U.esc(x.display!=null?x.display:x.value)+'</span></div>';
+  }).join('');
+  return '<div class="hz-block hz-block--chart"><div class="hz-block__title"><span aria-hidden="true">📊</span> '+U.esc(b.title||'Biểu đồ')+'</div>'+bars+'</div>';
+}
+function blockMetrics(b){
+  var cards=(b.items||[]).map(function(x){
+    return '<div class="hz-metric"><small>'+U.esc(x.label)+'</small><b>'+U.esc(x.value)+'</b></div>';
+  }).join('');
+  return '<div class="hz-block hz-block--metrics"><div class="hz-block__title"><span aria-hidden="true">✨</span> '+U.esc(b.title||'Thông số')+'</div><div class="hz-metrics-grid">'+cards+'</div></div>';
+}
+function blockSpecs(b){
+  var rows=(b.items||[]).map(function(x){
+    return '<div class="hz-spec"><dt>'+U.esc(x.label)+'</dt><dd>'+U.esc(x.value)+'</dd></div>';
+  }).join('');
+  return '<div class="hz-block hz-block--specs"><div class="hz-block__title"><span aria-hidden="true">🎯</span> '+U.esc(b.title||'Thông số')+'</div><dl class="hz-specs-grid">'+rows+'</dl></div>';
+}
+function blockInsight(b){
+  return '<div class="hz-block hz-block--insight"><div class="hz-block__title"><span aria-hidden="true">💡</span> '+U.esc(b.title||'Ghi chú')+'</div><p>'+U.esc(b.text||'')+'</p></div>';
+}
+function renderBlocks($wrap,blocks){
+  if(!blocks||!blocks.length)return;
+  var $host=$('<div class="hz-chat-blocks"></div>');
+  blocks.forEach(function(b){
+    var html='';
+    if(b.kind==='compare')html=blockCompare(b);
+    else if(b.kind==='chart')html=blockChart(b);
+    else if(b.kind==='metrics')html=blockMetrics(b);
+    else if(b.kind==='specs')html=blockSpecs(b);
+    else if(b.kind==='insight')html=blockInsight(b);
+    if(html)$host.append(html);
+  });
+  $wrap.append($host);
+}
+
 function thinking(){
   var $log=$('#hz-chat-log'); var $t=$('<div class="hz-chat-msg hz-chat-msg--bot" id="hz-chat-thinking"><div class="hz-chat-msg__bubble hz-chat-thinking"><span></span><span></span><span></span> AI đang phân tích…</div></div>');
   $log.append($t); $log.scrollTop($log[0].scrollHeight);
@@ -34,7 +96,7 @@ function send(text){
     unthink();
     try{
       var ans=isAdminPage()?global.HZAI.answerAdmin(msg):global.HZAI.answerCustomer(msg,{currentId:currentProductId()});
-      addMsg('bot',U.esc(ans.text),ans.products,ans.chips);
+      addMsg('bot',U.esc(ans.text),ans.products,ans.chips,ans.blocks);
       if(global.HZReco)global.HZReco.recordSearch(msg);
     }catch(e){ addMsg('bot','Xin lỗi, mình gặp lỗi khi phân tích. Bạn thử lại câu ngắn gọn hơn nhé.',[],global.HZAI?global.HZAI.suggestChips():[]); }
   },450);
@@ -97,14 +159,15 @@ function injectAdminBox(){
     +'<div id="hz-admin-ai-log" class="hz-chat-log hz-chat-log--inline" aria-live="polite"></div>'
     +'<form id="hz-admin-ai-form" class="hz-chat-form"><input id="hz-admin-ai-input" type="text" placeholder="Hỏi: doanh thu? sắp hết hàng? nên nhập gì?" aria-label="Hỏi AI quản trị" autocomplete="off"><button type="submit" class="hz-btn hz-btn--primary">Hỏi AI</button></form></div>');
   $('#pane-analytics').append(box);
-  function aMsg(role,text,chips){
+  function aMsg(role,text,chips,blocks){
     var $log=$('#hz-admin-ai-log'); var $w=$('<div class="hz-chat-msg hz-chat-msg--'+role+'"><div class="hz-chat-msg__bubble">'+String(text||'').replace(/\n/g,'<br>')+'</div></div>');
+    renderBlocks($w,blocks);
     if(chips&&chips.length){var $ch=$('<div class="hz-chat-chips"></div>'); chips.forEach(function(c){$ch.append('<button type="button" class="hz-chip hz-admin-ai-chip">'+U.esc(c)+'</button>');}); $w.append($ch);}
     $log.append($w); $log.scrollTop($log[0].scrollHeight);
   }
   function aSend(txt){
     var m=String(txt||'').trim(); if(!m)return; aMsg('user',U.esc(m));
-    setTimeout(function(){ try{var a=global.HZAI.answerAdmin(m); aMsg('bot',U.esc(a.text),a.chips);}catch(e){aMsg('bot','Xin lỗi, đang lỗi phân tích.',[]);} },350);
+    setTimeout(function(){ try{var a=global.HZAI.answerAdmin(m); aMsg('bot',U.esc(a.text),a.chips,a.blocks);}catch(e){aMsg('bot','Xin lỗi, đang lỗi phân tích.',[]);} },350);
   }
   global.HZAdminAISend=aSend; global.HZAdminAIMsg=aMsg;
   aMsg('bot','Chào quản trị viên! Mình kết nối dữ liệu sản phẩm, đơn hàng và biểu đồ hiện tại. Thử hỏi nhanh bên dưới:',global.HZAI.adminChips());
