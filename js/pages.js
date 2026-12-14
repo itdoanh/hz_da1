@@ -170,12 +170,34 @@ if($('#hz-checkout-wrap').length){
   var savedCode=S.read('hz_applied_promo','')||S.read(S.PROMO_KEY,'');
   // promo applied in cart stored in sessionStorage by cart page (see below patch) — fallback memory:
   savedCode=sessionStorage.getItem('hz_applied_promo')||savedCode;
+  function setAppliedCode(code){ savedCode=code||''; if(savedCode)sessionStorage.setItem('hz_applied_promo',savedCode); else sessionStorage.removeItem('hz_applied_promo'); }
+  function activeVouchers(){ var now=new Date(); return S.getPromotions().filter(function(x){return new Date(x.NgayBatDau+'T00:00:00')<=now&&now<=new Date(x.NgayKetThuc+'T23:59:59');}); }
+  function renderVoucherList(){
+    var promos=activeVouchers();
+    $('#hz-co-voucher-list').html(promos.length?('<div style="font-size:13px;color:var(--color-text-muted);margin-bottom:4px">Mã đang có hiệu lực — bấm để chọn:</div>'+promos.map(function(v){return '<button type="button" class="hz-btn hz-co-voucher" data-code="'+U.esc(v.CodeGiamGia)+'" style="min-height:30px;padding:3px 10px;margin:0 6px 6px 0;font-size:13px">'+U.esc(v.CodeGiamGia)+'</button>';}).join('')):'');
+  }
+  function applyCheckoutPromo(code){
+    code=String(code||'').trim(); var $err=$('#hz-co-promo-error');
+    if(!code){ $err.text('Vui lòng nhập mã giảm giá.').addClass('is-show'); $('#hz-co-promo').addClass('is-invalid'); return false; }
+    var v=S.validatePromo(code);
+    if(!v.ok){ $err.text(v.msg).addClass('is-show'); $('#hz-co-promo').addClass('is-invalid'); return false; }
+    var subtotal=S.calcCart(cartItems,null).subtotal;
+    if(subtotal<v.promo.DonToiThieu){ $err.text('Đơn tối thiểu '+U.money(v.promo.DonToiThieu)+' để dùng mã này.').addClass('is-show'); $('#hz-co-promo').addClass('is-invalid'); return false; }
+    $err.removeClass('is-show').text(''); $('#hz-co-promo').removeClass('is-invalid').val(v.promo.CodeGiamGia);
+    setAppliedCode(v.promo.CodeGiamGia); renderSummary(); U.toast('Đã áp dụng mã '+v.promo.CodeGiamGia+'.','success'); return true;
+  }
+  function clearCheckoutPromo(){ setAppliedCode(''); $('#hz-co-promo').val(''); $('#hz-co-promo-error').removeClass('is-show').text(''); renderSummary(); }
+  renderVoucherList();
+  $('#hz-co-apply-promo').on('click',function(){ applyCheckoutPromo($('#hz-co-promo').val()); });
+  $('#hz-co-promo').on('keydown',function(e){ if(e.key==='Enter'){e.preventDefault(); applyCheckoutPromo($(this).val());} });
+  $(document).on('click','.hz-co-voucher',function(){ applyCheckoutPromo($(this).data('code')); });
+  $(document).on('click','#hz-co-remove-promo',function(){ clearCheckoutPromo(); });
   function calcNow(){ return S.calcCart(cartItems,savedCode||''); }
   function renderSummary(){
     var calc=calcNow();
     $('#hz-co-lines').html(calc.lines.map(function(l){return '<div class="hz-summary__row"><span>'+U.esc(l.product?l.product.TenSP:l.item.MaSP)+' × '+l.item.SoLuong+'</span><b>'+U.money(l.ThanhTien)+'</b></div>';}).join(''));
     $('#hz-co-sub').text(U.money(calc.subtotal)); $('#hz-co-disc').text('-'+U.money(calc.discount)); $('#hz-co-ship').text(calc.ship===0?'Miễn phí':U.money(calc.ship)); $('#hz-co-total').text(U.money(calc.total));
-    $('#hz-co-promo-note').html(savedCode?('Mã đang áp dụng: <b>'+U.esc(savedCode)+'</b>'):'');
+    $('#hz-co-promo-note').html(savedCode?('Mã đang áp dụng: <b>'+U.esc(savedCode)+'</b> <button type="button" class="hz-btn" style="min-height:26px;padding:2px 8px;font-size:12px" id="hz-co-remove-promo">Hủy mã</button>'):'');
     return calc;
   }
   renderSummary();
