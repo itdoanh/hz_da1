@@ -1,8 +1,9 @@
 (function(global){
 'use strict';
-var STORE_KEY='hz_store_v3', CART_KEY='hz_cart', ORDERS_KEY='hz_orders', CONTACTS_KEY='hz_contacts', RECENT_KEY='hz_recently_viewed', PROMO_KEY='hz_promo_suggestion';
+var STORE_KEY='hz_store_v4', LEGACY_STORE_KEYS=['hz_store_v3','hz_store_v2','hz_store'], CART_KEY='hz_cart', ORDERS_KEY='hz_orders', CONTACTS_KEY='hz_contacts', RECENT_KEY='hz_recently_viewed', PROMO_KEY='hz_promo_suggestion';
 var SHIP_FEE=30000, FREE_SHIP_THRESHOLD=5000000;
 function loadStore(){
+  try{ LEGACY_STORE_KEYS.forEach(function(k){global.localStorage.removeItem(k);}); }catch(e){}
   try{var raw=global.localStorage.getItem(STORE_KEY); if(raw){var s=JSON.parse(raw); if(s&&s.products&&s.categories&&s.brands&&s.promotions) return s;}}catch(e){}
   var seed=global.HZ_SEED||{categories:[],brands:[],products:[],promotions:[]};
   var store=JSON.parse(JSON.stringify(seed)); saveStore(store); return store;
