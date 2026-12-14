@@ -66,3 +66,8 @@ Chạy lại khi đổi catalog: `python scripts/train-ai-corpus.py` rồi `pyth
 **Khóa cứng vẫn giữ**: JavaScript ES6+ thuần, localStorage, không API/framework; chỉ đọc dữ liệu thật từ `HZStore`/`HZ_AI_CORPUS`, không bịa giá/tồn. `HZAI` vẫn là API công khai cho chat/Admin/video nên không phá tương thích.
 
 **Kiểm chứng**: 13 câu khách trên Chromium — sofa phòng khách dưới 20 triệu trả 4 sofa ngồi có ảnh thật; bàn sofa vẫn trả bàn; "sofa không phải bàn sofa" trả sofa; "phí ship và bảo hành thế nào?" trả cả 2 nội dung; follow-up "cái đó rẻ hơn" giữ ngữ cảnh giường; chào/cảm ơn/sản phẩm này không bị nhầm thành "bàn". Không có lỗi console.
+
+### v6.1 — sửa intent "tốt nhất" và "so sánh"
+- `tư vấn cho tôi giường tốt nhất` / `giường tốt nhất`: Brain nhận diện `best`. Có "cho tôi/tư vấn/gợi ý" + `HZReco` ≥2 events → cá nhân hoá; ngược lại → best-seller theo LuotBan/LaBanChay/LaNoiBat. Vẫn lọc theo loại/phòng đã hiểu.
+- `so sánh giường gỗ mori base và giường gỗ Qulnn`: Brain nhận diện `compare`, resolve tên sản phẩm bằng fuzzy token/edit distance (sửa lỗi chính tả "Qulnn" → "Quinn"), trả bảng đối chiếu giá/chất liệu/công dụng/tồn kho/lượt bán + kết luận nhanh. Không còn rơi về câu "Bạn gửi mã 2 sản phẩm…".
+- `remember()` chịu được kết quả không có `constraints` (FAQ/compare) — trước đây lỗi này làmBrain throw và fallback về engine cũ.

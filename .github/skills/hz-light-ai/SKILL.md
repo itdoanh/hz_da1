@@ -31,3 +31,8 @@ description: AI siêu nhẹ chạy trên trình duyệt cho Nội thất HZ — 
 - Catalog 148 SP thật (thêm 20 sofa ngồi SP129–SP148), `STORE_KEY=hz_store_v5`; seed/corpus/vector index phải đồng bộ (`data/seed.json` → `js/seed-data.js`, `scripts/train-max.py`, `scripts/build-vector-index.py`).
 - Test tối thiểu mới: sofa dưới 20tr chỉ trả sofa ngồi; bàn sofa vẫn trả bàn; "sofa không phải bàn sofa"; "cái đó rẻ hơn" kế thừa ngữ cảnh; ship+bảo hành; chào/cảm ơn/sản phẩm này không bị hiểu nhầm là "bàn".
 - Khi đổi `hz-brain.js` / `hz-ai.js` / corpus: bump `?v=` trên 10 HTML + 2 `.dwt` (hiện v13 cho AI, v14 cho brain).
+
+### v6.1 — sửa intent "tốt nhất" và "so sánh"
+- `tư vấn cho tôi giường tốt nhất` / `giường tốt nhất`: Brain nhận diện `best`. Có "cho tôi/tư vấn/gợi ý" + `HZReco` ≥2 events → cá nhân hoá; ngược lại → best-seller theo LuotBan/LaBanChay/LaNoiBat. Vẫn lọc theo loại/phòng đã hiểu.
+- `so sánh giường gỗ mori base và giường gỗ Qulnn`: Brain nhận diện `compare`, resolve tên sản phẩm bằng fuzzy token/edit distance (sửa lỗi chính tả "Qulnn" → "Quinn"), trả bảng đối chiếu giá/chất liệu/công dụng/tồn kho/lượt bán + kết luận nhanh. Không còn rơi về câu "Bạn gửi mã 2 sản phẩm…".
+- `remember()` chịu được kết quả không có `constraints` (FAQ/compare) — trước đây lỗi này làmBrain throw và fallback về engine cũ.
