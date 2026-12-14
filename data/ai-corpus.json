@@ -1,7 +1,7 @@
 {
- "version": 4,
- "model": "hz-light-ai-v4-max-all-products",
- "products": 128,
+ "version": 6,
+ "model": "hz-light-ai-v6-smart-148sp",
+ "products": 148,
  "categories": [
   {
    "MaDM": "DM01",
@@ -86,7 +86,7 @@
   "ve_sinh": "Vệ sinh bằng khăn mềm ẩm là đủ. Tránh nước đọng và chất tẩy mạnh trên gỗ tự nhiên; nệm/vải có thể tháo vỏ giặt nếu ghi trong mô tả.",
   "qua_tang": "Tặng tân gia/quà cưới nên chọn: bộ ấm chén, nến thơm, tranh treo, đèn bàn, chậu cây decor — gọn, dễ gói và hợp nhiều nhà. Nhắn ngân sách, HZ lọc mẫu hợp làm quà.",
   "giao_nhanh": "Đơn nội thành thường giao lắp 1-3 ngày sau khi xác nhận. Cần gấp cứ nhắn 'giao gấp', HZ ưu tiên xử lý đơn chờ trước.",
-  "catalog": "HZ đang có 128 sản phẩm nội thất thật (HZ Signature, Nordic Craft, WoodLine, Atelier Home), phân bố tại 5 phòng: Phòng khách, Phòng ngủ, Phòng ăn, Làm việc, Trang trí. Bạn nhắn tên/tầm giá/chất liệu, HZ lọc ngay.",
+  "catalog": "HZ đang có 148 sản phẩm nội thất thật (HZ Signature, Nordic Craft, WoodLine, Atelier Home), phân bố tại 5 phòng: Phòng khách, Phòng ngủ, Phòng ăn, Làm việc, Trang trí. Bạn nhắn tên/tầm giá/chất liệu, HZ lọc ngay.",
   "price_range": "Catalog HZ dao động từ 1.140.000₫ đến 35.055.000₫ (giá khuyến mãi). Nhắn \"dưới 10 triệu\" hoặc \"từ 5 đến 20 triệu\" để HZ lọc đúng tầm."
  },
  "intents": [
@@ -867,6 +867,15 @@
    "answer": "__HOT_SP062__"
   },
   {
+   "id": "hot_sp143",
+   "examples": [
+    "sofa băng jona duo open",
+    "mua sofa băng jona duo open",
+    "sofa băng jona duo open giá bao nhiêu"
+   ],
+   "answer": "__HOT_SP143__"
+  },
+  {
    "id": "hot_sp073",
    "examples": [
     "bàn trang điểm hana compact",
@@ -910,15 +919,6 @@
     "bàn trang điểm vista giá bao nhiêu"
    ],
    "answer": "__HOT_SP055__"
-  },
-  {
-   "id": "hot_sp119",
-   "examples": [
-    "giường gỗ mori",
-    "mua giường gỗ mori",
-    "giường gỗ mori giá bao nhiêu"
-   ],
-   "answer": "__HOT_SP119__"
   },
   {
    "id": "item_sp001",
@@ -1943,6 +1943,311 @@
     "ghế ăn calmo curve giá bao nhiêu"
    ],
    "answer": "__ITEM_SP128__"
+  },
+  {
+   "id": "item_sp129",
+   "examples": [
+    "ghế sofa 1m8 moho mochi",
+    "ghế sofa 1m8 moho mochi giá bao nhiêu"
+   ],
+   "answer": "__ITEM_SP129__"
+  },
+  {
+   "id": "item_sp130",
+   "examples": [
+    "ghế sofa gỗ cao su tự nhiên moho fyn 901",
+    "ghế sofa gỗ cao su tự nhiên moho fyn 901 giá bao nhiêu"
+   ],
+   "answer": "__ITEM_SP130__"
+  },
+  {
+   "id": "item_sp131",
+   "examples": [
+    "ghế sofa góc chữ l gỗ cao su tự nhiên moho vline 601",
+    "ghế sofa góc chữ l gỗ cao su tự nhiên moho vline 601 giá bao nhiêu"
+   ],
+   "answer": "__ITEM_SP131__"
+  },
+  {
+   "id": "item_sp132",
+   "examples": [
+    "sofa phòng khách hiện đại kline",
+    "sofa phòng khách hiện đại kline giá bao nhiêu"
+   ],
+   "answer": "__ITEM_SP132__"
+  },
+  {
+   "id": "item_sp133",
+   "examples": [
+    "ghế sofa góc moho vline 601 màu xám đậm",
+    "ghế sofa góc moho vline 601 màu xám đậm giá bao nhiêu"
+   ],
+   "answer": "__ITEM_SP133__"
+  },
+  {
+   "id": "item_sp134",
+   "examples": [
+    "sofa băng lilo classic",
+    "sofa băng lilo classic giá bao nhiêu"
+   ],
+   "answer": "__ITEM_SP134__"
+  },
+  {
+   "id": "item_sp135",
+   "examples": [
+    "sofa băng lino trio",
+    "sofa băng lino trio giá bao nhiêu"
+   ],
+   "answer": "__ITEM_SP135__"
+  },
+  {
+   "id": "item_sp136",
+   "examples": [
+    "sofa băng lino duo",
+    "sofa băng lino duo giá bao nhiêu"
+   ],
+   "answer": "__ITEM_SP136__"
+  },
+  {
+   "id": "item_sp137",
+   "examples": [
+    "sofa băng mood trio open",
+    "sofa băng mood trio open giá bao nhiêu"
+   ],
+   "answer": "__ITEM_SP137__"
+  },
+  {
+   "id": "item_sp138",
+   "examples": [
+    "ghế sofa góc gỗ cao su tự nhiên moho vline 601",
+    "ghế sofa góc gỗ cao su tự nhiên moho vline 601 giá bao nhiêu"
+   ],
+   "answer": "__ITEM_SP138__"
+  },
+  {
+   "id": "item_sp139",
+   "examples": [
+    "sofa băng lilo open",
+    "sofa băng lilo open giá bao nhiêu"
+   ],
+   "answer": "__ITEM_SP139__"
+  },
+  {
+   "id": "item_sp140",
+   "examples": [
+    "sofa băng laura",
+    "sofa băng laura giá bao nhiêu"
+   ],
+   "answer": "__ITEM_SP140__"
+  },
+  {
+   "id": "item_sp141",
+   "examples": [
+    "ghế sofa hobro 301 bên trái",
+    "ghế sofa hobro 301 bên trái giá bao nhiêu"
+   ],
+   "answer": "__ITEM_SP141__"
+  },
+  {
+   "id": "item_sp142",
+   "examples": [
+    "sofa băng jona trio open",
+    "sofa băng jona trio open giá bao nhiêu"
+   ],
+   "answer": "__ITEM_SP142__"
+  },
+  {
+   "id": "item_sp143",
+   "examples": [
+    "sofa băng jona duo open",
+    "sofa băng jona duo open giá bao nhiêu"
+   ],
+   "answer": "__ITEM_SP143__"
+  },
+  {
+   "id": "item_sp144",
+   "examples": [
+    "sofa băng alba open",
+    "sofa băng alba open giá bao nhiêu"
+   ],
+   "answer": "__ITEM_SP144__"
+  },
+  {
+   "id": "item_sp145",
+   "examples": [
+    "sofa băng map trio",
+    "sofa băng map trio giá bao nhiêu"
+   ],
+   "answer": "__ITEM_SP145__"
+  },
+  {
+   "id": "item_sp146",
+   "examples": [
+    "sofa băng cloud trio",
+    "sofa băng cloud trio giá bao nhiêu"
+   ],
+   "answer": "__ITEM_SP146__"
+  },
+  {
+   "id": "item_sp147",
+   "examples": [
+    "sofa băng mood duo",
+    "sofa băng mood duo giá bao nhiêu"
+   ],
+   "answer": "__ITEM_SP147__"
+  },
+  {
+   "id": "item_sp148",
+   "examples": [
+    "sofa băng mood trio",
+    "sofa băng mood trio giá bao nhiêu"
+   ],
+   "answer": "__ITEM_SP148__"
+  },
+  {
+   "id": "buy_sofa",
+   "examples": [
+    "tôi cần sofa cho phòng khách dưới 20 triệu",
+    "mua sofa ngồi",
+    "cho tôi xem sofa",
+    "cần ghế sofa cho phòng khách",
+    "sofa băng 3 chỗ",
+    "sofa góc chữ L",
+    "tôi muốn mua sofa",
+    "gợi ý sofa cho phòng khách",
+    "sofa giá dưới 15 triệu",
+    "cần sofa đơn",
+    "sofa thư giãn phòng khách",
+    "mua sofa băngcho phòng khách",
+    "sofa 2 chỗ",
+    "sofa 4 chỗ",
+    "sofa cho phòng khách tầm 10 triệu",
+    "tôi cần sofa",
+    "cần một chiếc sofa",
+    "sofa ngồi êm",
+    "mua sofa cho khách"
+   ],
+   "answer": "__STRUCTURED_SEARCH__"
+  },
+  {
+   "id": "buy_coffee_table",
+   "examples": [
+    "bàn sofa",
+    "bàn trà",
+    "mua bàn sofa",
+    "bàn sofa cho phòng khách",
+    "bàn trà gỗ dưới 5 triệu",
+    "cần bàn sofa",
+    "bàn sofa giá rẻ"
+   ],
+   "answer": "__STRUCTURED_SEARCH__"
+  },
+  {
+   "id": "buy_dining_chair",
+   "examples": [
+    "ghế ăn",
+    "mua ghế ăn",
+    "ghế ăn gỗ",
+    "cần ghế cho phòng ăn",
+    "bộ ghế ăn",
+    "chỉ lấy ghế ăn",
+    "ghế ăn không lấy bàn"
+   ],
+   "answer": "__STRUCTURED_SEARCH__"
+  },
+  {
+   "id": "buy_dining_table",
+   "examples": [
+    "bàn ăn",
+    "mua bàn ăn",
+    "bàn ăn 6 ghế",
+    "cần bàn ăn cho gia đình",
+    "bàn ăn gỗ tự nhiên",
+    "chỉ lấy bàn ăn",
+    "bàn ăn không lấy ghế"
+   ],
+   "answer": "__STRUCTURED_SEARCH__"
+  },
+  {
+   "id": "negative_constraint",
+   "examples": [
+    "sofa không phải bàn sofa",
+    "mua sofa không lấy bàn trà",
+    "chỉ lấy ghế sofa",
+    "không lấy bàn",
+    "không muốn bàn sofa",
+    "chỉ cần sofa ngồi",
+    "loại bàn sofa"
+   ],
+   "answer": "__STRUCTURED_SEARCH__"
+  },
+  {
+   "id": "compound_faq",
+   "examples": [
+    "phí ship và bảo hành thế nào",
+    "ship và bảo hành",
+    "thanh toán và giao hàng",
+    "chính sách bảo hành và đổi trả",
+    "voucher và freeship",
+    "giao hàng lắp đặt và bảo hành",
+    "vận chuyển đổi trả thế nào",
+    "cách đặt hàng và thanh toán",
+    "ship bảo hành đổi trả",
+    "bảo hành và thanh toán",
+    "freeship và voucher"
+   ],
+   "answer": "__MULTI_FAQ__"
+  },
+  {
+   "id": "personalized_choice",
+   "examples": [
+    "tìm sản phẩm phù hợp với tôi",
+    "gợi ý cho tôi",
+    "sản phẩm tốt nhất cho tôi",
+    "chọn giúp tôi",
+    "cái nào hợp với tôi",
+    "tôi nên mua gì",
+    "gợi ý theo sở thích"
+   ],
+   "answer": "__BEST_FOR_ME__"
+  },
+  {
+   "id": "small_room_advice",
+   "examples": [
+    "phòng khách nhỏ nên mua sofa gì",
+    "sofa cho phòng nhỏ",
+    "nội thất cho căn hộ nhỏ",
+    "phòng ngủ hẹp",
+    "giường cho phòng nhỏ",
+    "sofa gọn cho chung cư"
+   ],
+   "answer": "__SMALL_ROOM__"
+  },
+  {
+   "id": "material_preference",
+   "examples": [
+    "sofa vải linen",
+    "sofa bọc da thật",
+    "gỗ óc chó",
+    "gỗ sồi tự nhiên",
+    "chất liệu gỗ tự nhiên",
+    "mua sofa boucle",
+    "bàn ăn mặt đá"
+   ],
+   "answer": "__MATERIAL_SEARCH__"
+  },
+  {
+   "id": "budget_range_v2",
+   "examples": [
+    "sofa tầm 10 đến 20 triệu",
+    "từ 5 đến 15 triệu",
+    "ngân sách 20 triệu",
+    "dưới 20 triệu",
+    "khoảng 15 triệu",
+    "tầm giá 12 triệu",
+    "dưới 10 triệu"
+   ],
+   "answer": "__STRUCTURED_SEARCH__"
   }
  ],
  "corpus": [
@@ -2457,6 +2762,86 @@
   {
    "MaSP": "SP128",
    "text": "SP128 Ghế ăn Calmo Curve Trang trí HZ Signature Chất liệu: gỗ/vải theo mô tả sản phẩm Ghế ăn Calmo Curve kết hợp nệm mousse và chân sắt sơn tĩnh điện, với tựa lưng cao bo cong, phù hợp khu vực bàn ăn. Thông số và cấu tạo Kiểu dáng Ghế ă ghế ăn calmo curve trang trí  Ghế ăn Calmo Curve kết hợp nệm mousse và chân sắt sơn tĩnh điện, với tựa lưng cao bo cong, phù hợp khu vực bàn ăn. Thông số và cấu tạo Kiểu dáng Ghế ăn Đệm Nệm mousse Chân Sắt sơn tĩnh điện Đặc điểm thiết kế Tựa lưng cao bo cong Lựa chọn cấu hình Sản phẩm hỗ trợ tùy chọn chất liệu bọc theo nhu cầu sử dụng. Chọn các thuộc tính có sẵn trong cấu hình sản phẩm để xem giá tương ứng. Với yêu cầu ngoài cấu hình có sẵn, vui lòng liên hệ Pin On Living để được tư vấn và xác nhận giá trước khi đặt hàng. Kích thước chi tiết theo thông số nhà sản xuất. Bảo hành theo chính sách nhà sản xuất; giao hàng và lắp đặt tận nhà. Ghế ăn Calmo Curve kết hợp nệm mousse và chân sắt sơn tĩnh điện, với tựa lưng cao bo cong, phù hợp khu vực bàn ăn. Thông số và cấu tạo Kiểu dáng Ghế ă"
+  },
+  {
+   "MaSP": "SP129",
+   "text": "SP129 Ghế Sofa 1m8 MOHO MOCHI Phòng khách HZ Signature Chất liệu: KM THƯỜNG T10,page Sofa MOCHI - Chiếc Kén Gói Trọn Bình Yên Giữa nhịp sống nhiều áp lực, điều ta thật sự cần không chỉ là một chiếc sofa, mà là một nơi để thả lỏng -&nbs ghế sofa 1m8 moho mochi phòng khách sofa ngồi ghế sofa sofa băng km thường t10,page Sofa MOCHI - Chiếc Kén Gói Trọn Bình Yên Giữa nhịp sống nhiều áp lực, điều ta thật sự cần không chỉ là một chiếc sofa, mà là một nơi để thả lỏng -&nbsp;để được vỗ về sau một ngày dài. Sofa MOCHI &nbsp;ra đời từ chính nhu cầu đó: một “chiếc kén” mềm mại, nơi bạn có thể tạm gác lại mọi ồn ào và tận hưởng cảm giác bình yên trọn vẹn. Nếu bạn đang tìm kiếm một sofa hiện đại , vừa đẹp về thiết kế vừa mang lại giá trị thư giãn thực sự, MOCHI chính là lựa chọn đáng cân nhắc trong các giải pháp từ Nội Thất MOHO . Cảm hứng thiết kế Nội Thất MOHO&nbsp;không thiết kế một chiếc ghế, chúng tôi dệt nên một k Bảo hành theo chính sách nhà sản xuất; giao hàng và lắp đặt tận nhà. Sofa MOCHI - Chiếc Kén Gói Trọn Bình Yên Giữa nhịp sống nhiều áp lực, điều ta thật sự cần không chỉ là một chiếc sofa, mà là một nơi để thả lỏng -&nbs"
+  },
+  {
+   "MaSP": "SP130",
+   "text": "SP130 Ghế Sofa Gỗ Cao Su Tự Nhiên MOHO FYN 901 Phòng khách Nordic Craft Chất liệu: page,video_29pdIdsTiE4,active1,active2,KM 10% THÁNG 12,KM 10% T12,KM THƯỜNG T10 GHẾ SOFA GỖ CAO SU TỰ NHIÊN MOHO FYN 901&nbsp; 1. THÔNG SỐ KỸ THUẬT &nbsp; &nbsp; 2. CHI TIẾT VẬT LIỆU Vải bọc polyester&nbsp; Vải bọc polyester với đ ghế sofa gỗ cao su tự nhiên moho fyn 901 phòng khách sofa ngồi ghế sofa sofa băng page,video_29pdidstie4,active1,active2,km 10% tháng 12,km 10% t12,km thường t10 GHẾ SOFA GỖ CAO SU TỰ NHIÊN MOHO FYN 901&nbsp; 1. THÔNG SỐ KỸ THUẬT &nbsp; &nbsp; 2. CHI TIẾT VẬT LIỆU Vải bọc polyester&nbsp; Vải bọc polyester với độ bền đẹp cao, khả năng&nbsp;chống nhăn cực tốt, giúp ghế sofa FYN kháng bụi bẩn và nấm mốc, đồng thời&nbsp;người dùng&nbsp;cũng dễ dàng vệ sinh.&nbsp; &nbsp; Gỗ cao su tự nhiên Sofa sử dụng chất liệu gỗ cao su &nbsp;tự nhiên giúp ghế sofa FYN&nbsp;có khả năng chịu lực tốt và độ bền cao.&nbsp; Tấm phản Sử dụng gỗ công nghiệp Plywood có độ bền cao, đạt chuẩn CARB-P2 an toàn tuyệt đối cho người sức khỏe người dùng và đạt chứng nhận FSC bảo vệ và ph Bảo hành theo chính sách nhà sản xuất; giao hàng và lắp đặt tận nhà. GHẾ SOFA GỖ CAO SU TỰ NHIÊN MOHO FYN 901&nbsp; 1. THÔNG SỐ KỸ THUẬT &nbsp; &nbsp; 2. CHI TIẾT VẬT LIỆU Vải bọc polyester&nbsp; Vải bọc polyester với đ"
+  },
+  {
+   "MaSP": "SP131",
+   "text": "SP131 Ghế Sofa Góc Chữ L Gỗ Cao Su Tự Nhiên MOHO VLINE 601 Phòng khách WoodLine Chất liệu: page,active1,active2,KM THƯỜNG T10 &nbsp; CHI TIẾT VẬT&nbsp;LIỆU Gỗ tràm tự nhiên Ghế sofa VLINE 601 màu Nâu&nbsp;được làm bằng&nbsp; gỗ tràm &nbsp;tự nhiên đảm bảo vệ độ chắc chắn cao, ghế sofa góc chữ l gỗ cao su tự nhiên moho vline 601 phòng khách sofa ngồi ghế sofa sofa băng page,active1,active2,km thường t10 &nbsp; CHI TIẾT VẬT&nbsp;LIỆU Gỗ tràm tự nhiên Ghế sofa VLINE 601 màu Nâu&nbsp;được làm bằng&nbsp; gỗ tràm &nbsp;tự nhiên đảm bảo vệ độ chắc chắn cao, chống công vênh, mối mọt. Gỗ cao su tự nhiên Ghế sofa VLINE 601 màu tự nhiên được chế tác từ chất liệu&nbsp; gỗ cao su &nbsp; tạo sự dẻo dai, bền bỉ trong suốt thời gian sử dụng. Vải Polyester Vải bọc polyester chống nhăn, kháng bụi bẩn và nấm mốc, dễ dàng vệ sinh. Tấm phản Sử dụng gỗ công nghiệp Plywood có độ bền cao, đạt chuẩn CARB-P2 an toàn tuyệt đối cho người sức khỏe người dùng và đạt chứng nhận FSC bảo vệ và phát triển rừng bền vững. * Mộ Bảo hành theo chính sách nhà sản xuất; giao hàng và lắp đặt tận nhà. &nbsp; CHI TIẾT VẬT&nbsp;LIỆU Gỗ tràm tự nhiên Ghế sofa VLINE 601 màu Nâu&nbsp;được làm bằng&nbsp; gỗ tràm &nbsp;tự nhiên đảm bảo vệ độ chắc chắn cao,"
+  },
+  {
+   "MaSP": "SP132",
+   "text": "SP132 Sofa Phòng Khách Hiện Đại KLINE Phòng khách Atelier Home Chất liệu: page,KM THƯỜNG T10,video_3zdNDLycjWM Sofa Phòng Khách Hiện Đại KLINE&nbsp; Phong Cách Hàn&nbsp;Tối Giản - Thoải Mái Nghỉ Ngơi Đặc điểm nổi bật Chất liệu cao cấp&nbsp;chống bám bẩn Phiên b sofa phòng khách hiện đại kline phòng khách sofa ngồi ghế sofa sofa băng page,km thường t10,video_3zdndlycjwm Sofa Phòng Khách Hiện Đại KLINE&nbsp; Phong Cách Hàn&nbsp;Tối Giản - Thoải Mái Nghỉ Ngơi Đặc điểm nổi bật Chất liệu cao cấp&nbsp;chống bám bẩn Phiên bản Vải sợi tổng hợp (100% Polyester): -&nbsp;Trải nghiệm: Bề mặt mềm mại, thoáng khí, tạo cảm giác ấm cúng và gần gũi. &nbsp;Ưu điểm: Tính năng trượt nước, chống bám bẩn hiệu quả, bền màu và rất thân thiện với gia đình có thú cưng. Phiên bản Da Microfiber PU cao cấp: - Trải nghiệm: Bề mặt mịn màng, mát mẻ, mang đến vẻ đẹp sang trọng và đẳng cấp cho không gian. - Ưu điểm: Khả năng chống trầy xước tốt, kháng nước và cực kỳ dễ dàng vệ sinh - chỉ cần Bảo hành theo chính sách nhà sản xuất; giao hàng và lắp đặt tận nhà. Sofa Phòng Khách Hiện Đại KLINE&nbsp; Phong Cách Hàn&nbsp;Tối Giản - Thoải Mái Nghỉ Ngơi Đặc điểm nổi bật Chất liệu cao cấp&nbsp;chống bám bẩn Phiên b"
+  },
+  {
+   "MaSP": "SP133",
+   "text": "SP133 Ghế sofa góc MOHO VLINE 601 màu xám đậm Phòng khách HZ Signature Chất liệu: page,video_HDyeOomZ0wo,active1,active2,#MOHOOULET,UBEDA & GRENAA Ghế Sofa Góc Gỗ Cao Su Tự Nhiên MOHO VLINE 601 Màu Xám Đậm 1. THÔNG SỐ KỸ THUẬT &nbsp; 2. CHI TIẾT VẬT LIỆU Vải Polyester Sofa VLINE sử dụng vải bọc p ghế sofa góc moho vline 601 màu xám đậm phòng khách sofa ngồi ghế sofa sofa băng page,video_hdyeoomz0wo,active1,active2,#mohooulet,ubeda & grenaa Ghế Sofa Góc Gỗ Cao Su Tự Nhiên MOHO VLINE 601 Màu Xám Đậm 1. THÔNG SỐ KỸ THUẬT &nbsp; 2. CHI TIẾT VẬT LIỆU Vải Polyester Sofa VLINE sử dụng vải bọc polyester chống nhăn, kháng bụi bẩn và nấm mốc, dễ dàng vệ sinh. &nbsp; Gỗ cao su tự nhiên Sử dụng chất liệu&nbsp; gỗ cao su &nbsp;giúp ghế sofa VLINE có khả năng chịu lực tốt và độ bền cao. Tấm&nbsp;phản Plywood Sử dụng gỗ công nghiệp Plywood có độ bền cao, đạt chuẩn CARB-P2 an toàn tuyệt đối cho người sức khỏe người dùng và đạt chứng nhận FSC bảo vệ và phát triển rừng bền vững. * Một số sản phẩm sử dụng gỗ tự nhiên có thể xuất hiện mắt gỗ ngẫu n Bảo hành theo chính sách nhà sản xuất; giao hàng và lắp đặt tận nhà. Ghế Sofa Góc Gỗ Cao Su Tự Nhiên MOHO VLINE 601 Màu Xám Đậm 1. THÔNG SỐ KỸ THUẬT &nbsp; 2. CHI TIẾT VẬT LIỆU Vải Polyester Sofa VLINE sử dụng vải bọc p"
+  },
+  {
+   "MaSP": "SP134",
+   "text": "SP134 Sofa băng Lilo Classic Phòng khách Nordic Craft Chất liệu: 2–3 chỗ,Lilo,Soft Modern,Phòng khách,Tùy chỉnh,Lilo Classic,Sofa băng Sofa băng Lilo Classic của Pin On Living: thiết kế cân đối với hai tay vịn và gối ôm trụ đặc trưng, kết hợp đường bo cong mềm tạo cảm giác ấm áp và th sofa băng lilo classic phòng khách sofa ngồi ghế sofa sofa băng 2–3 chỗ,lilo,soft modern,phòng khách,tùy chỉnh,lilo classic,sofa băng Sofa băng Lilo Classic của Pin On Living: thiết kế cân đối với hai tay vịn và gối ôm trụ đặc trưng, kết hợp đường bo cong mềm tạo cảm giác ấm áp và thư giãn. Thông số và cấu tạo Kiểu dáng Sofa băng Kích thước tổng thể Dài 2100 × Rộng 900 × Cao 780 mm Sức chứa 2–3 người Khung Gỗ dầu Đệm ngồi Mousse D40, layer lò xo Chân Chân trụ tròn bọc vải 180 mm Cấu hình 2 tay vịn Lựa chọn cấu hình Chọn các thuộc tính trong cấu hình sản phẩm để xem giá tương ứng. Nếu cần kích thước hoặc chất liệu bọc ngoài cấu hình có sẵn, vui lòng liên hệ Pin On Living để được tư vấn và xác nhận giá trước khi đặt hàng. Bảo hành theo chính sách nhà sản xuất; giao hàng và lắp đặt tận nhà. Sofa băng Lilo Classic của Pin On Living: thiết kế cân đối với hai tay vịn và gối ôm trụ đặc trưng, kết hợp đường bo cong mềm tạo cảm giác ấm áp và th"
+  },
+  {
+   "MaSP": "SP135",
+   "text": "SP135 Sofa băng Lino Trio Phòng khách WoodLine Chất liệu: Phòng khách,Lino,Tùy chỉnh,Sofa băng,Lino Trio,3 Module Sofa băng Lino Trio của Pin On Living: ba module với form thấp, các khối đệm bo mềm và bề mặt ngồi rộng, phù hợp phòng khách lớn hoặc nhu cầu nhiều ch sofa băng lino trio phòng khách sofa ngồi ghế sofa sofa băng phòng khách,lino,tùy chỉnh,sofa băng,lino trio,3 module Sofa băng Lino Trio của Pin On Living: ba module với form thấp, các khối đệm bo mềm và bề mặt ngồi rộng, phù hợp phòng khách lớn hoặc nhu cầu nhiều chỗ ngồi. Thông số và cấu tạo Kiểu dáng Sofa băng Kích thước tổng thể Dài 2640 × Rộng 960 × Cao 720 mm Sức chứa 3–4 người Khung Gỗ dầu Đệm ngồi Mousse D40, layer lò xo Chân Chân nhựa đen 30 mm Cấu hình 3 module Lựa chọn cấu hình Chọn các thuộc tính trong cấu hình sản phẩm để xem giá tương ứng. Nếu cần kích thước hoặc chất liệu bọc ngoài cấu hình có sẵn, vui lòng liên hệ Pin On Living để được tư vấn và xác nhận giá trước khi đặt hàng. Bảo hành theo chính sách nhà sản xuất; giao hàng và lắp đặt tận nhà. Sofa băng Lino Trio của Pin On Living: ba module với form thấp, các khối đệm bo mềm và bề mặt ngồi rộng, phù hợp phòng khách lớn hoặc nhu cầu nhiều ch"
+  },
+  {
+   "MaSP": "SP136",
+   "text": "SP136 Sofa băng Lino Duo Phòng khách Atelier Home Chất liệu: Lino Duo,Tùy chỉnh,Phòng khách,2 Module,Lino,Sofa băng,2–3 chỗ Sofa băng Lino Duo của Pin On Living: hai module với form thấp, đường bo mềm và đệm ngồi rộng tạo cảm giác gọn gàng, thư giãn và dễ bố trí. Thông số v sofa băng lino duo phòng khách sofa ngồi ghế sofa sofa băng lino duo,tùy chỉnh,phòng khách,2 module,lino,sofa băng,2–3 chỗ Sofa băng Lino Duo của Pin On Living: hai module với form thấp, đường bo mềm và đệm ngồi rộng tạo cảm giác gọn gàng, thư giãn và dễ bố trí. Thông số và cấu tạo Kiểu dáng Sofa băng Kích thước tổng thể Dài 1920 × Rộng 960 × Cao 720 mm Sức chứa 2–3 người Khung Gỗ dầu Đệm ngồi Mousse D40, layer lò xo Chân Chân nhựa đen 30 mm Cấu hình 2 module Lựa chọn cấu hình Chọn các thuộc tính trong cấu hình sản phẩm để xem giá tương ứng. Nếu cần kích thước hoặc chất liệu bọc ngoài cấu hình có sẵn, vui lòng liên hệ Pin On Living để được tư vấn và xác nhận giá trước khi đặt hàng. Bảo hành theo chính sách nhà sản xuất; giao hàng và lắp đặt tận nhà. Sofa băng Lino Duo của Pin On Living: hai module với form thấp, đường bo mềm và đệm ngồi rộng tạo cảm giác gọn gàng, thư giãn và dễ bố trí. Thông số v"
+  },
+  {
+   "MaSP": "SP137",
+   "text": "SP137 Sofa băng Mood Trio Open Phòng khách HZ Signature Chất liệu: Tùy chỉnh,Sofa băng,Phòng khách lớn,3 Module,Mood Trio Open,Mood Sofa băng Mood Trio Open của Pin On Living: ba module với bố cục mở, các khối đệm phồng và bề mặt ngồi dài phù hợp nhu cầu nằm thư giãn hoặc phòng khá sofa băng mood trio open phòng khách sofa ngồi ghế sofa sofa băng tùy chỉnh,sofa băng,phòng khách lớn,3 module,mood trio open,mood Sofa băng Mood Trio Open của Pin On Living: ba module với bố cục mở, các khối đệm phồng và bề mặt ngồi dài phù hợp nhu cầu nằm thư giãn hoặc phòng khách lớn. Thông số và cấu tạo Kiểu dáng Sofa băng Kích thước tổng thể Dài 2800 × Rộng 820 × Cao 720 mm Sức chứa 3–4 người Khung Gỗ dầu Đệm ngồi Mousse D40, layer lò xo Chân Chân nhựa đen 30 mm Cấu hình 3 module · bố cục mở Lựa chọn cấu hình Chọn các thuộc tính trong cấu hình sản phẩm để xem giá tương ứng. Nếu cần kích thước hoặc chất liệu bọc ngoài cấu hình có sẵn, vui lòng liên hệ Pin On Living để được tư vấn và xác nhận giá trước khi đặt hàng. Bảo hành theo chính sách nhà sản xuất; giao hàng và lắp đặt tận nhà. Sofa băng Mood Trio Open của Pin On Living: ba module với bố cục mở, các khối đệm phồng và bề mặt ngồi dài phù hợp nhu cầu nằm thư giãn hoặc phòng khá"
+  },
+  {
+   "MaSP": "SP138",
+   "text": "SP138 Ghế Sofa Góc Gỗ Cao Su Tự Nhiên MOHO VLINE 601 Phòng khách Nordic Craft Chất liệu: page,video_HDyeOomZ0wo,active1,active2,#NORMALPRODUCT,KM T8 - NORMAL,KM T8 - NORMAL PRODUCT,KM THƯỜNG T10,KM 10% THÁNG 12,KM 10% T12 GHẾ SOFA&nbsp; &nbsp;GÓC GỖ CAO SU TỰ NHIÊN MOHO VLINE 601 1. THÔNG SỐ KỸ THUẬT &nbsp; 2. CHI TIẾT VẬT LIỆU Vải Polyester Sofa VLINE sử dụng vải bọc p ghế sofa góc gỗ cao su tự nhiên moho vline 601 phòng khách sofa ngồi ghế sofa sofa băng page,video_hdyeoomz0wo,active1,active2,#normalproduct,km t8 - normal,km t8 - normal product,km thường t10,km 10% tháng 12,km 10% t12 GHẾ SOFA&nbsp; &nbsp;GÓC GỖ CAO SU TỰ NHIÊN MOHO VLINE 601 1. THÔNG SỐ KỸ THUẬT &nbsp; 2. CHI TIẾT VẬT LIỆU Vải Polyester Sofa VLINE sử dụng vải bọc polyester chống nhăn, kháng bụi bẩn và nấm mốc, dễ dàng vệ sinh. &nbsp; Gỗ cao su tự nhiên Sử dụng chất liệu&nbsp; gỗ cao su &nbsp;giúp ghế sofa VLINE có khả năng chịu lực tốt và độ bền cao. Tấm&nbsp;phản Sử dụng gỗ công nghiệp Plywood có độ bền cao, đạt chuẩn CARB-P2 an toàn tuyệt đối cho người sức khỏe người dùng và đạt chứng nhận FSC bảo vệ và phát triển rừng bền vững. * Một số sản phẩm sử dụng gỗ tự nhiên có thể xuất hiện mắt gỗ ngẫu nhiên và  Bảo hành theo chính sách nhà sản xuất; giao hàng và lắp đặt tận nhà. GHẾ SOFA&nbsp; &nbsp;GÓC GỖ CAO SU TỰ NHIÊN MOHO VLINE 601 1. THÔNG SỐ KỸ THUẬT &nbsp; 2. CHI TIẾT VẬT LIỆU Vải Polyester Sofa VLINE sử dụng vải bọc p"
+  },
+  {
+   "MaSP": "SP139",
+   "text": "SP139 Sofa băng Lilo Open Phòng khách WoodLine Chất liệu: Lilo Open,Sofa băng,Tùy chỉnh,Open End,Phòng khách,2–3 chỗ,Lilo Sofa băng Lilo Open của Pin On Living: thiết kế bất đối xứng với một tay vịn và một đầu mở, kết hợp gối ôm trụ tạo bề mặt ngồi thoáng và linh hoạt hơn sofa băng lilo open phòng khách sofa ngồi ghế sofa sofa băng lilo open,sofa băng,tùy chỉnh,open end,phòng khách,2–3 chỗ,lilo Sofa băng Lilo Open của Pin On Living: thiết kế bất đối xứng với một tay vịn và một đầu mở, kết hợp gối ôm trụ tạo bề mặt ngồi thoáng và linh hoạt hơn. Thông số và cấu tạo Kiểu dáng Sofa băng Kích thước tổng thể Dài 2100 × Rộng 900 × Cao 780 mm Sức chứa 2–3 người Khung Gỗ dầu Đệm ngồi Mousse D40, layer lò xo Chân Chân trụ bọc vải 180 mm Cấu hình 1 tay vịn · đầu mở Lựa chọn cấu hình Chọn các thuộc tính trong cấu hình sản phẩm để xem giá tương ứng. Nếu cần kích thước hoặc chất liệu bọc ngoài cấu hình có sẵn, vui lòng liên hệ Pin On Living để được tư vấn và xác nhận giá trước khi đặt hàng. Bảo hành theo chính sách nhà sản xuất; giao hàng và lắp đặt tận nhà. Sofa băng Lilo Open của Pin On Living: thiết kế bất đối xứng với một tay vịn và một đầu mở, kết hợp gối ôm trụ tạo bề mặt ngồi thoáng và linh hoạt hơn"
+  },
+  {
+   "MaSP": "SP140",
+   "text": "SP140 Sofa băng Laura Phòng khách Atelier Home Chất liệu: Tùy chỉnh,2–3 chỗ,Soft Modern,Laura,Sofa băng,Phòng khách Sofa băng Laura của Pin On Living: lưng tựa và tay vịn bo cong liền khối kết hợp đệm ngồi rộng tạo tổng thể mềm mại, liền mạch và thanh lịch. Thông số sofa băng laura phòng khách sofa ngồi ghế sofa sofa băng tùy chỉnh,2–3 chỗ,soft modern,laura,sofa băng,phòng khách Sofa băng Laura của Pin On Living: lưng tựa và tay vịn bo cong liền khối kết hợp đệm ngồi rộng tạo tổng thể mềm mại, liền mạch và thanh lịch. Thông số và cấu tạo Kiểu dáng Sofa băng Kích thước tổng thể Dài 2000 × Rộng 820 × Cao 760 mm Sức chứa 2–3 người Khung Gỗ dầu Đệm ngồi Mousse D40, layer lò xo Chân Chân nhựa đen 30 mm Lựa chọn cấu hình Chọn các thuộc tính trong cấu hình sản phẩm để xem giá tương ứng. Nếu cần kích thước hoặc chất liệu bọc ngoài cấu hình có sẵn, vui lòng liên hệ Pin On Living để được tư vấn và xác nhận giá trước khi đặt hàng. Bảo hành theo chính sách nhà sản xuất; giao hàng và lắp đặt tận nhà. Sofa băng Laura của Pin On Living: lưng tựa và tay vịn bo cong liền khối kết hợp đệm ngồi rộng tạo tổng thể mềm mại, liền mạch và thanh lịch. Thông số"
+  },
+  {
+   "MaSP": "SP141",
+   "text": "SP141 Ghế Sofa HOBRO 301 Bên Trái Phòng khách HZ Signature Chất liệu: sofa gỗ,key_Nội Thất MOHO; ghế sofa,ghế sofa,sofa,sofa gỗ cao cấp,key_Nội Thất MOHO; đệm; vải bọc; ghế sofa,key_Nội Thất MOHO; sofa,sofa đẹp,#Sofa,key_nội thất; nội thất moho; sofa; ghế sofa; ghế sofa gỗ,#NORMALPRODUCT,KM T8 - NORMAL,KM T8 - NORMAL PRODUCT,KM THƯỜNG T10,KM 10% THÁNG 12,KM 10% T12 GHẾ SOFA HOBRO 301 MÀU NÂU 1M8 (BÊN TRÁI) &nbsp; 1. Thông số kỹ thuật 2. Chi tiết nguyên vật liệu - Vải Polyester Ghế có màu xám đậm nâng tầm thẩm mỹ  ghế sofa hobro 301 bên trái phòng khách sofa ngồi ghế sofa sofa băng sofa gỗ,key_nội thất moho; ghế sofa,ghế sofa,sofa,sofa gỗ cao cấp,key_nội thất moho; đệm; vải bọc; ghế sofa,key_nội thất moho; sofa,sofa đẹp,#sofa,key_nội thất; nội thất moho; sofa; ghế sofa; ghế sofa gỗ,#normalproduct,km t8 - normal,km t8 - normal product,km thường t10,km 10% thá GHẾ SOFA HOBRO 301 MÀU NÂU 1M8 (BÊN TRÁI) &nbsp; 1. Thông số kỹ thuật 2. Chi tiết nguyên vật liệu - Vải Polyester Ghế có màu xám đậm nâng tầm thẩm mỹ và không gian nội thất phòng khách nhà bạn. - Gỗ cao su tự nhiên Nội Thất MOHO sử dụng chất liệu&nbsp; gỗ cao su &nbsp;giúp ghế sofa gỗ Hobro có khả năng chịu lực tốt và độ bền cao. * Một số sản phẩm sử dụng gỗ tự nhiên có thể xuất hiện mắt gỗ ngẫu nhiên và vân gỗ trên bề mặt mỗi sản phẩm sẽ khác nhau – điều này là hoàn toàn tự nhiên, tạo nên sự độc đáo riêng cho từng sản phẩm. Vì vậy MOHO sẽ không áp dụng các chính sách đổi trả, bảo hành và bảo  Bảo hành theo chính sách nhà sản xuất; giao hàng và lắp đặt tận nhà. GHẾ SOFA HOBRO 301 MÀU NÂU 1M8 (BÊN TRÁI) &nbsp; 1. Thông số kỹ thuật 2. Chi tiết nguyên vật liệu - Vải Polyester Ghế có màu xám đậm nâng tầm thẩm mỹ "
+  },
+  {
+   "MaSP": "SP142",
+   "text": "SP142 Sofa băng Jona Trio Open Phòng khách Nordic Craft Chất liệu: Jona,Jona Trio Open,Open End,Sofa băng,3 Module,Tùy chỉnh Sofa băng Jona Trio Open của Pin On Living: ba module với một tay vịn và một đầu mở tạo bề mặt ngồi rộng rãi, phù hợp phòng khách lớn hoặc gia đình nh sofa băng jona trio open phòng khách sofa ngồi ghế sofa sofa băng jona,jona trio open,open end,sofa băng,3 module,tùy chỉnh Sofa băng Jona Trio Open của Pin On Living: ba module với một tay vịn và một đầu mở tạo bề mặt ngồi rộng rãi, phù hợp phòng khách lớn hoặc gia đình nhiều người. Thông số và cấu tạo Kiểu dáng Sofa băng Kích thước tổng thể Dài 2880 × Rộng 1000 × Cao 720 mm Sức chứa 3–4 người Khung Gỗ dầu Đệm ngồi Mousse D40, layer lò xo Chân Chân nhựa đen 30 mm Cấu hình 3 module · 1 tay vịn · đầu mở Lựa chọn cấu hình Chọn các thuộc tính trong cấu hình sản phẩm để xem giá tương ứng. Nếu cần kích thước hoặc chất liệu bọc ngoài cấu hình có sẵn, vui lòng liên hệ Pin On Living để được tư vấn và xác nhận giá trước khi Bảo hành theo chính sách nhà sản xuất; giao hàng và lắp đặt tận nhà. Sofa băng Jona Trio Open của Pin On Living: ba module với một tay vịn và một đầu mở tạo bề mặt ngồi rộng rãi, phù hợp phòng khách lớn hoặc gia đình nh"
+  },
+  {
+   "MaSP": "SP143",
+   "text": "SP143 Sofa băng Jona Duo Open Phòng khách WoodLine Chất liệu: Sofa băng,Tùy chỉnh,2–3 chỗ,Jona,Jona Duo Open,2 Module,Open End Sofa băng Jona Duo Open của Pin On Living: hai module với một tay vịn và một đầu mở tạo bề mặt ngồi thoáng, linh hoạt hơn cho nhu cầu ngồi hoặc nằm th sofa băng jona duo open phòng khách sofa ngồi ghế sofa sofa băng sofa băng,tùy chỉnh,2–3 chỗ,jona,jona duo open,2 module,open end Sofa băng Jona Duo Open của Pin On Living: hai module với một tay vịn và một đầu mở tạo bề mặt ngồi thoáng, linh hoạt hơn cho nhu cầu ngồi hoặc nằm thư giãn. Thông số và cấu tạo Kiểu dáng Sofa băng Kích thước tổng thể Dài 2200 × Rộng 1000 × Cao 720 mm Sức chứa 2–3 người Khung Gỗ dầu Đệm ngồi Mousse D40, layer lò xo Chân Chân nhựa đen 30 mm Cấu hình 2 module · 1 tay vịn · đầu mở Lựa chọn cấu hình Chọn các thuộc tính trong cấu hình sản phẩm để xem giá tương ứng. Nếu cần kích thước hoặc chất liệu bọc ngoài cấu hình có sẵn, vui lòng liên hệ Pin On Living để được tư vấn và xác nhận giá trước khi đặ Bảo hành theo chính sách nhà sản xuất; giao hàng và lắp đặt tận nhà. Sofa băng Jona Duo Open của Pin On Living: hai module với một tay vịn và một đầu mở tạo bề mặt ngồi thoáng, linh hoạt hơn cho nhu cầu ngồi hoặc nằm th"
+  },
+  {
+   "MaSP": "SP144",
+   "text": "SP144 Sofa băng Alba Open Phòng khách Atelier Home Chất liệu: Sofa băng,Phòng khách,Alba,Alba Open,2–3 chỗ,Tùy chỉnh Sofa băng Alba Open của Pin On Living: form bo mềm với một tay vịn và một đầu mở tạo bố cục thoáng, linh hoạt hơn cho nhu cầu ngồi hoặc nằm thư giãn.  sofa băng alba open phòng khách sofa ngồi ghế sofa sofa băng sofa băng,phòng khách,alba,alba open,2–3 chỗ,tùy chỉnh Sofa băng Alba Open của Pin On Living: form bo mềm với một tay vịn và một đầu mở tạo bố cục thoáng, linh hoạt hơn cho nhu cầu ngồi hoặc nằm thư giãn. Thông số và cấu tạo Kiểu dáng Sofa băng Kích thước tổng thể Dài 2350 × Rộng 1070 × Cao 700 mm Sức chứa 2–3 người Khung Gỗ dầu Đệm ngồi Mousse D40, layer lò xo Chân Chân nhựa đen 30 mm Cấu hình 1 module · 1 tay vịn · đầu mở Lựa chọn cấu hình Chọn các thuộc tính trong cấu hình sản phẩm để xem giá tương ứng. Nếu cần kích thước hoặc chất liệu bọc ngoài cấu hình có sẵn, vui lòng liên hệ Pin On Living để được tư vấn và xác nhận giá trước khi đặt hàng. Bảo hành theo chính sách nhà sản xuất; giao hàng và lắp đặt tận nhà. Sofa băng Alba Open của Pin On Living: form bo mềm với một tay vịn và một đầu mở tạo bố cục thoáng, linh hoạt hơn cho nhu cầu ngồi hoặc nằm thư giãn. "
+  },
+  {
+   "MaSP": "SP145",
+   "text": "SP145 Sofa băng Map Trio Phòng khách HZ Signature Chất liệu: Map,Map Trio,Sofa băng,Tùy chỉnh,Phòng khách,3 Module Sofa băng Map Trio của Pin On Living: ba module với form thấp, tay vịn bo rộng và không gian ngồi mở rộng, phù hợp phòng khách lớn hoặc nhu cầu nhiều  sofa băng map trio phòng khách sofa ngồi ghế sofa sofa băng map,map trio,sofa băng,tùy chỉnh,phòng khách,3 module Sofa băng Map Trio của Pin On Living: ba module với form thấp, tay vịn bo rộng và không gian ngồi mở rộng, phù hợp phòng khách lớn hoặc nhu cầu nhiều chỗ ngồi. Thông số và cấu tạo Kiểu dáng Sofa băng Kích thước tổng thể Dài 2680 × Rộng 900 × Cao 750 mm Sức chứa 3–4 người Khung Gỗ dầu Đệm ngồi Mousse D40, layer lò xo Chân Chân nhựa đen 30 mm Cấu hình 3 module Lựa chọn cấu hình Chọn các thuộc tính trong cấu hình sản phẩm để xem giá tương ứng. Nếu cần kích thước hoặc chất liệu bọc ngoài cấu hình có sẵn, vui lòng liên hệ Pin On Living để được tư vấn và xác nhận giá trước khi đặt hàng. Bảo hành theo chính sách nhà sản xuất; giao hàng và lắp đặt tận nhà. Sofa băng Map Trio của Pin On Living: ba module với form thấp, tay vịn bo rộng và không gian ngồi mở rộng, phù hợp phòng khách lớn hoặc nhu cầu nhiều "
+  },
+  {
+   "MaSP": "SP146",
+   "text": "SP146 Sofa băng Cloud Trio Phòng khách Nordic Craft Chất liệu: Phòng khách,Sofa băng,Tùy chỉnh,Cloud Trio,3 Module,Cloud Sofa băng Cloud Trio của Pin On Living: ba module với các khối đệm bo tròn, tay vịn rộng và dáng thấp mang lại không gian ngồi thoải mái hơn cho phòng sofa băng cloud trio phòng khách sofa ngồi ghế sofa sofa băng phòng khách,sofa băng,tùy chỉnh,cloud trio,3 module,cloud Sofa băng Cloud Trio của Pin On Living: ba module với các khối đệm bo tròn, tay vịn rộng và dáng thấp mang lại không gian ngồi thoải mái hơn cho phòng khách lớn. Thông số và cấu tạo Kiểu dáng Sofa băng Kích thước tổng thể Dài 3450 × Rộng 950 × Cao 750 mm Sức chứa 3–4 người Khung Gỗ dầu Đệm ngồi Mousse D40, layer lò xo Chân Chân nhựa 30 mm Cấu hình 3 module Lựa chọn cấu hình Chọn các thuộc tính trong cấu hình sản phẩm để xem giá tương ứng. Nếu cần kích thước hoặc chất liệu bọc ngoài cấu hình có sẵn, vui lòng liên hệ Pin On Living để được tư vấn và xác nhận giá trước khi đặt hàng. Bảo hành theo chính sách nhà sản xuất; giao hàng và lắp đặt tận nhà. Sofa băng Cloud Trio của Pin On Living: ba module với các khối đệm bo tròn, tay vịn rộng và dáng thấp mang lại không gian ngồi thoải mái hơn cho phòng"
+  },
+  {
+   "MaSP": "SP147",
+   "text": "SP147 Sofa băng Mood Duo Phòng khách WoodLine Chất liệu: 2 Module,Mood,Tùy chỉnh,2–3 chỗ,Mood Duo,Phòng khách,Sofa băng Sofa băng Mood Duo của Pin On Living: hai module với các khối đệm phồng, lưng tựa và tay vịn bo liền mạch tạo cảm giác mềm mại, gọn gàng và thư giãn.  sofa băng mood duo phòng khách sofa ngồi ghế sofa sofa băng 2 module,mood,tùy chỉnh,2–3 chỗ,mood duo,phòng khách,sofa băng Sofa băng Mood Duo của Pin On Living: hai module với các khối đệm phồng, lưng tựa và tay vịn bo liền mạch tạo cảm giác mềm mại, gọn gàng và thư giãn. Thông số và cấu tạo Kiểu dáng Sofa băng Kích thước tổng thể Dài 1800 × Rộng 820 × Cao 720 mm Sức chứa 2–3 người Khung Gỗ dầu Đệm ngồi Mousse D40, layer lò xo Chân Chân nhựa đen 30 mm Cấu hình 2 module Lựa chọn cấu hình Chọn các thuộc tính trong cấu hình sản phẩm để xem giá tương ứng. Nếu cần kích thước hoặc chất liệu bọc ngoài cấu hình có sẵn, vui lòng liên hệ Pin On Living để được tư vấn và xác nhận giá trước khi đặt hàng. Bảo hành theo chính sách nhà sản xuất; giao hàng và lắp đặt tận nhà. Sofa băng Mood Duo của Pin On Living: hai module với các khối đệm phồng, lưng tựa và tay vịn bo liền mạch tạo cảm giác mềm mại, gọn gàng và thư giãn. "
+  },
+  {
+   "MaSP": "SP148",
+   "text": "SP148 Sofa băng Mood Trio Phòng khách Atelier Home Chất liệu: Tùy chỉnh,Sofa băng,3 Module,Phòng khách,Mood Trio,Mood Sofa băng Mood Trio của Pin On Living: ba module với các khối đệm phồng lớn, lưng tựa và tay vịn bo liền mạch mang lại không gian ngồi rộng rãi hơn. T sofa băng mood trio phòng khách sofa ngồi ghế sofa sofa băng tùy chỉnh,sofa băng,3 module,phòng khách,mood trio,mood Sofa băng Mood Trio của Pin On Living: ba module với các khối đệm phồng lớn, lưng tựa và tay vịn bo liền mạch mang lại không gian ngồi rộng rãi hơn. Thông số và cấu tạo Kiểu dáng Sofa băng Kích thước tổng thể Dài 2600 × Rộng 820 × Cao 720 mm Sức chứa 3–4 người Khung Gỗ dầu Đệm ngồi Mousse D40, layer lò xo Chân Chân nhựa đen 30 mm Cấu hình 3 module Lựa chọn cấu hình Chọn các thuộc tính trong cấu hình sản phẩm để xem giá tương ứng. Nếu cần kích thước hoặc chất liệu bọc ngoài cấu hình có sẵn, vui lòng liên hệ Pin On Living để được tư vấn và xác nhận giá trước khi đặt hàng. Bảo hành theo chính sách nhà sản xuất; giao hàng và lắp đặt tận nhà. Sofa băng Mood Trio của Pin On Living: ba module với các khối đệm phồng lớn, lưng tựa và tay vịn bo liền mạch mang lại không gian ngồi rộng rãi hơn. T"
   }
  ]
 }

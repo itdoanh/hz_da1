@@ -61,43 +61,77 @@ function personalizedProducts(n){
 function bestProducts(n){var p=S().getProducts().filter(function(x){return x.TrangThai==='Hoạt động';}); return topBy(p,function(a,b){return (b.LuotBan||0)-(a.LuotBan||0);},n||4);}
 
 var lastProduct=null;
-var TYPE_PHRASES=['ban an','ban tra','ban lam viec','ban trang diem','giuong ngu','tu quan ao','den ban','den san','den tran','ke tivi','ke sach','ghe an','sofa goc','ban ghe'];
-var TYPE_NOUNS=['sofa','ban','ghe','giuong','tu','ke','den','rem','nem','tham','tranh','guong','chau','bang','doi','bo'];
-function detectTypeTokens(n){
-  for(var i=0;i<TYPE_PHRASES.length;i++){var ph=TYPE_PHRASES[i]; if((' '+n+' ').indexOf(' '+ph+' ')>=0||n.indexOf(ph)>=0)return ph.split(' ');}
-  for(var j=0;j<TYPE_NOUNS.length;j++){var w=TYPE_NOUNS[j]; var r=new RegExp('\\b'+w+'\\b'); if(r.test(n))return [w];}
+// --- Semantic furniture type classifier -----------------------------------
+// "sofa" (bare / ghế sofa / sofa băng / sofa góc) = chỗ ngồi.
+// "bàn sofa" / "bàn trà" = BÀN, không phải sofa. Phân loại theo HEAD NOUN.
+var QUERY_TYPE_RULES=[
+  {re:/\bban sofa\b|\bban tra\b|\bban ghe\b/, type:'ban-sofa'},
+  {re:/\bsofa goc\b|\bsofa bo goc\b|\bghe sofa goc\b|\bsofa góc\b/, type:'sofa'},
+  {re:/\bsofa\b|\bghe sofa\b|\bsofa băng\b|\bsofa bang\b|\bsofa don\b|\bsofa đơn\b|\bghe thu gian\b/, type:'sofa'},
+  {re:/\bban an\b|\bban ghe an\b|\bban ăn\b/, type:'ban-an'},
+  {re:/\bban lam viec\b|\bban học\b|\bvăn phòng\b/, type:'ban'},
+  {re:/\bban\b/, type:'ban'},
+  {re:/\bghe an\b|\bghe ăn\b/, type:'ghe-an'},
+  {re:/\bghe\b|\bdao\b/, type:'ghe'},
+  {re:/\bgiuong\b|\bgiường\b/, type:'giuong'},
+  {re:/\btu\b|\btủ\b/, type:'tu'},
+  {re:/\bke\b|\bkệ\b/, type:'ke'},
+  {re:/\bden\b|\bđèn\b/, type:'den'},
+  {re:/\btham\b|\bthảm\b|\brem\b|\brèm\b|\btranh\b|\bguong\b|\bgương\b|\bchau\b|\bchậu\b/, type:'decor'},
+  {re:/\bnem\b|\bnệm\b|\bgối\b|\bgoi\b/, type:'nem'}
+];
+function detectType(n){
+  // Bỏ các vế phủ định: "sofa không phải bàn sofa" → chỉ còn "sofa".
+  var clean=String(n||'').replace(/khong\s*(phai|muon|lay|can|ung y)[^,.!?]*/g,' ')
+                         .replace(/loai\s*(bo|trung)[^,.!?]*/g,' ')
+                         .replace(/chi\s*(lay|can|muon)\s*(ban|ghe|sofa|giuong|tu|ke|den)[^,.!?]*/g,' ');
+  for(var i=0;i<QUERY_TYPE_RULES.length;i++){if(QUERY_TYPE_RULES[i].re.test(clean))return QUERY_TYPE_RULES[i].type;}
   return null;
 }
-function detectRoomDM(n){
-  if(/phong khach|khach/.test(n))return 'DM01';
-  if(/phong ngu|giuong ngu/.test(n))return 'DM02';
-  if(/phong an/.test(n))return 'DM03';
-  if(/lam viec|van phong/.test(n))return 'DM04';
-  if(/trang tri|decor/.test(n))return 'DM05';
-  return null;
+// Backward-compatible wrapper (used by older call sites).
+function detectTypeTokens(n){var t=detectType(n); if(!t)return null; return t==='ban-sofa'?['ban']:t.split('-');}
+// Classify a product by its NAME (title), not by keywords — keywords of a
+// "Bàn sofa Chandler" contain "sofa" but it is still a table.
+function productType(p){
+  var t=norm(p.TenSP||'');
+  if(/^ban sofa\b|^ban tra\b/.test(t))return 'ban-sofa';
+  if(/^sofa\b|^ghe sofa\b|^ghế sofa\b/.test(t))return 'sofa';
+  if(/^ban an\b|^ban ghe an\b/.test(t))return 'ban-an';
+  if(/^ghe an\b/.test(t))return 'ghe-an';
+  if(/^ban\b/.test(t))return 'ban';
+  if(/^ghe\b|^dao\b/.test(t))return 'ghe';
+  if(/^giuong\b|^combo giuong\b/.test(t))return 'giuong';
+  if(/^tu\b|^tủ\b/.test(t))return 'tu';
+  if(/^ke\b|^kệ\b/.test(t))return 'ke';
+  if(/^den\b|^đèn\b/.test(t))return 'den';
+  if(/^nem\b|^gối\b|^goi\b/.test(t))return 'nem';
+  if(/^tham\b|^rem\b|^tranh\b|^guong\b|^gương\b|^chau\b/.test(t))return 'decor';
+  return 'other';
 }
-function detectMaterialPhrase(n){
-  var mats=['go oc cho','go soi','go tu nhien','go cong nghiep','da that','da pu','vai nhung','vai linen','boucle','nhung','linen','tuan? lam'];
-  for(var i=0;i<mats.length;i++){if(mats[i].indexOf('?')<0&&n.indexOf(mats[i])>=0)return mats[i];}
-  return null;
+function typeMatches(qt,pt){
+  if(!qt||!pt)return true;
+  if(qt==='sofa')return pt==='sofa';                      // TUYỆT ĐỐI không lấy bàn sofa
+  if(qt==='ban-sofa')return pt==='ban-sofa'||pt==='ban';
+  if(qt==='ban')return pt==='ban'||pt==='ban-sofa'||pt==='ban-an';
+  if(qt==='ban-an')return pt==='ban-an';
+  if(qt==='ghe-an')return pt==='ghe-an';
+  if(qt==='ghe')return pt==='ghe'||pt==='ghe-an';
+  return qt===pt;
 }
-function nameTokensOf(p){return global.HZVector?global.HZVector.tokens(p.TenSP):[];}
 function structuredSearch(msg,limit){
-  var n=norm(msg); var typeToks=detectTypeTokens(n); var roomDM=detectRoomDM(n);
-  if(!typeToks&&!roomDM)return null;
+  var n=norm(msg); var qt=detectType(n); var roomDM=detectRoomDM(n);
+  if(!qt&&!roomDM)return null;
   global.HZVector.ensureIndex(S().getProducts());
   var cands=global.HZSearchPool||S().getProducts().filter(function(p){return p.TrangThai==='Hoạt động';});
   var pool=cands.slice();
-  if(typeToks){
-    var byName=pool.filter(function(p){
-      var nt=nameTokensOf(p);
-      var firstNt=nt[0]||'';
-      var isOtherType=TYPE_NOUNS.indexOf(firstNt)>=0&&typeToks.indexOf(firstNt)<0;
-      if(isOtherType)return false;
-      return typeToks.every(function(w){return nt.indexOf(w)>=0;});
-    });
-    if(byName.length)pool=byName;
-    else{var byKw=pool.filter(function(p){var kt=global.HZVector.tokens((p.TuKhoa||'')+' '+(p.TenDM||'')); return typeToks.every(function(w){return kt.indexOf(w)>=0;});}); if(byKw.length)pool=byKw;}
+  if(qt){
+    var byType=pool.filter(function(p){return typeMatches(qt,productType(p));});
+    if(byType.length)pool=byType;
+    else { // fallback only via precise title tokens, never via generic keyword blob
+      var words=qt==='ban-sofa'?['ban','sofa']:qt.split('-');
+      var byTitle=pool.filter(function(p){var nt=nameTokensOf(p);return words.every(function(w){return nt.indexOf(w)>=0;});});
+      if(byTitle.length)pool=byTitle;
+    }
   }
   if(roomDM){var byRoom=pool.filter(function(p){return p.MaDM===roomDM;}); if(byRoom.length)pool=byRoom;}
   var mat=detectMaterialPhrase(n);
@@ -113,6 +147,20 @@ function structuredSearch(msg,limit){
   pool.sort(function(a,b){var d=(scored[b.MaSP]||0)-(scored[a.MaSP]||0); return d!==0?d:((b.LuotBan||0)-(a.LuotBan||0));});
   return pool.slice(0,limit||4).map(function(p){return {product:p,score:scored[p.MaSP]||0};});
 }
+function detectRoomDM(n){
+  if(/phong khach|khach/.test(n))return 'DM01';
+  if(/phong ngu|giuong ngu/.test(n))return 'DM02';
+  if(/phong an/.test(n))return 'DM03';
+  if(/lam viec|van phong/.test(n))return 'DM04';
+  if(/trang tri|decor/.test(n))return 'DM05';
+  return null;
+}
+function detectMaterialPhrase(n){
+  var mats=['go oc cho','go soi','go tu nhien','go cong nghiep','da that','da pu','vai nhung','vai linen','boucle','nhung','linen','tuan? lam'];
+  for(var i=0;i<mats.length;i++){if(mats[i].indexOf('?')<0&&n.indexOf(mats[i])>=0)return mats[i];}
+  return null;
+}
+function nameTokensOf(p){return global.HZVector?global.HZVector.tokens(p.TenSP):[];}
 function searchProducts(msg,limit){
   var structured=structuredSearch(msg,limit||4);
   if(structured&&structured.length){lastProduct=structured[0].product; return {results:structured,budget:extractBudget(msg)};}
@@ -205,6 +253,14 @@ function roomProducts(msg){
   var n=norm(msg); var map=[[/phong khach|khach/,'DM01'],[/phong ngu|ngu/,'DM02'],[/phong an|an uong/,'DM03'],[/lam viec|van phong|work/,'DM04'],[/trang tri|decor/,'DM05']];
   var dm=null; for(var i=0;i<map.length;i++){if(map[i][0].test(n)){dm=map[i][1];break;}}
   if(!dm)return null;
+  // Khi khách nêu rõ loại sản phẩm ('sofa', 'bàn ăn'...), phải lọc theo type
+  // trước rồi mới theo phòng — nếu không 'sofa' sẽ trả bàn sofa cho phòng khách.
+  var qt=detectType(n);
+  if(qt){
+    var sr=structuredSearch(msg,4);
+    if(sr&&sr.length)return {dm:dm,products:sr.map(function(r){return r.product;})};
+    return {dm:dm,products:[]};
+  }
   var list=activeProds().filter(function(p){return p.MaDM===dm;}).sort(function(a,b){return (b.LuotBan||0)-(a.LuotBan||0);});
   return {dm:dm,products:list.slice(0,4)};
 }
@@ -221,6 +277,27 @@ function answerCustomer(rawMsg,ctx){
   if(!msg)return {text:'Bạn cứ nhắn nhu cầu nhé — ví dụ: "sofa dưới 20 triệu", "ghế ăn gỗ cho phòng nhỏ", "sản phẩm tốt nhất cho tôi".',products:[],chips:suggestChips()};
   var scores=intentScores(msg);
   var top=scores.length?scores[0]:null;
+  // --- Multi-intent FAQ: "phí ship và bảo hành thế nào?" must answer BOTH ---
+  var FAQ_TOPICS=[
+    {key:'ship',re:/ship|phi giao|giao hang|van chuyen|freeship|bao lau\b|nhan hang/},
+    {key:'bao_hanh',re:/bao hanh|bảo hành|han bao|su chua|lỗi|loi nha san xuat/},
+    {key:'thanh_toan',re:/thanh toan|tra gop|cod|chuyen khoan|vietqr|the|vi dien tu/},
+    {key:'doi_tra',re:/doi tra|tra hang|hoan tien|hoan hang|khong ung y/},
+    {key:'don_hang',re:/don hang|tra cuu don|ma don|HZ-\d|tinh trang don/},
+    {key:'voucher',re:/voucher|ma giam|ma khuyen|coupon|uu dai/},
+    {key:'lap_dat',re:/lap dat|lap ráp|cong nhan/},
+    {key:'tu_van',re:/tu van|hotline|lien he|nhan vien/},
+    {key:'gio_mo_cua',re:/gio mo|mo cua|may gi|lam viec\s*luc/},
+    {key:'dia_chi',re:/dia chi|o dau|showroom|cuahang/},
+    {key:'kich_thuoc',re:/kich thuoc|so do|dai rong|do kich/}
+  ];
+  var faqHits=[];
+  FAQ_TOPICS.forEach(function(t){if(t.re.test(n)){var a=faqAnswer(t.key);if(a&&faqHits.indexOf(a)<0)faqHits.push(a);}});
+  // Only when the message is clearly a policy/FAQ question (no product-shopping intent).
+  var shoppingIntent=/sofa|ban |ghe |giuong|tu |mua|dat hang|tim|can\s+|gia\s*/i.test(n)&&extractBudget(msg);
+  if(faqHits.length>=2&&!shoppingIntent){
+    return {text:faqHits.join('\n\n'),products:[],chips:suggestChips()};
+  }
   // Explicit high-confidence rules first. KEY DISTINCTION:
   // "tot nhat cho toi / phu hop voi toi" -> personalized. Bare "tot nhat / ban chay" -> best-seller.
   var hasForMe=/cho toi|voi toi|cho minh|voi minh/.test(n);
@@ -413,5 +490,5 @@ function proactive(){
   }
   return null;
 }
-global.HZAI={answerCustomer:answerCustomer,answerAdmin:answerAdmin,proactive:proactive,suggestChips:suggestChips,adminChips:adminChips,intentScores:intentScores,extractBudget:extractBudget,getCurrentProduct:getCurrentProduct,currentChips:currentChips,wantsCurrentProduct:wantsCurrentProduct,version:'hzai-v5-max-128sp'};
+global.HZAI={answerCustomer:answerCustomer,answerAdmin:answerAdmin,proactive:proactive,suggestChips:suggestChips,adminChips:adminChips,intentScores:intentScores,extractBudget:extractBudget,getCurrentProduct:getCurrentProduct,currentChips:currentChips,wantsCurrentProduct:wantsCurrentProduct,detectType:detectType,productType:productType,version:'hzai-v6-smart-148sp'};
 })(window);
