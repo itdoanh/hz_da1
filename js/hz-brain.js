@@ -84,8 +84,20 @@ function parse(raw){
   var neg=raw.match(/khong\s*(?:lay|muon|can)\s+([a-z ]+)/i);
   if(neg){var nt=TYPE_PATTERNS.filter(function(x){return x.re.test(norm(neg[1]));})[0]; if(nt){c.negativeType=nt.type; c.core=c.core.replace(neg[0],' ');}}
   for(var i=0;i<TYPE_PATTERNS.length;i++){if(TYPE_PATTERNS[i].re.test(c.core)){c.type=TYPE_PATTERNS[i].type;c.subtype=TYPE_PATTERNS[i].subtype||null;break;}}
+  // Sub-type rõ ràng do người dùng nêu → không kế thừa từ sản phẩm đang xem.
+  var SUB_PATTERNS=[
+    {re:/ban lam viec|ban hoc|ban van phong|ban làm việc/,sub:'lam-viec'},
+    {re:/ban trang diem|bàn trang điểm/,sub:'trang-diem'},
+    {re:/ban an|ban ghe an|bàn ăn/,sub:'an'},
+    {re:/ban bar|bàn bar/,sub:'bar'},
+    {re:/sofa goc|sofa góc/,sub:'goc'},
+    {re:/sofa bang|sofa băng|sofa don|sofa đơn/,sub:'bang'}
+  ];
+  for(var sidx=0;sidx<SUB_PATTERNS.length;sidx++){if(SUB_PATTERNS[sidx].re.test(c.core)){c.subtype=SUB_PATTERNS[sidx].sub;break;}}
   var rooms=[[/phong khach|khach/,'DM01'],[/phong ngu|ngu/,'DM02'],[/phong an|an uong/,'DM03'],[/lam viec|van phong/,'DM04'],[/trang tri|decor/,'DM05']];
   for(var r=0;r<rooms.length;r++){if(rooms[r][0].test(c.core)){c.room=rooms[r][1];break;}}
+  if(/ban trang diem|bàn trang điểm|giuong|giường|tu quan ao/.test(c.core))c.room='DM02';
+  else if(/ban an|bàn ăn|ghe an|ghế ăn/.test(c.core))c.room='DM03';
   c.budget=budgetFrom(n);
   if(/re hon|nho hon|thap hon|it tien hon/.test(c.core)&&memory.lastBudget){
     c.budget={type:'max',value:Math.round(memory.lastBudget.value*0.8),label:'dưới '+String(memory.lastBudget.value*0.8/1e6).replace(/(\.\d)\d+/,'$1')+' triệu'};
@@ -119,6 +131,29 @@ function productType(p){
   if(/^tham\b|^rem\b|^tranh\b|^guong\b|^chau\b/.test(t))return 'decor';
   return 'other';
 }
+function productSubtype(p){
+  var t=norm(p.TenSP||'');
+  if(/ban sofa|ban tra/.test(t))return 'sofa';
+  if(/ban an|ban ghe an/.test(t))return 'an';
+  if(/ban lam viec|ban hoc|ban van phong/.test(t))return 'lam-viec';
+  if(/ban trang diem|ban trang/.test(t))return 'trang-diem';
+  if(/ban bar|ban quay/.test(t))return 'bar';
+  if(/ban console|ban goc|ban thu gian/.test(t))return 'decor';
+  if(/ghe an/.test(t))return 'an';
+  if(/ghe thu gian|ghe van phong|ghe bar/.test(t))return 'chuyen-dung';
+  if(/sofa goc/.test(t))return 'goc';
+  if(/sofa bang|sofa don/.test(t))return 'bang';
+  return null;
+}
+function currentFromCtx(ctx){
+  try{
+    if(!ctx)return null;
+    var id=ctx.currentId||ctx.currentProductId||(ctx.product&&ctx.product.MaSP);
+    if(id&&S().getProduct)return S().getProduct(String(id).toUpperCase());
+    if(ctx.product&&ctx.product.MaSP)return ctx.product;
+  }catch(e){}
+  return null;
+}
 function typeFit(want,got){
   if(!want)return 1;
   if(want==='sofa')return got==='sofa'?1:0;      // ranh giới cứng: sofa ≠ bàn sofa
@@ -141,6 +176,7 @@ function rank(raw,c,limit){
   var ins=insight(); var fav=ins&&ins.topCategoryId;
   var scored=ps.map(function(p){
     var fit=typeFit(c.type,productType(p));
+    if(c.subtype&&productSubtype(p)!==c.subtype)fit*=0.25;
     if(c.subtype==='goc'&&!/goc|góc/.test(norm(p.TenSP)))fit*=0.5;
     if(c.negativeType&&productType(p)===c.negativeType)fit=0;
     var room=!c.room||p.MaDM===c.room?1:0.12;
@@ -215,7 +251,7 @@ function compareAnswer(raw){
 }
 function money(v){try{var u=U(); return u&&u.money?u.money(v):String(v)+'₫';}catch(e){return String(v)+'₫';}}
 function rankBest(raw,c,personalize){
-  var ps=S().getProducts().filter(function(p){return p.TrangThai==='Hoạt động'&&typeFit(c.type,productType(p))>0&&(!c.room||p.MaDM===c.room);});
+  var ps=S().getProducts().filter(function(p){return p.TrangThai==='Hoạt động'&&typeFit(c.type,productType(p))>0&&(!c.room||p.MaDM===c.room)&&(!c.subtype||productSubtype(p)===c.subtype);});
   if(personalize&&global.HZReco){
     try{var rec=global.HZReco.recommend(ps,{limit:4}); var list=rec.map(function(r){return r.product;});
       if(list.length)return list;}catch(e){}
@@ -230,6 +266,18 @@ function answer(raw,ctx){
   if(/^(xin chao|chao ban|chao|hi|hello|cam on|danh on|thanks|what are you|ban la ai)/.test(n0.trim())&&n0.length<=45)return null;
   if(/san pham nay|cai nay|sp nay|mon nay|san pham do|tuong tu|cung loai/.test(n0))return null;
   var c=parse(msg), n=norm(msg);
+  // Ngữ cảnh trang chi tiết: "tìm các bàn trong tầm giá" khi đang xem Bàn làm việc
+  // → hỏi bàn làm việc, cùng phòng, tầm giá quanh SP đang xem.
+  var cur=currentFromCtx(ctx);
+  if(cur){
+    var explicitSub=/ban lam viec|ban trang diem|bàn trang điểm|bàn làm việc|ban an|bàn ăn|sofa goc|sofa góc|sofa bang|sofa băng/.test(n);
+    if(!c.subtype&&!explicitSub)c.subtype=productSubtype(cur);
+    if(!c.room&&!explicitSub)c.room=cur.MaDM;
+    if(!c.budget&&/trong tam|trong tầm|tam gia|tầm giá|cung tam|cùng tầm|khoang do|khoảng đó/.test(n)){
+      var base=price(cur);
+      c.budget={type:'range',min:Math.round(base*0.6),max:Math.round(base*1.4),label:'khoảng '+String(base/1e6).replace(/(\.\d)\d+/,'$1')+' triệu'};
+    }
+  }
   // FAQ đa chủ đề trước tiên: "ship và bảo hành?" phải trả cả hai
   var hits=FAQ_RULES.filter(function(f){return f.re.test(n);}).map(function(f){return faq(f.key);}).filter(Boolean);
   var uniq=hits.filter(function(x,i){return hits.indexOf(x)===i;});
@@ -259,7 +307,7 @@ function answer(raw,ctx){
   if(!results.length)return null;
   // Giải thích ngắn: nói rõ các ràng buộc đã hiểu, tránh nói cứng khi không có.
   var bits=[];
-  if(c.type)bits.push(typeLabel(c.type));
+  if(c.type)bits.push(c.subtype==='lam-viec'?'bàn làm việc':c.subtype==='trang-diem'?'bàn trang điểm':c.subtype==='an'?'bàn ăn':c.subtype==='goc'?'sofa góc':c.subtype==='bang'?'sofa băng':typeLabel(c.type));
   if(c.room)bits.push((S().getCategories().filter(function(x){return x.MaDM===c.room;})[0]||{}).TenDM||c.room);
   if(c.budget)bits.push('tầm '+c.budget.label);
   if(c.material)bits.push(c.material);

@@ -36,3 +36,9 @@ description: AI siêu nhẹ chạy trên trình duyệt cho Nội thất HZ — 
 - `tư vấn cho tôi giường tốt nhất` / `giường tốt nhất`: Brain nhận diện `best`. Có "cho tôi/tư vấn/gợi ý" + `HZReco` ≥2 events → cá nhân hoá; ngược lại → best-seller theo LuotBan/LaBanChay/LaNoiBat. Vẫn lọc theo loại/phòng đã hiểu.
 - `so sánh giường gỗ mori base và giường gỗ Qulnn`: Brain nhận diện `compare`, resolve tên sản phẩm bằng fuzzy token/edit distance (sửa lỗi chính tả "Qulnn" → "Quinn"), trả bảng đối chiếu giá/chất liệu/công dụng/tồn kho/lượt bán + kết luận nhanh. Không còn rơi về câu "Bạn gửi mã 2 sản phẩm…".
 - `remember()` chịu được kết quả không có `constraints` (FAQ/compare) — trước đây lỗi này làmBrain throw và fallback về engine cũ.
+
+### v6.2 — kế thừa ngữ cảnh sản phẩm đang xem
+- `HZBrain.answer(msg,{currentId})` (chat tự lấy `?id=` trên `product-detail.html`) giờ đọc sản phẩm hiện tại: nếu câu không nêu rõ sub-type/phòng thì kế thừa từ SP đó. "tìm các bàn trong tầm giá" khi đang xem **Bàn làm việc Arren (SP001)** → trả đúng 4 **bàn làm việc** cùng ngành, thay vì bàn trang điểm.
+- "trong tầm giá / cùng tầm" không có số → hiểu là khoảng ±40% quanh giá SP đang xem (SP001 ≈ 4.9 triệu) và nói rõ trong câu trả lời.
+- Nếu người dùng nêu sub-type rõ ("bàn trang điểm", "bàn ăn", "sofa góc"), Brain ưu tiên ý người dùng, không kế thừa — kèm map phòng đúng (DM02/DM03).
+- Thêm `productSubtype()` (lam-viec/trang-diem/an/goc/bang/...) dùng cho cả xếp hạng lẫn intent "tốt nhất".
