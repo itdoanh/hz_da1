@@ -3,6 +3,8 @@
 .hz-hero__slide{display:none;position:relative}
 .hz-hero__slide.is-active{display:block}
 .hz-hero__slide img{width:100%;height:min(560px,68vw);object-fit:cover;object-position:center right;display:block}
+/* Banner đã có chữ sẵn trong ảnh: không chèn text/CTA bằng code, giới hạn chiều cao để không chiếm toàn màn hình */
+.hz-hero__slide img.hz-hero__art{height:clamp(280px,40vw,440px);object-position:left 38%}
 .hz-hero__content{position:absolute;inset:0;display:flex;align-items:center;background:linear-gradient(90deg,rgba(43,30,23,.78),rgba(43,30,23,.42) 52%,rgba(43,30,23,.05) 78%);z-index:1}
 .hz-hero__box{background:rgba(30,20,14,.38);backdrop-filter:blur(3px);border-radius:var(--radius);padding:var(--space-3);max-width:620px}
 .hz-hero__box{max-width:620px;color:#fff}

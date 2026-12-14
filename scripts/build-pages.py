@@ -81,8 +81,9 @@ CRUMB=lambda cur:f'<nav class="hz-breadcrumb hz-container" aria-label="Breadcrum
 # INDEX
 put('index.html',f'''
 <section class="hz-hero" aria-label="Banner chính">
- <div class="hz-hero__slide is-active"><img src="assets/images/banners/hero-1.svg" alt="Không gian phòng khách ấm áp với sofa HZ"><div class="hz-hero__content"><div class="hz-container"><div class="hz-hero__box"><h1>Không gian sống ấm áp, sang trọng</h1><p>Sofa, gỗ tự nhiên và ưu đãi tới 30% cho mùa lễ hội.</p><a class="hz-btn hz-btn--accent" href="products.html">Xem sản phẩm</a> <a class="hz-btn" href="promotions.html">Xem khuyến mãi</a></div></div></div></div>
- <div class="hz-hero__slide"><img src="assets/images/banners/hero-2.svg" alt="Nội thất gỗ óc chó cao cấp HZ"><div class="hz-hero__content"><div class="hz-container"><div class="hz-hero__box"><h2 style="color:#fff;font-size:clamp(28px,4vw,44px)">Gỗ óc chó cao cấp</h2><p>Bảo hành 5 năm • Giao lắp tận nhà trên toàn quốc.</p><a class="hz-btn hz-btn--accent" href="products.html?category=DM01">Khám phá ngay</a></div></div></div></div>
+ <h1 class="hz-sr-only">Nội thất HZ — không gian sống ấm áp, sang trọng</h1>
+ <div class="hz-hero__slide is-active"><img class="hz-hero__art" src="assets/images/banners/hero-1.webp" alt="Banner Nội thất HZ: phòng khách hiện đại với sofa gỗ và bàn trà"></div>
+ <div class="hz-hero__slide"><img class="hz-hero__art" src="assets/images/banners/hero-2.webp" alt="Banner Nội Thất Tân Cổ Điển HZ: không gian phòng khách gỗ chạm khắc sang trọng"></div>
  <button type="button" class="hz-hero__arrow hz-hero__arrow--prev" aria-label="Banner trước">‹</button><button type="button" class="hz-hero__arrow hz-hero__arrow--next" aria-label="Banner sau">›</button>
  <div class="hz-hero__dots"><button type="button" class="hz-hero__dot is-active" aria-label="Banner 1"></button><button type="button" class="hz-hero__dot" aria-label="Banner 2"></button></div>
 </section>
@@ -122,7 +123,7 @@ put('index.html',f'''
 
 # ABOUT
 put('about.html',f'''{CRUMB('Giới thiệu')}
-<section class="hz-hero"><div class="hz-hero__slide is-active"><img src="assets/images/banners/about-banner.svg" alt="Showroom và xưởng chế tạo nội thất HZ"><div class="hz-hero__content"><div class="hz-container"><div class="hz-hero__box"><h1>Câu chuyện thương hiệu HZ</h1><p>15 năm chế tác nội thất cho gia đình Việt.</p></div></div></div></div></section>
+<section class="hz-hero"><h1 class="hz-sr-only">Câu chuyện thương hiệu HZ — Nội Thất Tân Cổ Điển</h1><div class="hz-hero__slide is-active"><img class="hz-hero__art" src="assets/images/banners/about-banner.webp" alt="Banner Nội Thất Tân Cổ Điển HZ — xưởng chế tác và không gian sống cao cấp"></div></section>
 <section class="hz-section"><div class="hz-container">
  <div class="hz-about-grid hz-about-grid--3">
   <div class="hz-panel hz-reveal"><h2>🎯 Tầm nhìn</h2><p>Trở thành thương hiệu nội thất tin cậy nhất cho không gian sống Việt, nơi gỗ tự nhiên kể câu chuyện của mỗi gia đình.</p></div>
