@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!--
+  Adobe Dreamweaver Site Definition (Site → Import Site... chọn file .ste này).
+  Local Root = thư mục chứa file .ste (c:\code\hz) — trỏ đúng thư mục gốc dự án,
+  nơi có index.html, admin.html, css/, js/, data/, assets/, Templates/.
+-->
+<site name="Nội thất HZ">
+  <siteinfo>
+    <sitename><![CDATA[Nội thất HZ]]></sitename>
+    <localroot><![CDATA[c:\code\hz]]></localroot>
+    <httproot><![CDATA[/]]></httproot>
+    <remote>
+      <remoteenabled>false</remoteenabled>
+      <remotetype>local</remotetype>
+      <remotefolder><![CDATA[]]></remotefolder>
+    </remote>
+    <testing>
+      <testingserverenabled>false</testingserverenabled>
+      <testingtype>local</testingtype>
+      <testingurl><![CDATA[http://localhost:8000/]]></testingurl>
+    </testing>
+    <build>
+      <buildenabled>false</buildenabled>
+      <buildurl><![CDATA[]]></buildurl>
+    </build>
+    <siteEncoding><![CDATA[UTF-8]]></siteEncoding>
+    <templateFolder><![CDATA[Templates]]></templateFolder>
+    <libraryFolder><![CDATA[Library]]></libraryFolder>
+    <uploadclass enabled="false"/>
+    <checkinmethod>0</checkinmethod>
+  </siteinfo>
+  <servers/>
+</site>

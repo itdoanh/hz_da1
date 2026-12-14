@@ -1,0 +1,9 @@
+:root{
+--color-primary:#5C4033;--color-primary-dark:#4A3428;--color-accent:#C87D55;--color-accent-dark:#A96643;
+--color-bg:#FAF8F5;--color-surface:#FFFFFF;--color-text:#1E1E1E;--color-text-2:#4A4A4A;--color-text-muted:#7A7A7A;
+--color-success:#2E7D32;--color-warning:#ED6C02;--color-danger:#C62828;--color-border:#E8E0D8;--color-cream:#F3ECE4;
+--font-heading:"Playfair Display","Be Vietnam Pro",Georgia,serif;--font-body:"Be Vietnam Pro",Inter,-apple-system,"Segoe UI",sans-serif;
+--space-1:8px;--space-2:16px;--space-3:24px;--space-4:32px;--space-6:48px;--space-8:64px;
+--radius:12px;--radius-sm:8px;--shadow:0 8px 30px rgba(92,64,51,.10);--shadow-sm:0 2px 12px rgba(92,64,51,.08);
+--container:1280px;--header-h:72px
+}

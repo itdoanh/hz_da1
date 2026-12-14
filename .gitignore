@@ -1,0 +1,12 @@
+# Photoshop goc nang — dong goi nop bai rieng, khong dua len Git thong thuong
+assets/psd/*.psd
+assets/psd/*.psb
+
+# Tam / he dieu hanh / IDE
+*.tmp
+Thumbs.db
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+.idea/
+node_modules/

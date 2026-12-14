@@ -1,0 +1,25 @@
+---
+name: hz-light-ai
+description: AI siêu nhẹ chạy trên trình duyệt cho Nội thất HZ — chat khách hàng hỏi đáp/gợi ý sản phẩm và Admin AI phân tích quản trị. Dùng khi sửa js/hz-ai.js, js/hz-chat.js, corpus AI, proactive gợi ý, intent tiếng Việt.
+---
+# HZ Light AI (on-device)
+## Nguồn sự thật
+- Engine: `js/hz-ai.js` (`HZAI.answerCustomer/answerAdmin/proactive`), UI: `js/hz-chat.js`, corpus: `js/ai-corpus.js` ← `data/ai-corpus.json` (sinh bởi `scripts/train-ai-corpus.py`).
+- Tài liệu: `docs/11-ai-chat-sieu-nhe.md`. Catalog 153 SP: `data/seed.json` (store key `hz_store_v3`).
+## Quy tắc bắt buộc
+1. "tốt nhất/phù hợp + cho tôi/với tôi" → personalized (HZReco). "tốt nhất/bán chạy" không có "cho tôi" → best-seller. Ngân sách + danh từ sản phẩm → vector + lọc giá, thắng intent 'cheap'.
+2. Greeting/thanks chỉ khi câu ngắn (≤3/≤4 token) — tránh "bàn" (bạn) bị hiểu là chào. Phrase-boost chỉ áp dụng example ≥6 ký tự.
+3. Trích ngân sách: "dưới X triệu/tr/k", "khoảng X", "từ X đến Y" → lọc theo giá khuyến mãi/gốc. Mọi tiền qua HZUI.money (ui.money), KHÔNG gọi U.money sai đối tượng.
+4. Admin AI chỉ trả số từ HZStats.compute() thật; nhánh "nên nhập hàng" đặt TRƯỚC nhánh tồn kho chung. Không bịa doanh thu/đơn.
+5. Proactive: events>10 (HZReco.insights) → badge + tự mở panel 1 lần/phiên; ≥3 → gợi ý nhẹ theo topCategory. Không spam lặp lại.
+6. Mọi text người dùng/AI hiển thị phải qua HZUI.esc. Ghi recordSearch mỗi câu chat để học.
+7. Đổi catalog/corpus phải chạy lại: `python scripts/train-ai-corpus.py` + `python scripts/build-vector-index.py` + bump STORE_KEY nếu seed đổi cấu trúc.
+## Kiểm thử tối thiểu
+`node --check js/hz-ai.js js/hz-chat.js js/ai-corpus.js`; test 7 câu khách (phù hợp với tôi/tốt nhất/sofa dưới 20tr/bàn ăn phòng nhỏ/phí ship/xin chào/cảm ơn) và 4 câu Admin (doanh thu/chờ xử lý/sắp hết hàng/nên nhập gì) trên browser thật; `python scripts/check-links.py`.
+## Cập nhật v3 — huấn luyện đợt cuối
+- Corpus 29 intent/223 mẫu/16 FAQ từ `scripts/train-final.py`. Engine có SYN/teencode, early routing (SP compare, stock-by-code, voucher, room, gift+budget), ngưỡng FAQ 0.55, guard small_room.
+- Khi sửa AI phải test bộ câu ở skill `hz-system-review` mục 1.10; bump `?v=` trên 10 trang khi đổi hz-ai/ai-corpus/hz-chat.
+## Cập nhật v4 — ngữ cảnh + truy hồi cấu trúc
+- `answerCustomer(msg,{currentId})`: detail page truyền `?id=`; `wantsCurrentProduct/currentAnswer` trả giá/tồn/mô tả/chất liệu/màu/kích thước/công dụng/bảo hành/đánh giá/tương tự cho "sản phẩm này", nhớ `lastProduct` trong phiên.
+- `structuredSearch`: lọc cứng loại (cụm 2 từ) → phòng DM → chất liệu → ngân sách, rồi mới xếp vector — câu sofa không còn trả đèn bàn/giường. Corpus thêm intent `current_product` + `structured_room_budget` (`scripts/train-final.py`).
+- FAB SVG chat+sparkle, proactive chỉ badge không auto-open. Menu mega: top:100% + ::before bridge; search toggle chỉ mobile.

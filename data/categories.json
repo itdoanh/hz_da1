@@ -1,0 +1,37 @@
+[
+  {
+    "MaDM": "DM01",
+    "TenDM": "Phòng khách",
+    "Slug": "phong-khach",
+    "MoTa": "Sofa, bàn trà, kệ tivi cho không gian tiếp khách ấm cúng.",
+    "HinhAnh": "assets/images/products/phong-khach.svg"
+  },
+  {
+    "MaDM": "DM02",
+    "TenDM": "Phòng ngủ",
+    "Slug": "phong-ngu",
+    "MoTa": "Giường, tủ đầu giường, tủ quần áo thư giãn và riêng tư.",
+    "HinhAnh": "assets/images/products/phong-ngu.svg"
+  },
+  {
+    "MaDM": "DM03",
+    "TenDM": "Phòng ăn",
+    "Slug": "phong-an",
+    "MoTa": "Bàn ăn, ghế ăn và tủ bếp cho bữa cơm gia đình.",
+    "HinhAnh": "assets/images/products/phong-an.svg"
+  },
+  {
+    "MaDM": "DM04",
+    "TenDM": "Làm việc",
+    "Slug": "lam-viec",
+    "MoTa": "Bàn làm việc, ghế công thái học và kệ sách gọn gàng.",
+    "HinhAnh": "assets/images/products/lam-viec.svg"
+  },
+  {
+    "MaDM": "DM05",
+    "TenDM": "Trang trí",
+    "Slug": "trang-tri",
+    "MoTa": "Đèn, tranh, thảm và phụ kiện tạo điểm nhấn không gian.",
+    "HinhAnh": "assets/images/products/trang-tri.svg"
+  }
+]

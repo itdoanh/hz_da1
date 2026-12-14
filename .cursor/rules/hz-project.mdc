@@ -1,0 +1,12 @@
+---
+description: Luật dự án Nội thất HZ — gate duyệt tài liệu, công nghệ khóa cứng, chuẩn thiết kế/logic/code. Áp dụng mọi lúc trong dự án này.
+alwaysApply: true
+---
+
+# Luật dự án HZ (bản Cursor Rule — nội dung gốc ở AGENTS.md)
+
+1. CHƯA code trang nào khi chủ dự án chưa nói "oke"/"bắt đầu code". Sửa tài liệu/skills theo yêu cầu thì chỉ làm đúng phạm vi.
+2. Đọc docs/00→01→02→03/04→06→07 trước việc tương ứng; áp skill hz-* đúng việc ở .cursor/skills/.
+3. Khóa cứng: HTML5/CSS3/JS ES6+/jQuery thuần, JSON+localStorage, không framework nặng; tương thích Dreamweaver (.dwt Editable Regions, đường dẫn tương đối).
+4. Tokens/BEM/8px grid/Mobile-First/1 H1/alt/WCAG AA theo docs/02+07. Logic lọc AND, giỏ localStorage, mã đơn HZ-YYYYMMDD-XXXX, thanh toán mô phỏng, state machine đơn theo docs/01+04+06 — không tự ý đổi.
+5. Xong mỗi đợt: tự kiểm chứng (link/console/responsive), báo đúng phạm vi đã kiểm, không phóng đại hoàn thành.

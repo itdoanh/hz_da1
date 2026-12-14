@@ -1,0 +1,38 @@
+[
+  {
+    "MaKM": "KM01",
+    "TenChuongTrinh": "Giảm thêm 10% đơn từ 10 triệu",
+    "CodeGiamGia": "HZMA10",
+    "LoaiGiam": "percent",
+    "GiaTriGiam": 10,
+    "DonToiThieu": 10000000,
+    "DonToiDaGiam": 3000000,
+    "NgayBatDau": "2026-12-01",
+    "NgayKetThuc": "2026-12-31",
+    "MoTa": "Áp dụng toàn shop cho đơn từ 10.000.000đ."
+  },
+  {
+    "MaKM": "KM02",
+    "TenChuongTrinh": "Giảm 500K đơn từ 5 triệu",
+    "CodeGiamGia": "WELCOME500",
+    "LoaiGiam": "fixed",
+    "GiaTriGiam": 500000,
+    "DonToiThieu": 5000000,
+    "DonToiDaGiam": 500000,
+    "NgayBatDau": "2026-12-01",
+    "NgayKetThuc": "2027-01-15",
+    "MoTa": "Quà tặng khách mua lần đầu."
+  },
+  {
+    "MaKM": "KM03",
+    "TenChuongTrinh": "Freeship đơn từ 5 triệu",
+    "CodeGiamGia": "FREESHIP",
+    "LoaiGiam": "freeship",
+    "GiaTriGiam": 0,
+    "DonToiThieu": 5000000,
+    "DonToiDaGiam": 0,
+    "NgayBatDau": "2026-12-01",
+    "NgayKetThuc": "2026-12-31",
+    "MoTa": "Miễn phí vận chuyển cho đơn đạt ngưỡng."
+  }
+]

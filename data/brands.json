@@ -1,0 +1,30 @@
+[
+  {
+    "MaTH": "TH01",
+    "TenTH": "HZ Signature",
+    "Logo": "assets/images/brands/hz-signature.svg",
+    "QuocGia": "Việt Nam",
+    "MoTa": "Dòng nội thất chủ đạo của HZ, gỗ tự nhiên và hoàn thiện thủ công."
+  },
+  {
+    "MaTH": "TH02",
+    "TenTH": "Nordic Craft",
+    "Logo": "assets/images/brands/nordic-craft.svg",
+    "QuocGia": "Đan Mạch",
+    "MoTa": "Phong cách Bắc Âu tối giản, đường nét mềm và vật liệu sáng màu."
+  },
+  {
+    "MaTH": "TH03",
+    "TenTH": "WoodLine",
+    "Logo": "assets/images/brands/woodline.svg",
+    "QuocGia": "Việt Nam",
+    "MoTa": "Chuyên gỗ óc chó và gỗ sồi, bền bỉ với thời gian."
+  },
+  {
+    "MaTH": "TH04",
+    "TenTH": "Atelier Home",
+    "Logo": "assets/images/brands/atelier-home.svg",
+    "QuocGia": "Ý",
+    "MoTa": "Thiết kế Ý đương đại, chú trọng tỉ lệ và chất liệu cao cấp."
+  }
+]

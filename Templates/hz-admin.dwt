@@ -1,0 +1,98 @@
+<!-- #BeginTemplate "hz-admin.dwt" --><!DOCTYPE html>
+<!--
+  Adobe Dreamweaver Template — khung trang quản trị admin.html.
+  Editable Regions: doctitle | AdminContent | PageScripts.
+  Header/Footer dùng chung với toàn site; sửa ở hz-client.dwt / hz-admin.dwt rồi
+  Dreamweaver → Update Templates để áp sang các trang đã attach.
+  Đường dẫn tương đối từ Templates/: ../css, ../js, ../assets, ../admin.html...
+-->
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- #BeginEditable "doctitle" --><title>Quản trị | Nội thất HZ</title><!-- #EndEditable -->
+<meta name="description" content="Quản trị sản phẩm, đơn hàng và liên hệ Nội thất HZ">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/tokens.css">
+<link rel="stylesheet" href="../css/reset.css">
+<link rel="stylesheet" href="../css/layout.css?v=8">
+<link rel="stylesheet" href="../css/components.css">
+<link rel="stylesheet" href="../css/pages.css?v=8">
+</head>
+<body>
+<header class="hz-header">
+ <div class="hz-container hz-header__inner">
+  <button type="button" class="hz-icon-btn hz-hamburger" aria-label="Mở menu">☰</button>
+  <a class="hz-logo" href="../index.html" aria-label="Nội thất HZ - Trang chủ">HZ<span>.</span></a>
+  <nav class="hz-nav" aria-label="Điều hướng chính">
+   <a class="hz-nav__link" href="../index.html">Trang chủ</a>
+   <a class="hz-nav__link" href="../about.html">Giới thiệu</a>
+   <div class="hz-nav__item--mega">
+     <a class="hz-nav__link" href="../products.html" aria-haspopup="true">Sản phẩm ▾</a>
+     <div class="hz-mega">
+       <div><h3>Theo không gian</h3>
+         <a href="../products.html?category=DM01">Phòng khách</a><a href="../products.html?category=DM02">Phòng ngủ</a><a href="../products.html?category=DM03">Phòng ăn</a><a href="../products.html?category=DM04">Làm việc</a><a href="../products.html?category=DM05">Trang trí</a>
+       </div>
+       <div><h3>Theo thương hiệu</h3>
+         <a href="../products.html?brand=TH01">HZ Signature</a><a href="../products.html?brand=TH02">Nordic Craft</a><a href="../products.html?brand=TH03">WoodLine</a><a href="../products.html?brand=TH04">Atelier Home</a>
+       </div>
+     </div>
+   </div>
+   <a class="hz-nav__link" href="../promotions.html">Khuyến mãi</a>
+   <a class="hz-nav__link" href="../orders.html">Tra cứu đơn</a>
+   <a class="hz-nav__link" href="../contact.html">Liên hệ</a>
+  </nav>
+  <div class="hz-header__tools">
+   <div class="hz-search-wrap"><form class="hz-search" role="search" aria-label="Tìm kiếm sản phẩm"><input type="search" placeholder="Tìm sofa, bàn, đèn…"><button type="submit" aria-label="Tìm kiếm">🔍</button></form><div class="hz-ac" id="hz-ac-global" role="listbox" aria-label="Gợi ý tìm kiếm thông minh"></div></div>
+   <button type="button" class="hz-icon-btn hz-search-toggle" aria-label="Mở tìm kiếm">🔍</button>
+   <a class="hz-icon-btn" href="../cart.html" aria-label="Giỏ hàng">🛒<span class="hz-badge hz-cart-count" style="display:none">0</span></a>
+   <a class="hz-icon-btn" href="../admin.html" aria-label="Quản trị">⚙️</a>
+  </div>
+ </div>
+</header>
+<div class="hz-drawer-overlay"></div>
+<aside class="hz-drawer" aria-label="Menu di động">
+ <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px"><span class="hz-logo">HZ<span>.</span></span><button type="button" class="hz-icon-btn hz-drawer__close" aria-label="Đóng menu">✕</button></div>
+ <a href="../index.html">Trang chủ</a><a href="../about.html">Giới thiệu</a><a href="../products.html">Sản phẩm</a><a href="../products.html?promotion=1">Khuyến mãi</a><a href="../orders.html">Tra cứu đơn hàng</a><a href="../cart.html">Giỏ hàng</a><a href="../contact.html">Liên hệ</a><a href="../admin.html">Quản trị</a>
+</aside>
+<main class="hz-main">
+<!-- #BeginEditable "AdminContent" -->
+<div class="hz-container"><section class="hz-panel">
+ <h1>Quản trị HZ</h1>
+ <div class="hz-alert hz-alert--warning">Đăng nhập quản trị mô phỏng cho đồ án — admin / hz123.</div>
+ <p>Khu vực này là vùng sửa được của template Admin. Các pane Tổng quan/Sản phẩm/Đơn hàng/Thống kê được js/pages.js + js/admin-*.js sinh theo id có mặt trong nội dung trang.</p>
+</section></div>
+<!-- #EndEditable -->
+</main>
+<footer class="hz-footer"><div class="hz-container">
+ <div class="hz-footer__grid">
+  <div><a class="hz-logo" href="../index.html" style="color:#fff">HZ<span>.</span></a><p style="color:#D8C9BB;margin-top:10px;font-size:14px">Nội thất HZ — Không gian ấm áp, gỗ tự nhiên và chế tác tận tâm cho gia đình Việt.</p><p style="color:#D8C9BB;font-size:14px;margin-top:8px">📍 123 Nguyễn Trãi, Thanh Xuân, Hà Nội<br>☎ 1900 1234 • ✉ hello@hznoithat.vn</p></div>
+  <div><h3>Khám phá</h3><a href="../about.html">Giới thiệu</a><a href="../products.html">Sản phẩm</a><a href="../promotions.html">Khuyến mãi</a><a href="../contact.html">Liên hệ</a></div>
+  <div><h3>Danh mục</h3><a href="../products.html?category=DM01">Phòng khách</a><a href="../products.html?category=DM02">Phòng ngủ</a><a href="../products.html?category=DM03">Phòng ăn</a><a href="../products.html?category=DM04">Làm việc</a></div>
+  <div><h3>Hỗ trợ</h3><a href="../orders.html">Tra cứu đơn hàng</a><a href="../cart.html">Giỏ hàng</a><a href="../contact.html">Câu hỏi thường gặp</a><a href="../admin.html">Quản trị</a></div>
+ </div>
+ <div class="hz-footer__bottom">© 2026 Nội thất HZ • Đồ án Web — Thanh toán trực tuyến là mô phỏng</div>
+</div></footer>
+<div class="hz-toast-zone" aria-live="polite"></div>
+<script src="../assets/js/jquery.min.js"></script>
+<script src="../assets/js/qrcode.min.js"></script>
+<script src="../js/seed-data.js"></script>
+<script src="../js/data-store.js"></script>
+<script src="../js/ui-common.js"></script>
+<script src="../js/search-filter.js"></script>
+<script src="../js/vector-search.js"></script>
+<script src="../js/recommender.js"></script>
+<script src="../js/smart-search.js"></script>
+<script src="../js/ai-corpus.js?v=9"></script>
+<script src="../js/hz-ai.js?v=9"></script>
+<script src="../js/hz-chat.js?v=9"></script>
+<script src="../js/pages.js"></script>
+<script src="../js/admin-stats-core.js"></script>
+<script src="../js/admin-stats.js"></script>
+<!-- #BeginEditable "PageScripts" -->
+<!-- Script riêng của từng pane quản trị nếu cần; mặc định để trống -->
+<!-- #EndEditable -->
+</body>
+</html>
+<!-- #EndTemplate -->
