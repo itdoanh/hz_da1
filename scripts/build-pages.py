@@ -356,7 +356,7 @@ put('admin.html',f'''<div class="hz-container" id="hz-admin-login" style="max-wi
    <div class="hz-field"><label for="pf-sale">Giá khuyến mãi (₫)</label><input class="hz-input" id="pf-sale" type="number" min="0" placeholder="Để trống nếu không giảm"><div class="hz-field__error" id="err-pf-sale"></div></div>
    <div class="hz-field"><label for="pf-stock">Tồn kho</label><input class="hz-input" id="pf-stock" type="number" min="0"></div>
    <div class="hz-field"><label for="pf-status">Trạng thái</label><select class="hz-select" id="pf-status"><option>Hoạt động</option><option>Ngừng bán</option></select></div>
-   <div class="hz-field hz-field--full"><label for="pf-img">Ảnh chính (đường dẫn)</label><input class="hz-input" id="pf-img" placeholder="assets/images/products/sp001.svg"></div>
+   <div class="hz-field hz-field--full"><label for="pf-img">Ảnh chính (đường dẫn)</label><input class="hz-input" id="pf-img" placeholder="assets/images/products/real/sp001-1.jpg"></div>
    <div class="hz-field hz-field--full"><label for="pf-comp">Thành phần / Chất liệu <b>*</b></label><textarea class="hz-textarea" id="pf-comp"></textarea><div class="hz-field__error" id="err-pf-comp"></div></div>
    <div class="hz-field hz-field--full"><label for="pf-use">Công dụng <b>*</b></label><textarea class="hz-textarea" id="pf-use"></textarea><div class="hz-field__error" id="err-pf-use"></div></div>
    <div class="hz-field hz-field--full"><label for="pf-desc">Mô tả chi tiết <b>*</b></label><textarea class="hz-textarea" id="pf-desc"></textarea><div class="hz-field__error" id="err-pf-desc"></div></div>

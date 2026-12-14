@@ -1,7 +1,7 @@
 {
  "version": 3,
  "model": "hz-light-ai-v3-final-training",
- "products": 153,
+ "products": 128,
  "categories": [
   {
    "MaDM": "DM01",
@@ -520,615 +520,515 @@
  "corpus": [
   {
    "MaSP": "SP001",
-   "text": "Sofa vải Heron 3 chỗ Phòng khách HZ Signature Khung gỗ tự nhiên hoàn thiện mờ cao cấp; bề mặt phủ lớp bảo vệ chống trầy, đệm/vải cao cấp theo đặc tả từng mẫu. Dùng cho phòng khách, phù hợp gia đình Việt; tiện nghi, dễ vệ sinh và phối với nhiều phong cách nội thất. sofa vải heron 3 chỗ Phòng khách HZ Signature Khung gỗ tự nhiên hoàn thiện mờ cao cấp; bề mặt phủ lớp bảo  Dùng cho phòng khách, phù hợp gia đình Việt; tiện nghi, dễ vệ sinh và phối với nhiều phong cách nội thất."
+   "text": "Bàn làm việc Arren Làm việc Nordic Craft Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn làm việc Arren có kích thước D1000mm với bề mặt veneer kết hợp chân sắt sơn tĩnh điện, tạo cấu trúc nhỏ gọn và dễ bố trí cho góc làm việc tại nhà. bàn làm việc arren làm việc  Bàn làm việc Arren có kích thước D1000mm với bề mặt veneer kết hợp chân sắt sơn tĩnh điện, tạo cấu trúc nhỏ gọn và dễ bố trí cho góc làm việc tại nhà."
   },
   {
    "MaSP": "SP002",
-   "text": "Bàn trà gỗ óc chó Oval Phòng khách WoodLine Khung gỗ tự nhiên hoàn thiện mờ cao cấp; bề mặt phủ lớp bảo vệ chống trầy, đệm/vải cao cấp theo đặc tả từng mẫu. Dùng cho phòng khách, phù hợp gia đình Việt; tiện nghi, dễ vệ sinh và phối với nhiều phong cách nội thất. bàn trà gỗ óc chó oval Phòng khách WoodLine Khung gỗ tự nhiên hoàn thiện mờ cao cấp; bề mặt phủ lớp bảo  Dùng cho phòng khách, phù hợp gia đình Việt; tiện nghi, dễ vệ sinh và phối với nhiều phong cách nội thất."
+   "text": "Bàn ăn Anton Phòng ăn WoodLine Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn ăn Anton được chế tác từ gỗ Tần bì với mặt bàn chữ nhật rộng D1800mm và hệ chân trụ vát hình elip, tạo cảm giác vững chắc nhưng vẫn thanh thoát ch bàn ăn anton phòng ăn  Bàn ăn Anton được chế tác từ gỗ Tần bì với mặt bàn chữ nhật rộng D1800mm và hệ chân trụ vát hình elip, tạo cảm giác vững chắc nhưng vẫn thanh thoát ch"
   },
   {
    "MaSP": "SP003",
-   "text": "Kệ tivi thấp WoodLine Phòng khách WoodLine Khung gỗ tự nhiên hoàn thiện mờ cao cấp; bề mặt phủ lớp bảo vệ chống trầy, đệm/vải cao cấp theo đặc tả từng mẫu. Dùng cho phòng khách, phù hợp gia đình Việt; tiện nghi, dễ vệ sinh và phối với nhiều phong cách nội thất. kệ tivi thấp woodline Phòng khách WoodLine Khung gỗ tự nhiên hoàn thiện mờ cao cấp; bề mặt phủ lớp bảo  Dùng cho phòng khách, phù hợp gia đình Việt; tiện nghi, dễ vệ sinh và phối với nhiều phong cách nội thất."
+   "text": "Bàn trang điểm Solace Phòng ngủ Atelier Home Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn trang điểm Solace có thiết kế kéo dài kết hợp bàn chính và tủ phụ, tạo khu vực sử dụng rộng rãi đồng thời bổ sung nhiều không gian lưu trữ cho phò bàn trang điểm solace phòng ngủ  Bàn trang điểm Solace có thiết kế kéo dài kết hợp bàn chính và tủ phụ, tạo khu vực sử dụng rộng rãi đồng thời bổ sung nhiều không gian lưu trữ cho phò"
   },
   {
    "MaSP": "SP004",
-   "text": "Giường gỗ sồi bọc nệm Phòng ngủ HZ Signature Khung gỗ tự nhiên hoàn thiện mờ cao cấp; bề mặt phủ lớp bảo vệ chống trầy, đệm/vải cao cấp theo đặc tả từng mẫu. Dùng cho phòng ngủ, phù hợp gia đình Việt; tiện nghi, dễ vệ sinh và phối với nhiều phong cách nội thất. giường gỗ sồi bọc nệm Phòng ngủ HZ Signature Khung gỗ tự nhiên hoàn thiện mờ cao cấp; bề mặt phủ lớp bảo  Dùng cho phòng ngủ, phù hợp gia đình Việt; tiện nghi, dễ vệ sinh và phối với nhiều phong cách nội thất."
+   "text": "Bàn trang điểm Moni Phòng ngủ HZ Signature Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn trang điểm Moni có thiết kế kéo dài kết hợp bàn chính và tủ phụ, tạo khu vực sử dụng rộng rãi đồng thời bổ sung nhiều không gian lưu trữ cho phòng bàn trang điểm moni phòng ngủ  Bàn trang điểm Moni có thiết kế kéo dài kết hợp bàn chính và tủ phụ, tạo khu vực sử dụng rộng rãi đồng thời bổ sung nhiều không gian lưu trữ cho phòng"
   },
   {
    "MaSP": "SP005",
-   "text": "Tủ đầu giường 2 ngăn Phòng ngủ Nordic Craft Khung gỗ tự nhiên hoàn thiện mờ cao cấp; bề mặt phủ lớp bảo vệ chống trầy, đệm/vải cao cấp theo đặc tả từng mẫu. Dùng cho phòng ngủ, phù hợp gia đình Việt; tiện nghi, dễ vệ sinh và phối với nhiều phong cách nội thất. tủ đầu giường 2 ngăn Phòng ngủ Nordic Craft Khung gỗ tự nhiên hoàn thiện mờ cao cấp; bề mặt phủ lớp bảo  Dùng cho phòng ngủ, phù hợp gia đình Việt; tiện nghi, dễ vệ sinh và phối với nhiều phong cách nội thất."
+   "text": "Bàn sofa Noguchi Wood Phòng khách Nordic Craft Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn sofa Noguchi Wood sử dụng mặt bàn tam giác và chân bàn cùng bằng gỗ Tần bì, giữ trọn vẻ tự nhiên của vật liệu trong hình dáng đặc trưng của dòng N bàn sofa noguchi wood phòng khách  Bàn sofa Noguchi Wood sử dụng mặt bàn tam giác và chân bàn cùng bằng gỗ Tần bì, giữ trọn vẻ tự nhiên của vật liệu trong hình dáng đặc trưng của dòng N"
   },
   {
    "MaSP": "SP006",
-   "text": "Bàn ăn 6 ghế Nordic Phòng ăn Nordic Craft Khung gỗ tự nhiên hoàn thiện mờ cao cấp; bề mặt phủ lớp bảo vệ chống trầy, đệm/vải cao cấp theo đặc tả từng mẫu. Dùng cho phòng ăn, phù hợp gia đình Việt; tiện nghi, dễ vệ sinh và phối với nhiều phong cách nội thất. bàn ăn 6 ghế nordic Phòng ăn Nordic Craft Khung gỗ tự nhiên hoàn thiện mờ cao cấp; bề mặt phủ lớp bảo  Dùng cho phòng ăn, phù hợp gia đình Việt; tiện nghi, dễ vệ sinh và phối với nhiều phong cách nội thất."
+   "text": "Bàn làm việc Gwen Làm việc WoodLine Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn làm việc Gwen có mặt bàn dài D2000mm kết hợp các đường cong mềm và khung chân gỗ Tần bì, phù hợp phòng làm việc cần mặt bàn rộng và nhiều không gi bàn làm việc gwen làm việc  Bàn làm việc Gwen có mặt bàn dài D2000mm kết hợp các đường cong mềm và khung chân gỗ Tần bì, phù hợp phòng làm việc cần mặt bàn rộng và nhiều không gi"
   },
   {
    "MaSP": "SP007",
-   "text": "Ghế ăn bọc da Bellini Phòng ăn Atelier Home Khung gỗ tự nhiên hoàn thiện mờ cao cấp; bề mặt phủ lớp bảo vệ chống trầy, đệm/vải cao cấp theo đặc tả từng mẫu. Dùng cho phòng ăn, phù hợp gia đình Việt; tiện nghi, dễ vệ sinh và phối với nhiều phong cách nội thất. ghế ăn bọc da bellini Phòng ăn Atelier Home Khung gỗ tự nhiên hoàn thiện mờ cao cấp; bề mặt phủ lớp bảo  Dùng cho phòng ăn, phù hợp gia đình Việt; tiện nghi, dễ vệ sinh và phối với nhiều phong cách nội thất."
+   "text": "Ghế ăn Aura Trang trí Atelier Home Chất liệu: gỗ/vải theo mô tả sản phẩm Ghế ăn Aura kết hợp nệm mousse và chân sắt sơn tĩnh điện, với tựa lưng với đường may tạo điểm nhấn, phù hợp khu vực bàn ăn. Thông số và cấu tạo Kiểu d ghế ăn aura trang trí  Ghế ăn Aura kết hợp nệm mousse và chân sắt sơn tĩnh điện, với tựa lưng với đường may tạo điểm nhấn, phù hợp khu vực bàn ăn. Thông số và cấu tạo Kiểu d"
   },
   {
    "MaSP": "SP008",
-   "text": "Bàn làm việc gỗ tự nhiên Làm việc WoodLine Khung gỗ tự nhiên hoàn thiện mờ cao cấp; bề mặt phủ lớp bảo vệ chống trầy, đệm/vải cao cấp theo đặc tả từng mẫu. Dùng cho làm việc, phù hợp gia đình Việt; tiện nghi, dễ vệ sinh và phối với nhiều phong cách nội thất. bàn làm việc gỗ tự nhiên Làm việc WoodLine Khung gỗ tự nhiên hoàn thiện mờ cao cấp; bề mặt phủ lớp bảo  Dùng cho làm việc, phù hợp gia đình Việt; tiện nghi, dễ vệ sinh và phối với nhiều phong cách nội thất."
+   "text": "Bàn sofa Moni Phòng khách HZ Signature Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn sofa Moni có kích thước nhỏ gọn, kết hợp mặt MDF chống ẩm sơn hoàn thiện và chân gỗ Tần bì, phù hợp đặt cạnh sofa hoặc sử dụng như bàn phụ. Thông  bàn sofa moni phòng khách  Bàn sofa Moni có kích thước nhỏ gọn, kết hợp mặt MDF chống ẩm sơn hoàn thiện và chân gỗ Tần bì, phù hợp đặt cạnh sofa hoặc sử dụng như bàn phụ. Thông "
   },
   {
    "MaSP": "SP009",
-   "text": "Ghế công thái học Ergo Làm việc HZ Signature Khung gỗ tự nhiên hoàn thiện mờ cao cấp; bề mặt phủ lớp bảo vệ chống trầy, đệm/vải cao cấp theo đặc tả từng mẫu. Dùng cho làm việc, phù hợp gia đình Việt; tiện nghi, dễ vệ sinh và phối với nhiều phong cách nội thất. ghế công thái học ergo Làm việc HZ Signature Khung gỗ tự nhiên hoàn thiện mờ cao cấp; bề mặt phủ lớp bảo  Dùng cho làm việc, phù hợp gia đình Việt; tiện nghi, dễ vệ sinh và phối với nhiều phong cách nội thất."
+   "text": "Bàn sofa Chandler Phòng khách Nordic Craft Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn sofa Chandler kết hợp mặt đá Travertine và chân gỗ Tần bì, tạo sự cân bằng giữa bề mặt đá tự nhiên và sắc ấm của gỗ. Thông số và cấu tạo Kiểu dáng bàn sofa chandler phòng khách  Bàn sofa Chandler kết hợp mặt đá Travertine và chân gỗ Tần bì, tạo sự cân bằng giữa bề mặt đá tự nhiên và sắc ấm của gỗ. Thông số và cấu tạo Kiểu dáng"
   },
   {
    "MaSP": "SP010",
-   "text": "Kệ sách 5 tầng Montara Làm việc Nordic Craft Khung gỗ tự nhiên hoàn thiện mờ cao cấp; bề mặt phủ lớp bảo vệ chống trầy, đệm/vải cao cấp theo đặc tả từng mẫu. Dùng cho làm việc, phù hợp gia đình Việt; tiện nghi, dễ vệ sinh và phối với nhiều phong cách nội thất. kệ sách 5 tầng montara Làm việc Nordic Craft Khung gỗ tự nhiên hoàn thiện mờ cao cấp; bề mặt phủ lớp bảo  Dùng cho làm việc, phù hợp gia đình Việt; tiện nghi, dễ vệ sinh và phối với nhiều phong cách nội thất."
+   "text": "Bàn trang điểm Kasiki Phòng ngủ WoodLine Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn trang điểm Kasiki kết hợp bàn chính D1100mm và tủ phụ nhỏ gọn, mang lại thêm không gian sắp xếp mà không làm tổng thể sản phẩm trở nên cồng kềnh t bàn trang điểm kasiki phòng ngủ  Bàn trang điểm Kasiki kết hợp bàn chính D1100mm và tủ phụ nhỏ gọn, mang lại thêm không gian sắp xếp mà không làm tổng thể sản phẩm trở nên cồng kềnh t"
   },
   {
    "MaSP": "SP011",
-   "text": "Đèn sàn vòm ánh vàng Trang trí Atelier Home Khung gỗ tự nhiên hoàn thiện mờ cao cấp; bề mặt phủ lớp bảo vệ chống trầy, đệm/vải cao cấp theo đặc tả từng mẫu. Dùng cho trang trí, phù hợp gia đình Việt; tiện nghi, dễ vệ sinh và phối với nhiều phong cách nội thất. đèn sàn vòm ánh vàng Trang trí Atelier Home Khung gỗ tự nhiên hoàn thiện mờ cao cấp; bề mặt phủ lớp bảo  Dùng cho trang trí, phù hợp gia đình Việt; tiện nghi, dễ vệ sinh và phối với nhiều phong cách nội thất."
+   "text": "Combo Nệm Foam Signature & giường VLINE 1m4  - Màu Tự nhiên Phòng ngủ Atelier Home Chất liệu: gỗ/vải theo mô tả sản phẩm Combo Giường MOHO & Nệm MOHO Foam Sleep Signature Một giấc ngủ ngon là nền tảng cho một ngày mới tràn đầy năng lượng. Sự kết hợp hoàn hảo giữa Giường  combo nệm foam signature & giường vline 1m4  - màu tự nhiên phòng ngủ  Combo Giường MOHO & Nệm MOHO Foam Sleep Signature Một giấc ngủ ngon là nền tảng cho một ngày mới tràn đầy năng lượng. Sự kết hợp hoàn hảo giữa Giường "
   },
   {
    "MaSP": "SP012",
-   "text": "Đèn bàn gốm Japandi Trang trí Nordic Craft Khung gỗ tự nhiên hoàn thiện mờ cao cấp; bề mặt phủ lớp bảo vệ chống trầy, đệm/vải cao cấp theo đặc tả từng mẫu. Dùng cho trang trí, phù hợp gia đình Việt; tiện nghi, dễ vệ sinh và phối với nhiều phong cách nội thất. đèn bàn gốm japandi Trang trí Nordic Craft Khung gỗ tự nhiên hoàn thiện mờ cao cấp; bề mặt phủ lớp bảo  Dùng cho trang trí, phù hợp gia đình Việt; tiện nghi, dễ vệ sinh và phối với nhiều phong cách nội thất."
+   "text": "Bàn trang điểm Amira Phòng ngủ HZ Signature Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn trang điểm Amira có thiết kế kéo dài kết hợp bàn chính và tủ lưu trữ, tạo khu vực trang điểm rộng rãi đồng thời bổ sung không gian sắp xếp vật dụn bàn trang điểm amira phòng ngủ  Bàn trang điểm Amira có thiết kế kéo dài kết hợp bàn chính và tủ lưu trữ, tạo khu vực trang điểm rộng rãi đồng thời bổ sung không gian sắp xếp vật dụn"
   },
   {
    "MaSP": "SP013",
-   "text": "Sofa góc chữ L Milano Phòng khách Atelier Home Khung gỗ tự nhiên hoàn thiện mờ cao cấp; bề mặt phủ lớp bảo vệ chống trầy, đệm/vải cao cấp theo đặc tả từng mẫu. Dùng cho phòng khách, phù hợp gia đình Việt; tiện nghi, dễ vệ sinh và phối với nhiều phong cách nội thất. sofa góc chữ l milano Phòng khách Atelier Home Khung gỗ tự nhiên hoàn thiện mờ cao cấp; bề mặt phủ lớp bảo  Dùng cho phòng khách, phù hợp gia đình Việt; tiện nghi, dễ vệ sinh và phối với nhiều phong cách nội thất."
+   "text": "Bàn ăn Noir Oval Phòng ăn Nordic Craft Chất liệu: gỗ/vải theo mô tả sản phẩm Giá sản phẩm chỉ bao gồm bàn, không bao gồm ghế. Bàn ăn Noir Oval được hoàn thiện bằng gỗ Tần bì với mặt bàn oval D1800 × R900mm, mang lại diện tích s bàn ăn noir oval phòng ăn  Giá sản phẩm chỉ bao gồm bàn, không bao gồm ghế. Bàn ăn Noir Oval được hoàn thiện bằng gỗ Tần bì với mặt bàn oval D1800 × R900mm, mang lại diện tích s"
   },
   {
    "MaSP": "SP014",
-   "text": "Tủ quần áo 3 cánh Walnut Phòng ngủ WoodLine Khung gỗ tự nhiên hoàn thiện mờ cao cấp; bề mặt phủ lớp bảo vệ chống trầy, đệm/vải cao cấp theo đặc tả từng mẫu. Dùng cho phòng ngủ, phù hợp gia đình Việt; tiện nghi, dễ vệ sinh và phối với nhiều phong cách nội thất. tủ quần áo 3 cánh walnut Phòng ngủ WoodLine Khung gỗ tự nhiên hoàn thiện mờ cao cấp; bề mặt phủ lớp bảo  Dùng cho phòng ngủ, phù hợp gia đình Việt; tiện nghi, dễ vệ sinh và phối với nhiều phong cách nội thất."
+   "text": "Bàn trang điểm Gwen Extended Phòng ngủ WoodLine Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn trang điểm Gwen Extended là phiên bản mở rộng của dòng Gwen với tổng chiều dài D2200mm, kết hợp bàn chính và tủ lưu trữ lớn cho phòng ngủ cần nhiề bàn trang điểm gwen extended phòng ngủ  Bàn trang điểm Gwen Extended là phiên bản mở rộng của dòng Gwen với tổng chiều dài D2200mm, kết hợp bàn chính và tủ lưu trữ lớn cho phòng ngủ cần nhiề"
   },
   {
    "MaSP": "SP015",
-   "text": "Ghế thư giãn bọc vải Boucle Phòng khách Nordic Craft Khung gỗ tần bì, đệm mút HR bọc vải boucle trắng kem chống bám bẩn Ghế đọc sách thư giãn góc phòng khách, tựa lưng ôm cong ghe thu gian boucle doc sach phong khach Ghế đọc sách thư giãn góc phòng khách, tựa lưng ôm cong"
+   "text": "Bàn ăn Mori Phòng ăn Atelier Home Chất liệu: gỗ/vải theo mô tả sản phẩm Giá sản phẩm chỉ bao gồm bàn, không bao gồm ghế. Bàn ăn Mori có kích thước D1400 × R800mm với bố cục gọn, phù hợp phòng ăn gia đình cần một mặt bàn vừ bàn ăn mori phòng ăn  Giá sản phẩm chỉ bao gồm bàn, không bao gồm ghế. Bàn ăn Mori có kích thước D1400 × R800mm với bố cục gọn, phù hợp phòng ăn gia đình cần một mặt bàn vừ"
   },
   {
    "MaSP": "SP016",
-   "text": "Sofa băng da thật 2.5 chỗ Torino Phòng khách Atelier Home Da bò thật 100% thuộc thảo mộc, khung gỗ thông sấy khô Sofa tiếp khách sang trọng, dễ lau chùi, càng dùng càng mềm sofa da torino 2 cho phong khach sang trong Sofa tiếp khách sang trọng, dễ lau chùi, càng dùng càng mềm"
+   "text": "Ghế thư giãn Haven Phòng ngủ HZ Signature Chất liệu: gỗ/vải theo mô tả sản phẩm Ghế thư giãn Haven kết hợp khung gỗ Tần bì, phù hợp tạo góc nghỉ ngơi, đọc sách hoặc chỗ ngồi thư giãn. Đan mây tự nhiên trên khung gỗ thanh gọn. Thôn ghế thư giãn haven phòng ngủ  Ghế thư giãn Haven kết hợp khung gỗ Tần bì, phù hợp tạo góc nghỉ ngơi, đọc sách hoặc chỗ ngồi thư giãn. Đan mây tự nhiên trên khung gỗ thanh gọn. Thôn"
   },
   {
    "MaSP": "SP017",
-   "text": "Bàn console gỗ óc chó Slim Phòng khách WoodLine Gỗ óc chó nguyên tấm, chân thép đen sơn tĩnh điện Bàn trang trí sau sofa, kê đèn và vật phẩm decor ban console oc cho sau sofa decor Bàn trang trí sau sofa, kê đèn và vật phẩm decor"
+   "text": "Bàn ăn Pandora Phòng ăn Nordic Craft Chất liệu: gỗ/vải theo mô tả sản phẩm Giá sản phẩm chỉ bao gồm bàn, không bao gồm ghế. Bàn ăn Pandora kết hợp mặt Ceramic D1800mm với hệ chân thép sơn tĩnh điện, tạo sự tương phản giữa bề  bàn ăn pandora phòng ăn  Giá sản phẩm chỉ bao gồm bàn, không bao gồm ghế. Bàn ăn Pandora kết hợp mặt Ceramic D1800mm với hệ chân thép sơn tĩnh điện, tạo sự tương phản giữa bề "
   },
   {
    "MaSP": "SP018",
-   "text": "Thảm len dệt tay Morocco Phòng khách Atelier Home Len cừu tự nhiên dệt tay, đế cao su chống trượt Trải sàn phòng khách, tăng ấm cúng và cách âm tham len morocco phong khach am cung Trải sàn phòng khách, tăng ấm cúng và cách âm"
+   "text": "Bàn ăn Sora Phòng ăn WoodLine Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn ăn Sora thiết kế tối giản đầy cuốn hút, nổi bật với đường nét mềm mại và kết cấu chân bàn độc đáo. Có thể tùy chỉnh kích thước và màu sắc theo nhu bàn ăn sora phòng ăn  Bàn ăn Sora thiết kế tối giản đầy cuốn hút, nổi bật với đường nét mềm mại và kết cấu chân bàn độc đáo. Có thể tùy chỉnh kích thước và màu sắc theo nhu"
   },
   {
    "MaSP": "SP019",
-   "text": "Kệ góc trang trí đa tầng Phòng khách Nordic Craft Gỗ MDF phủ melamine vân sồi, khung kim loại Kệ góc trưng cây, sách và đồ lưu niệm ke goc trang tri cay sach Kệ góc trưng cây, sách và đồ lưu niệm"
+   "text": "Bàn ăn Arco Oval Phòng ăn Atelier Home Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn ăn Arco Oval có mặt bàn oval bằng gỗ Tần bì kết hợp hệ chân cong mềm mại, tạo đường nét liền mạch và dễ tiếp cận từ nhiều vị trí trong phòng ăn. G bàn ăn arco oval phòng ăn  Bàn ăn Arco Oval có mặt bàn oval bằng gỗ Tần bì kết hợp hệ chân cong mềm mại, tạo đường nét liền mạch và dễ tiếp cận từ nhiều vị trí trong phòng ăn. G"
   },
   {
    "MaSP": "SP020",
-   "text": "Đôn tròn bọc nỉ đối xứng Phòng khách HZ Signature Mút mật độ cao bọc vải nỉ polyester Ghế phụ tiếp khách, gác chân thư giãn don tron ghe phu phong khach Ghế phụ tiếp khách, gác chân thư giãn"
+   "text": "Bàn ăn Lona Phòng ăn HZ Signature Chất liệu: gỗ/vải theo mô tả sản phẩm Giá sản phẩm chỉ bao gồm bàn, không bao gồm ghế. Bàn ăn Lona có mặt bàn D1600mm và tỷ lệ cân đối, phù hợp những phòng ăn cần diện tích sử dụng thoải m bàn ăn lona phòng ăn  Giá sản phẩm chỉ bao gồm bàn, không bao gồm ghế. Bàn ăn Lona có mặt bàn D1600mm và tỷ lệ cân đối, phù hợp những phòng ăn cần diện tích sử dụng thoải m"
   },
   {
    "MaSP": "SP021",
-   "text": "Ốp vách lam gỗ phòng khách Phòng khách WoodLine Lam gỗ óc chó tự nhiên xử lý chống mối mọt Ốp tường tạo điểm nhấn sau tivi, cách âm nhẹ op vach lam go phong khach wow Ốp tường tạo điểm nhấn sau tivi, cách âm nhẹ"
+   "text": "Bàn ăn Clara Phòng ăn Nordic Craft Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn ăn Clara có mặt bàn tròn D1000mm kết hợp chân gỗ tự nhiên, tạo bố cục gọn và thuận tiện cho những không gian phòng ăn có diện tích vừa phải. Giá s bàn ăn clara phòng ăn  Bàn ăn Clara có mặt bàn tròn D1000mm kết hợp chân gỗ tự nhiên, tạo bố cục gọn và thuận tiện cho những không gian phòng ăn có diện tích vừa phải. Giá s"
   },
   {
    "MaSP": "SP022",
-   "text": "Tủ giày thông minh 3 cánh gương Phòng khách HZ Signature Gỗ công nghiệp lõi xanh chống ẩm, cánh gương an toàn Tủ giày kèm gương soi tiện lợi cửa ra vào tu giay guong loi ra vao thong minh Tủ giày kèm gương soi tiện lợi cửa ra vào"
+   "text": "Combo Giường 1m4 - Tủ Đầu Giường VLINE | Màu Tự Nhiên Phòng ngủ WoodLine Chất liệu: gỗ/vải theo mô tả sản phẩm Combo Giường Ngủ Gỗ 1m6 Và Tủ Đầu Giường MOHO VLINE - Màu Tự Nhiên Đặc điểm nổi bật Thiết kế đậm chất Việt đương đại: Sự kết hợp hoàn hảo giữa giường  combo giường 1m4 - tủ đầu giường vline | màu tự nhiên phòng ngủ  Combo Giường Ngủ Gỗ 1m6 Và Tủ Đầu Giường MOHO VLINE - Màu Tự Nhiên Đặc điểm nổi bật Thiết kế đậm chất Việt đương đại: Sự kết hợp hoàn hảo giữa giường "
   },
   {
    "MaSP": "SP023",
-   "text": "Giường pallet gỗ thông tối giản Phòng ngủ Nordic Craft Gỗ thông pallet xử lý nhẵn, nan giường chịu tải 400kg Giường ngủ phong cách Nhật tối giản, thoáng khí giuong pallet go thong nhat toi gian Giường ngủ phong cách Nhật tối giản, thoáng khí"
+   "text": "Bàn làm việc Calmo Làm việc Atelier Home Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn làm việc Calmo có đường viền uốn lượn mềm kết hợp chân gỗ Tần bì và 2 hộc kéo tích hợp, phù hợp góc làm việc cần thêm lưu trữ mà không chiếm quá n bàn làm việc calmo làm việc  Bàn làm việc Calmo có đường viền uốn lượn mềm kết hợp chân gỗ Tần bì và 2 hộc kéo tích hợp, phù hợp góc làm việc cần thêm lưu trữ mà không chiếm quá n"
   },
   {
    "MaSP": "SP024",
-   "text": "Đệm foam hoạt tính Memory Phòng ngủ HZ Signature Foam hoạt tính 25cm ôm đường cong cơ thể, vỏ tháo giặt Nệm ngủ sâu, giảm đau lưng cổ vai gáy nem foam memory ngu sau chong dau lung Nệm ngủ sâu, giảm đau lưng cổ vai gáy"
+   "text": "Bàn làm việc Candy Làm việc HZ Signature Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn làm việc Candy nổi bật với hệ hộc kéo xếp chồng bo tròn kết hợp chân trụ hình cầu bằng gỗ Tần bì, tích hợp lưu trữ trực tiếp vào bàn trong kích th bàn làm việc candy làm việc  Bàn làm việc Candy nổi bật với hệ hộc kéo xếp chồng bo tròn kết hợp chân trụ hình cầu bằng gỗ Tần bì, tích hợp lưu trữ trực tiếp vào bàn trong kích th"
   },
   {
    "MaSP": "SP025",
-   "text": "Tủ quần áo cánh trượt 4 cánh Phòng ngủ WoodLine Khung gỗ sồi, ray trượt nhôm Đức êm ái, gương mờ Lưu trữ quần áo gọn, phù hợp phòng ngủ hẹp tu quan ao canh truot phong ngu rong Lưu trữ quần áo gọn, phù hợp phòng ngủ hẹp"
+   "text": "Ghế thư giãn Cocoon Phòng ngủ Nordic Craft Chất liệu: gỗ/vải theo mô tả sản phẩm Ghế thư giãn Cocoon kết hợp nệm mousse D40, lò xo túi và khung gỗ dầu, phù hợp tạo góc nghỉ ngơi, đọc sách hoặc chỗ ngồi thư giãn. Dáng ngồi thấp, tựa ghế thư giãn cocoon phòng ngủ  Ghế thư giãn Cocoon kết hợp nệm mousse D40, lò xo túi và khung gỗ dầu, phù hợp tạo góc nghỉ ngơi, đọc sách hoặc chỗ ngồi thư giãn. Dáng ngồi thấp, tựa"
   },
   {
    "MaSP": "SP026",
-   "text": "Bàn trang điểm bọc đệm kèm gương LED Phòng ngủ Atelier Home Gỗ óc chó, mặt đệm da PU, đèn LED đổi 3 màu cảm ứng Bàn phấn cá nhân có đèn trang điểm chuyên nghiệp ban trang diem guong led lam dep Bàn phấn cá nhân có đèn trang điểm chuyên nghiệp"
+   "text": "Bàn sofa Noguchi Color Phòng khách WoodLine Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn sofa Noguchi Color kết hợp mặt bàn tam giác bằng MDF chống ẩm sơn hoàn thiện và chân gỗ Tần bì, cho phép tạo điểm nhấn màu sắc nhưng vẫn giữ đường bàn sofa noguchi color phòng khách  Bàn sofa Noguchi Color kết hợp mặt bàn tam giác bằng MDF chống ẩm sơn hoàn thiện và chân gỗ Tần bì, cho phép tạo điểm nhấn màu sắc nhưng vẫn giữ đường"
   },
   {
    "MaSP": "SP027",
-   "text": "Kệ đầu giường treo tường Phòng ngủ Nordic Craft Gỗ sồi tự nhiên, bản lề âm giấu vít Đầu giường gọn gàng, tiết kiệm diện tích ke dau giuong treo tuong toi gian Đầu giường gọn gàng, tiết kiệm diện tích"
+   "text": "Bàn sofa Albie Phòng khách Atelier Home Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn sofa Albie kết hợp mặt đá Travertine và chân gỗ Tần bì, tạo sự cân bằng giữa bề mặt đá tự nhiên và sắc ấm của gỗ, phù hợp nhiều không gian phòng k bàn sofa albie phòng khách  Bàn sofa Albie kết hợp mặt đá Travertine và chân gỗ Tần bì, tạo sự cân bằng giữa bề mặt đá tự nhiên và sắc ấm của gỗ, phù hợp nhiều không gian phòng k"
   },
   {
    "MaSP": "SP028",
-   "text": "Đèn ngủ đá muối Himalaya Phòng ngủ Atelier Home Đá muối tự nhiên, đế gỗ, bóng LED ấm 2700K Đèn ngủ thư giãn, không gian phòng ngủ ấm áp den ngu da muoi thu gian phong ngu Đèn ngủ thư giãn, không gian phòng ngủ ấm áp"
+   "text": "Bàn làm việc Moni Làm việc HZ Signature Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn làm việc Moni của Pin On Living có mặt bàn bo mềm, hai hộc kéo và hệ chân gỗ tần bì bất đối xứng. Kích thước 1500 × 500 × 750 mm phù hợp bố trí gó bàn làm việc moni làm việc  Bàn làm việc Moni của Pin On Living có mặt bàn bo mềm, hai hộc kéo và hệ chân gỗ tần bì bất đối xứng. Kích thước 1500 × 500 × 750 mm phù hợp bố trí gó"
   },
   {
    "MaSP": "SP029",
-   "text": "Rèm cửa vải linen 2 lớp Phòng ngủ HZ Signature Vải linen pha cotton cản sáng 85%, may pleat sóng Rèm cách nhiệt, giảm nắng cho phòng ngủ rem linen can sang phong ngu Rèm cách nhiệt, giảm nắng cho phòng ngủ"
+   "text": "Combo Bàn Làm Việc Gỗ MOHO FYN 601 Làm việc Nordic Craft Chất liệu: gỗ/vải theo mô tả sản phẩm THÔNG SỐ KỸ THUẬT Kích thước: Dài 120cm x Rộng 60cm x Cao 74cm CHI TIẾT VẬT LIỆU Gỗ tràm tự nhiên Giúp cho phần khung bàn giúp sản phẩm có khả năng ch combo bàn làm việc gỗ moho fyn 601 làm việc  THÔNG SỐ KỸ THUẬT Kích thước: Dài 120cm x Rộng 60cm x Cao 74cm CHI TIẾT VẬT LIỆU Gỗ tràm tự nhiên Giúp cho phần khung bàn giúp sản phẩm có khả năng ch"
   },
   {
    "MaSP": "SP030",
-   "text": "Bàn ăn tròn gỗ tự nhiên 4 chỗ Phòng ăn WoodLine Mặt bàn gỗ xoan đào nguyên khối, chân tiện tròn Bàn ăn gia đình nhỏ, bữa cơm ấm cúng ban an tron go tu nhien 4 cho gia dinh Bàn ăn gia đình nhỏ, bữa cơm ấm cúng"
+   "text": "Bàn ăn Ruby Phòng ăn WoodLine Chất liệu: gỗ/vải theo mô tả sản phẩm Giá sản phẩm chỉ bao gồm bàn, không bao gồm ghế. Bàn ăn Ruby có kích thước D1600 × R800mm với bố cục cân đối, tạo mặt bàn đủ rộng cho sinh hoạt hằng n bàn ăn ruby phòng ăn  Giá sản phẩm chỉ bao gồm bàn, không bao gồm ghế. Bàn ăn Ruby có kích thước D1600 × R800mm với bố cục cân đối, tạo mặt bàn đủ rộng cho sinh hoạt hằng n"
   },
   {
    "MaSP": "SP031",
-   "text": "Ghế quầy bar chân gỗ lưng thấp Phòng ăn Nordic Craft Mặt ghế gỗ sồi bọc đệm nỉ, chân thép đen Ghế đảo bếp/quầy bar hiện đại ghe quay bar dao bep hien dai Ghế đảo bếp/quầy bar hiện đại"
+   "text": "Bàn ăn Totem Travertine Phòng ăn Atelier Home Chất liệu: gỗ/vải theo mô tả sản phẩm Giá sản phẩm chỉ bao gồm bàn, không bao gồm ghế. Bàn ăn Totem Travertine nổi bật với mặt đá Travertine D1800 × R900mm kết hợp hệ chân trụ xếp lớp đặc  bàn ăn totem travertine phòng ăn  Giá sản phẩm chỉ bao gồm bàn, không bao gồm ghế. Bàn ăn Totem Travertine nổi bật với mặt đá Travertine D1800 × R900mm kết hợp hệ chân trụ xếp lớp đặc "
   },
   {
    "MaSP": "SP032",
-   "text": "Tủ bếp dưới gỗ acrylic bóng Phòng ăn HZ Signature Cánh acrylic bóng gương, khung nhôm định hình, bản lề giảm chấn Tủ bếp hiện đại chống ẩm, dễ vệ sinh tu bep acrylic bong chong am hien dai Tủ bếp hiện đại chống ẩm, dễ vệ sinh"
+   "text": "Ghế ăn Iris Trang trí HZ Signature Chất liệu: gỗ/vải theo mô tả sản phẩm Ghế ăn Iris kết hợp nệm mousse và chân sắt sơn tĩnh điện, với hình khối vuông gọn, phù hợp khu vực bàn ăn. Thông số và cấu tạo Kiểu dáng Ghế ăn Đệm Nệ ghế ăn iris trang trí  Ghế ăn Iris kết hợp nệm mousse và chân sắt sơn tĩnh điện, với hình khối vuông gọn, phù hợp khu vực bàn ăn. Thông số và cấu tạo Kiểu dáng Ghế ăn Đệm Nệ"
   },
   {
    "MaSP": "SP033",
-   "text": "Đèn thả bàn ăn 3 bóng đồng Phòng ăn Atelier Home Chụp đồng thau đánh bóng, dây treo điều chỉnh độ cao Đèn thả chiếu điểm bàn ăn sang trọng den tha ban an dong sang trong Đèn thả chiếu điểm bàn ăn sang trọng"
+   "text": "Bàn làm việc Lolli Làm việc Nordic Craft Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn làm việc Lolli kết hợp hộc lưu trữ vuông vắn với chân bàn hình cầu bằng gỗ Tần bì, tạo điểm nhận diện rõ ràng trong khi vẫn giữ mặt bàn rộng D1400 bàn làm việc lolli làm việc  Bàn làm việc Lolli kết hợp hộc lưu trữ vuông vắn với chân bàn hình cầu bằng gỗ Tần bì, tạo điểm nhận diện rõ ràng trong khi vẫn giữ mặt bàn rộng D1400"
   },
   {
    "MaSP": "SP034",
-   "text": "Bộ đồ ăn gốm sứ Bát Tràng 24 món Phòng ăn HZ Signature Gốm sứ Bát Tràng tráng men ngọc, an toàn thực phẩm Bộ bát đĩa dùng hằng ngày và tiếp khách bo do an gom su bat trang tiep khach Bộ bát đĩa dùng hằng ngày và tiếp khách"
+   "text": "Bàn làm việc Perry Làm việc WoodLine Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn làm việc Perry có kích thước D1000mm kết hợp bề mặt hoàn thiện veneer và hệ chân sắt sơn tĩnh điện, tạo cấu trúc gọn phù hợp góc làm việc tại nhà. bàn làm việc perry làm việc  Bàn làm việc Perry có kích thước D1000mm kết hợp bề mặt hoàn thiện veneer và hệ chân sắt sơn tĩnh điện, tạo cấu trúc gọn phù hợp góc làm việc tại nhà."
   },
   {
    "MaSP": "SP035",
-   "text": "Bàn đảo bếp chữ L tiện ích Phòng ăn WoodLine Mặt đá nhân tạo chống xước, khung thép hộp sơn tĩnh điện Đảo bếp kết hợp bàn ăn nhanh cho gia đình trẻ ban dao bep chu l tien ich Đảo bếp kết hợp bàn ăn nhanh cho gia đình trẻ"
+   "text": "Bàn ăn Grace Phòng ăn Atelier Home Chất liệu: gỗ/vải theo mô tả sản phẩm Giá sản phẩm chỉ bao gồm bàn, không bao gồm ghế. Bàn ăn Grace có kích thước D1200mm và được hoàn thiện từ gỗ cao su ghép, phù hợp phòng ăn cần một mặt bàn ăn grace phòng ăn  Giá sản phẩm chỉ bao gồm bàn, không bao gồm ghế. Bàn ăn Grace có kích thước D1200mm và được hoàn thiện từ gỗ cao su ghép, phù hợp phòng ăn cần một mặt"
   },
   {
    "MaSP": "SP036",
-   "text": "Ghế ăn không tay Scandinavian Phòng ăn Nordic Craft Chân gỗ sồi, mặt ngồi uốn cong bọc nỉ Ghế ăn nhẹ nhàng xếp gọn tiết kiệm diện tích ghe an scandinavian xep gon nhe nhang Ghế ăn nhẹ nhàng xếp gọn tiết kiệm diện tích"
+   "text": "Bàn trang điểm Calmo Phòng ngủ HZ Signature Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn trang điểm Calmo có cấu hình bàn đơn D1200mm với mặt bàn rộng và bố cục thanh gọn, phù hợp tạo khu vực trang điểm thoải mái trong phòng ngủ. Thông bàn trang điểm calmo phòng ngủ  Bàn trang điểm Calmo có cấu hình bàn đơn D1200mm với mặt bàn rộng và bố cục thanh gọn, phù hợp tạo khu vực trang điểm thoải mái trong phòng ngủ. Thông"
   },
   {
    "MaSP": "SP037",
-   "text": "Kệ gia vị treo tường inox 304 Phòng ăn WoodLine Inox 304 không gỉ, giá treo 2 tầng Sắp xếp gia vị bếp gọn, dễ lau chùi ke gia vi treo tuong bep gon gang Sắp xếp gia vị bếp gọn, dễ lau chùi"
+   "text": "Bàn trang điểm Cinder Phòng ngủ Nordic Craft Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn trang điểm Cinder kết hợp bàn chính và tủ phụ trong tổng thể D1350mm, bổ sung không gian lưu trữ trong khi vẫn giữ khu vực sử dụng cân đối cho phò bàn trang điểm cinder phòng ngủ  Bàn trang điểm Cinder kết hợp bàn chính và tủ phụ trong tổng thể D1350mm, bổ sung không gian lưu trữ trong khi vẫn giữ khu vực sử dụng cân đối cho phò"
   },
   {
    "MaSP": "SP038",
-   "text": "Máy hút mùi âm tủ hiện đại Phòng ăn Atelier Home Thân thép kính cường lực, hút 700m3/h êm <45dB Khử mùi nấu ăn cho bếp mở hiện đại may hut mui bep mo hien dai em Khử mùi nấu ăn cho bếp mở hiện đại"
+   "text": "Bàn trang điểm Cinder Compact Phòng ngủ WoodLine Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn trang điểm Cinder Compact là phiên bản bàn đơn D1000mm của dòng Cinder, phù hợp phòng ngủ cần tối ưu diện tích nhưng vẫn có một khu vực trang điểm bàn trang điểm cinder compact phòng ngủ  Bàn trang điểm Cinder Compact là phiên bản bàn đơn D1000mm của dòng Cinder, phù hợp phòng ngủ cần tối ưu diện tích nhưng vẫn có một khu vực trang điểm"
   },
   {
    "MaSP": "SP039",
-   "text": "Bàn làm việc chữ U cho 2 người Làm việc WoodLine Mặt gỗ sồi dày 3cm, khung thép chữ U chịu tải lớn Bàn làm việc đôi cho vợ chồng/văn phòng nhỏ ban lam viec chu u 2 nguoi van phong Bàn làm việc đôi cho vợ chồng/văn phòng nhỏ"
+   "text": "Bàn ăn Arco Round Phòng ăn Atelier Home Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn ăn Arco Round có mặt bàn tròn D1000mm bằng gỗ Tần bì kết hợp hệ chân cong đặc trưng, phù hợp phòng ăn ưu tiên bố cục gọn và tương tác gần gũi. Giá bàn ăn arco round phòng ăn  Bàn ăn Arco Round có mặt bàn tròn D1000mm bằng gỗ Tần bì kết hợp hệ chân cong đặc trưng, phù hợp phòng ăn ưu tiên bố cục gọn và tương tác gần gũi. Giá"
   },
   {
    "MaSP": "SP040",
-   "text": "Giá đỡ màn hình đôi bằng nhôm Làm việc HZ Signature Hợp kim nhôm hàng không, khớp xoay linh hoạt 360 độ Gắn 2 màn hình tăng năng suất làm việc gia do man hinh doi nhom nang suat Gắn 2 màn hình tăng năng suất làm việc"
+   "text": "Bàn làm việc Bolly Làm việc HZ Signature Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn làm việc Bolly có kích thước D1100mm với chi tiết Fluted kết hợp chân gỗ Tần bì thanh gọn, phù hợp những góc làm việc cần tối ưu diện tích. Thông  bàn làm việc bolly làm việc  Bàn làm việc Bolly có kích thước D1100mm với chi tiết Fluted kết hợp chân gỗ Tần bì thanh gọn, phù hợp những góc làm việc cần tối ưu diện tích. Thông "
   },
   {
    "MaSP": "SP041",
-   "text": "Tủ hồ sơ di động 3 ngăn kéo Làm việc Nordic Craft Thép sơn tĩnh điện, bánh xe khóa 360 độ Tủ tài liệu bên cạnh bàn làm việc tu ho so di dong ke ban lam viec Tủ tài liệu bên cạnh bàn làm việc"
+   "text": "Bàn ăn Jaydi Phòng ăn Nordic Craft Chất liệu: gỗ/vải theo mô tả sản phẩm Giá sản phẩm chỉ bao gồm bàn, không bao gồm ghế. Bàn ăn Jaydi được hoàn thiện bằng gỗ Tần bì với mặt bàn dài D1800mm, mang lại diện tích sử dụng rộng  bàn ăn jaydi phòng ăn  Giá sản phẩm chỉ bao gồm bàn, không bao gồm ghế. Bàn ăn Jaydi được hoàn thiện bằng gỗ Tần bì với mặt bàn dài D1800mm, mang lại diện tích sử dụng rộng "
   },
   {
    "MaSP": "SP042",
-   "text": "Đèn bàn học chống cận LED Làm việc HZ Signature Cánh tay gập kim loại, LED 5 mức sáng bảo vệ mắt Đèn học cho học sinh, sinh viên den ban hoc chong can led bao ve mat Đèn học cho học sinh, sinh viên"
+   "text": "Bàn làm việc Selestia Làm việc WoodLine Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn làm việc Selestia có dáng chữ L với hệ tủ và hộc kéo tích hợp, tạo mặt bàn sử dụng rộng đồng thời bổ sung khả năng lưu trữ cho phòng làm việc. Thô bàn làm việc selestia làm việc  Bàn làm việc Selestia có dáng chữ L với hệ tủ và hộc kéo tích hợp, tạo mặt bàn sử dụng rộng đồng thời bổ sung khả năng lưu trữ cho phòng làm việc. Thô"
   },
   {
    "MaSP": "SP043",
-   "text": "Ghế xoay da PU lưng lưới Làm việc Atelier Home Lưng lưới thoáng khí, piston nâng hạ class 4 Ghế văn phòng êm cho 8 giờ làm việc ghe xoay van phong luoi thoang khi Ghế văn phòng êm cho 8 giờ làm việc"
+   "text": "Bàn sofa Mori Phòng khách Atelier Home Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn sofa Mori được hoàn thiện bằng MDF chống ẩm phủ veneer với tỷ lệ thấp, tạo hình khối gọn và bề mặt vân gỗ ấm áp. Thông số và cấu tạo Kiểu dáng Bàn bàn sofa mori phòng khách  Bàn sofa Mori được hoàn thiện bằng MDF chống ẩm phủ veneer với tỷ lệ thấp, tạo hình khối gọn và bề mặt vân gỗ ấm áp. Thông số và cấu tạo Kiểu dáng Bàn"
   },
   {
    "MaSP": "SP044",
-   "text": "Bàn phụ laptop đầu giường sofa Làm việc Nordic Craft Mặt gỗ MDF vân óc chó, chân chữ C trượt gầm sofa Bàn laptop di động tiện lợi tại giường/sofa ban phu laptop dau giuong sofa di dong Bàn laptop di động tiện lợi tại giường/sofa"
+   "text": "Bàn sofa Elephant Phòng khách HZ Signature Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn sofa Elephant kết hợp mặt MDF chống ẩm phủ veneer và chân gỗ Tần bì, tạo tỷ lệ cân đối và cảm giác ấm áp cho phòng khách. Thông số và cấu tạo Kiểu bàn sofa elephant phòng khách  Bàn sofa Elephant kết hợp mặt MDF chống ẩm phủ veneer và chân gỗ Tần bì, tạo tỷ lệ cân đối và cảm giác ấm áp cho phòng khách. Thông số và cấu tạo Kiểu"
   },
   {
    "MaSP": "SP045",
-   "text": "Bảng ghi chú treo tường nam châm Làm việc WoodLine Mặt bảng từ tính viết được, khung nhôm mỏng Lên kế hoạch và ghi chú hằng ngày bang ghi chu treo tuong len ke hoach Lên kế hoạch và ghi chú hằng ngày"
+   "text": "Ghế ăn Verpan Trang trí Nordic Craft Chất liệu: gỗ/vải theo mô tả sản phẩm Ghế ăn Verpan kết hợp nệm mousse và chân sắt sơn tĩnh điện, với mặt ngồi và tựa lưng dạng tròn, phù hợp khu vực bàn ăn. Thông số và cấu tạo Kiểu dáng  ghế ăn verpan trang trí  Ghế ăn Verpan kết hợp nệm mousse và chân sắt sơn tĩnh điện, với mặt ngồi và tựa lưng dạng tròn, phù hợp khu vực bàn ăn. Thông số và cấu tạo Kiểu dáng "
   },
   {
    "MaSP": "SP046",
-   "text": "Cây cảnh giả Monstera kèm chậu Trang trí Nordic Craft Lá vải silk cao cấp, thân uốn tự nhiên, chậu xi măng Cây trang trí góc phòng tạo mảng xanh sống động cay canh gia monstera trang tri goc phong Cây trang trí góc phòng tạo mảng xanh sống động"
+   "text": "Bàn ăn Donut Phòng ăn WoodLine Chất liệu: gỗ/vải theo mô tả sản phẩm Giá sản phẩm chỉ bao gồm bàn, không bao gồm ghế. Bàn ăn Donut sử dụng gỗ Tần bì với mặt bàn bầu và hệ chân bo tròn, tạo đường nét mềm và thân thiện kh bàn ăn donut phòng ăn  Giá sản phẩm chỉ bao gồm bàn, không bao gồm ghế. Bàn ăn Donut sử dụng gỗ Tần bì với mặt bàn bầu và hệ chân bo tròn, tạo đường nét mềm và thân thiện kh"
   },
   {
    "MaSP": "SP047",
-   "text": "Tranh canvas trừu tượng bắc Âu Trang trí Atelier Home Vải canvas in UV chống phai, khung gỗ thông Tranh treo phòng khách/tủ điểm nhấn màu sắc tranh canvas truong phai bac au treo tuong Tranh treo phòng khách/tủ điểm nhấn màu sắc"
+   "text": "Bàn sofa Lucie Phòng khách Atelier Home Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn sofa Lucie kết hợp mặt kính cường lực đen trong và chân sắt sơn tĩnh điện, tạo cảm giác nhẹ về thị giác và đường nét hiện đại. Thông số và cấu tạo bàn sofa lucie phòng khách  Bàn sofa Lucie kết hợp mặt kính cường lực đen trong và chân sắt sơn tĩnh điện, tạo cảm giác nhẹ về thị giác và đường nét hiện đại. Thông số và cấu tạo"
   },
   {
    "MaSP": "SP048",
-   "text": "Gương toàn thân viền gỗ tròn Trang trí HZ Signature Gương cường lực an toàn, khung gỗ sồi tự nhiên Gương soi toàn thân cho phòng ngủ/phòng thay đồ guong toan than tron go phong ngu Gương soi toàn thân cho phòng ngủ/phòng thay đồ"
+   "text": "Bàn làm việc Uni Làm việc HZ Signature Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn làm việc Uni có mặt bàn bo mềm kết hợp hộc lưu trữ bo tròn và chân trụ tạo rãnh, tạo điểm nhận diện rõ ràng cho không gian làm việc. Thông số và c bàn làm việc uni làm việc  Bàn làm việc Uni có mặt bàn bo mềm kết hợp hộc lưu trữ bo tròn và chân trụ tạo rãnh, tạo điểm nhận diện rõ ràng cho không gian làm việc. Thông số và c"
   },
   {
    "MaSP": "SP049",
-   "text": "Đồng hồ treo tường tối giản Trang trí Nordic Craft Mặt kính chống xước, máy quartz Đức im lặng Đồng hồ trang trí hành lang phòng khách dong ho treo tuong toi gian im lang Đồng hồ trang trí hành lang phòng khách"
+   "text": "Ghế ăn Gubi Phòng ăn Nordic Craft Chất liệu: gỗ/vải theo mô tả sản phẩm Ghế ăn Gubi kết hợp chân inox PVD mạ vàng, với phần ngồi và tựa lưng bo mềm, phù hợp khu vực bàn ăn. Thông số và cấu tạo Kiểu dáng Ghế ăn Chân Inox PV ghế ăn gubi phòng ăn  Ghế ăn Gubi kết hợp chân inox PVD mạ vàng, với phần ngồi và tựa lưng bo mềm, phù hợp khu vực bàn ăn. Thông số và cấu tạo Kiểu dáng Ghế ăn Chân Inox PV"
   },
   {
    "MaSP": "SP050",
-   "text": "Lọ hoa gốm thủ công Wabi Sabi Trang trí Atelier Home Gốm nung tay men mát, bề mặt thô mộc Bình cắm hoa decor bàn trà/bàn ăn lo hoa gom wabi sabi ban tra decor Bình cắm hoa decor bàn trà/bàn ăn"
+   "text": "Ghế ăn Gemma Trang trí WoodLine Chất liệu: gỗ/vải theo mô tả sản phẩm Ghế ăn Gemma kết hợp nệm mousse và chân sắt sơn tĩnh điện, với tựa lưng cong, phù hợp khu vực bàn ăn. Thông số và cấu tạo Kiểu dáng Ghế ăn Đệm Nệm mou ghế ăn gemma trang trí  Ghế ăn Gemma kết hợp nệm mousse và chân sắt sơn tĩnh điện, với tựa lưng cong, phù hợp khu vực bàn ăn. Thông số và cấu tạo Kiểu dáng Ghế ăn Đệm Nệm mou"
   },
   {
    "MaSP": "SP051",
-   "text": "Bộ khung ảnh gia đình 9 ô Trang trí WoodLine Gỗ thông tự nhiên, kính acrylic chống vỡ Trưng ảnh kỷ niệm thành gallery tường khung anh gia dinh gallery tuong Trưng ảnh kỷ niệm thành gallery tường"
+   "text": "Bàn sofa Cosmos Phòng khách Atelier Home Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn sofa Cosmos thiết kế bo tròn tinh tế, kết hợp chân trụ nan dọc hiện đại, tạo điểm nhấn ấm áp và sang trọng cho phòng khách. Có thể tùy chỉnh kích  bàn sofa cosmos phòng khách  Bàn sofa Cosmos thiết kế bo tròn tinh tế, kết hợp chân trụ nan dọc hiện đại, tạo điểm nhấn ấm áp và sang trọng cho phòng khách. Có thể tùy chỉnh kích "
   },
   {
    "MaSP": "SP052",
-   "text": "Nến thơm sáp đậu nành handmade Trang trí HZ Signature Sáp đậu nành 100%, tinh dầu quế gỗ đàn hương Nến thơm thư giãn phòng ngủ/phòng tắm nen thom sap dau nanh thu gian Nến thơm thư giãn phòng ngủ/phòng tắm"
+   "text": "Bàn ăn Gemi Phòng ăn HZ Signature Chất liệu: gỗ/vải theo mô tả sản phẩm Giá sản phẩm chỉ bao gồm bàn, không bao gồm ghế. Bàn ăn Gemi có dáng chữ nhật, kết hợp mặt Ceramic với chân sắt sơn tĩnh điện. Kích thước tiêu chuẩn d bàn ăn gemi phòng ăn  Giá sản phẩm chỉ bao gồm bàn, không bao gồm ghế. Bàn ăn Gemi có dáng chữ nhật, kết hợp mặt Ceramic với chân sắt sơn tĩnh điện. Kích thước tiêu chuẩn d"
   },
   {
    "MaSP": "SP053",
-   "text": "Chậu cây treo macrame Bohemian Trang trí Nordic Craft Dây cotton macrame đan tay, chậu đất nung tráng men Chậu cây treo trang trí góc cửa sổ, ban công tạo mảng xanh boho chau cay treo macrame bohemian trang tri ban cong Chậu cây treo trang trí góc cửa sổ, ban công tạo mảng xanh boho"
+   "text": "Giường gỗ Quinn Phòng ngủ Nordic Craft Chất liệu: gỗ/vải theo mô tả sản phẩm Giường gỗ Quinn — có bề mặt hoàn thiện liền mạch và hình khối cân đối, phù hợp bố trí trong không gian phòng ngủ. Thông số và cấu tạo Kích thước nệm p giường gỗ quinn phòng ngủ  Giường gỗ Quinn — có bề mặt hoàn thiện liền mạch và hình khối cân đối, phù hợp bố trí trong không gian phòng ngủ. Thông số và cấu tạo Kích thước nệm p"
   },
   {
    "MaSP": "SP054",
-   "text": "Sofa góc chữ L vải nhung Phòng khách WoodLine Nhung Ý chống bám bẩn, đệm foam HR, khung gỗ tần bì sấy khô Sofa góc chữ L tiết kiệm diện tích cho phòng khách chung cư, ngồi gia đình ấm cúng sofa goc chu l vai nhung chong ban chung cu Sofa góc chữ L tiết kiệm diện tích cho phòng khách chung cư, ngồi gia đình ấm cúng"
+   "text": "Bàn ăn Calmo Phòng ăn WoodLine Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn ăn Calmo có mặt bàn elip rộng D1600mm kết hợp chân trụ tròn bằng gỗ Tần bì, tạo điểm tựa chắc chắn và bố cục cân đối cho phòng ăn. Giá sản phẩm ch bàn ăn calmo phòng ăn  Bàn ăn Calmo có mặt bàn elip rộng D1600mm kết hợp chân trụ tròn bằng gỗ Tần bì, tạo điểm tựa chắc chắn và bố cục cân đối cho phòng ăn. Giá sản phẩm ch"
   },
   {
    "MaSP": "SP055",
-   "text": "Sofa đơn thư giãn cánh gà Phòng khách HZ Signature Vải linen cao cấp, khung thép sơn tĩnh điện Ghế đơn đọc sách, xem phim thư giãn tại góc phòng sofa don thu gian doc sach linen Ghế đơn đọc sách, xem phim thư giãn tại góc phòng"
+   "text": "Bàn trang điểm Vista Phòng ngủ Atelier Home Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn trang điểm Vista kết hợp bàn chính D1200mm và tủ phụ trong tổng chiều dài D1600mm, mang lại mặt bàn rộng cùng khả năng lưu trữ thuận tiện cho phòn bàn trang điểm vista phòng ngủ  Bàn trang điểm Vista kết hợp bàn chính D1200mm và tủ phụ trong tổng chiều dài D1600mm, mang lại mặt bàn rộng cùng khả năng lưu trữ thuận tiện cho phòn"
   },
   {
    "MaSP": "SP056",
-   "text": "Bàn trà gỗ sồi hình bầu dục Phòng khách Atelier Home Gỗ sồi tự nhiên nguyên tấm, chân tiện CNC Bàn trà phòng khách đặt bình hoa và bộ trà ban tra go soi bau duc phong khach Bàn trà phòng khách đặt bình hoa và bộ trà"
+   "text": "Bàn sofa Libby Phòng khách HZ Signature Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn sofa Libby sử dụng mặt gỗ Tần bì phủ veneer và chân gỗ Tần bì với tỷ lệ dài rộng cân đối, mang cảm giác tự nhiên và dễ kết hợp cùng nhiều kiểu sof bàn sofa libby phòng khách  Bàn sofa Libby sử dụng mặt gỗ Tần bì phủ veneer và chân gỗ Tần bì với tỷ lệ dài rộng cân đối, mang cảm giác tự nhiên và dễ kết hợp cùng nhiều kiểu sof"
   },
   {
    "MaSP": "SP057",
-   "text": "Kệ tivi treo tường hiện đại Phòng khách Atelier Home Gỗ MDF phủ melamine vân óc chó, ray treo chịu lực Kệ tivi treo tường giấu dây điện gọn gàng ke tivi treo tuong hien dai giau day Kệ tivi treo tường giấu dây điện gọn gàng"
+   "text": "Bàn ăn Hikari Phòng ăn Nordic Craft Chất liệu: gỗ/vải theo mô tả sản phẩm Giá sản phẩm chỉ bao gồm bàn, không bao gồm ghế. Bàn ăn Hikari được hoàn thiện toàn bộ bằng gỗ Tần bì với mặt bàn D1800mm và độ dày hoàn thiện 34mm, m bàn ăn hikari phòng ăn  Giá sản phẩm chỉ bao gồm bàn, không bao gồm ghế. Bàn ăn Hikari được hoàn thiện toàn bộ bằng gỗ Tần bì với mặt bàn D1800mm và độ dày hoàn thiện 34mm, m"
   },
   {
    "MaSP": "SP058",
-   "text": "Tủ trang trí cánh kính Cairo Phòng khách HZ Signature Khung nhôm đen, kính cường lực trong suốt Tủ trưng bày vật phẩm sưu tầm, sách và đồ decor tu trang tri canh kinh trung bay suu tam Tủ trưng bày vật phẩm sưu tầm, sách và đồ decor"
+   "text": "Bàn ăn Cody Phòng ăn WoodLine Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn ăn Cody có mặt bàn oval D1800mm và chân trụ tròn bằng gỗ Tần bì, tạo khu vực dùng bữa rộng rãi với đường nét mềm và liền mạch. Giá sản phẩm chỉ ba bàn ăn cody phòng ăn  Bàn ăn Cody có mặt bàn oval D1800mm và chân trụ tròn bằng gỗ Tần bì, tạo khu vực dùng bữa rộng rãi với đường nét mềm và liền mạch. Giá sản phẩm chỉ ba"
   },
   {
    "MaSP": "SP059",
-   "text": "Đèn sàn cung vòm Marble Phòng khách HZ Signature Thân thép mạ đồng, chụp đá marble tự nhiên Đèn sàn điểm nhấn sang trọng cạnh sofa den san vung marble sang trong canh sofa Đèn sàn điểm nhấn sang trọng cạnh sofa"
+   "text": "Bàn sofa Clay Phòng khách Atelier Home Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn sofa Clay được hoàn thiện bằng MDF chống ẩm sơn hoàn thiện với tỷ lệ rộng thấp và bề mặt liền mạch, phù hợp phòng khách hiện đại. Thông số và cấu  bàn sofa clay phòng khách  Bàn sofa Clay được hoàn thiện bằng MDF chống ẩm sơn hoàn thiện với tỷ lệ rộng thấp và bề mặt liền mạch, phù hợp phòng khách hiện đại. Thông số và cấu "
   },
   {
    "MaSP": "SP060",
-   "text": "Thảm trải sàn len dệt phẳng Phòng khách WoodLine Len dệt phẳng không lông, đế cao su chống trượt Trải dưới bàn trà tạo cảm giác ấm chân tham trai san len thu gian am chan Trải dưới bàn trà tạo cảm giác ấm chân"
+   "text": "Ghế ăn Cove Trang trí HZ Signature Chất liệu: gỗ/vải theo mô tả sản phẩm Ghế ăn Cove kết hợp nệm mousse và chân gỗ Tần bì, với tay vịn cong liền tựa lưng, phù hợp khu vực bàn ăn. Thông số và cấu tạo Kiểu dáng Ghế ăn Đệm Nệm ghế ăn cove trang trí  Ghế ăn Cove kết hợp nệm mousse và chân gỗ Tần bì, với tay vịn cong liền tựa lưng, phù hợp khu vực bàn ăn. Thông số và cấu tạo Kiểu dáng Ghế ăn Đệm Nệm"
   },
   {
    "MaSP": "SP061",
-   "text": "Ghế đôn gác chân bọc da Phòng khách Nordic Craft Da PU cameo, mút đàn hồi cao Đôn gác chân tiện nghi cạnh ghế thư giãn ghe don gac chan boc da thu gian Đôn gác chân tiện nghi cạnh ghế thư giãn"
+   "text": "Combo Giường 1m4 - Tủ Đầu Giường VLINE | Màu Nâu Phòng ngủ Nordic Craft Chất liệu: gỗ/vải theo mô tả sản phẩm Combo Giường Ngủ Gỗ 1m4 Và Tủ Đầu Giường MOHO VLINE - Màu Nâu Đặc điểm nổi bật Rộng rãi nhưng vô cùng thanh thoát: Những chiếc giường 1m8 thường mang  combo giường 1m4 - tủ đầu giường vline | màu nâu phòng ngủ  Combo Giường Ngủ Gỗ 1m4 Và Tủ Đầu Giường MOHO VLINE - Màu Nâu Đặc điểm nổi bật Rộng rãi nhưng vô cùng thanh thoát: Những chiếc giường 1m8 thường mang "
   },
   {
    "MaSP": "SP062",
-   "text": "Vách ngăn phòng khách di động Phòng khách HZ Signature Khung gỗ thông, vách vải cách âm nhẹ Ngăn chia không gian sinh hoạt linh hoạt vach ngan phong khach di dong linh hoat Ngăn chia không gian sinh hoạt linh hoạt"
+   "text": "Bàn sofa Aria Phòng khách WoodLine Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn sofa Aria kết hợp mặt MDF chống ẩm phủ veneer và chân sắt sơn tĩnh điện, tạo đường nét thanh gọn và dễ bố trí trong phòng khách hiện đại. Thông số bàn sofa aria phòng khách  Bàn sofa Aria kết hợp mặt MDF chống ẩm phủ veneer và chân sắt sơn tĩnh điện, tạo đường nét thanh gọn và dễ bố trí trong phòng khách hiện đại. Thông số"
   },
   {
    "MaSP": "SP063",
-   "text": "Bàn console gương trang trí Phòng khách HZ Signature Mặt kính cường lực, khung thép vàng champagne Bàn phụ trang trí lối vào phòng khách ban console guong trang tri loi vao Bàn phụ trang trí lối vào phòng khách"
+   "text": "Ghế ăn Fil Noir Trang trí Atelier Home Chất liệu: gỗ/vải theo mô tả sản phẩm Ghế ăn Fil Noir kết hợp nệm mousse và chân sắt sơn tĩnh điện, phù hợp khu vực bàn ăn. Thông số và cấu tạo Kiểu dáng Ghế ăn Đệm Nệm mousse Chân Sắt sơn ghế ăn fil noir trang trí  Ghế ăn Fil Noir kết hợp nệm mousse và chân sắt sơn tĩnh điện, phù hợp khu vực bàn ăn. Thông số và cấu tạo Kiểu dáng Ghế ăn Đệm Nệm mousse Chân Sắt sơn"
   },
   {
    "MaSP": "SP064",
-   "text": "Tủ giày bench ngồi bệt Phòng khách WoodLine Gỗ sồi, đệm ngồi bọc nỉ chống nước Tủ giày kèm ghế ngồi tiện lợi cửa chính tu giay bench ngoi cua chinh tien loi Tủ giày kèm ghế ngồi tiện lợi cửa chính"
+   "text": "Bàn sofa Bruno Phòng khách HZ Signature Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn sofa Bruno được hoàn thiện bằng MDF chống ẩm sơn hoàn thiện, tạo hình khối rõ, bề mặt đồng nhất và dễ phối trong phòng khách hiện đại. Thông số và bàn sofa bruno phòng khách  Bàn sofa Bruno được hoàn thiện bằng MDF chống ẩm sơn hoàn thiện, tạo hình khối rõ, bề mặt đồng nhất và dễ phối trong phòng khách hiện đại. Thông số và"
   },
   {
    "MaSP": "SP065",
-   "text": "Đèn thả trần pha lê hiện đại Phòng khách HZ Signature Pha lê K9 phát sáng đồng đều, khung thép đen Đèn thả trung tâm phòng khách sang trọng den tha tran pha le sang trong phong khach Đèn thả trung tâm phòng khách sang trọng"
+   "text": "Ghế bar Cocoon Vale Trang trí Nordic Craft Chất liệu: gỗ/vải theo mô tả sản phẩm Ghế bar Cocoon Vale kết hợp nệm mousse và chân gỗ Tần bì, với tựa lưng cong, khung gỗ thanh gọn, phù hợp bàn đảo hoặc quầy bar. Chiều cao mặt ngồi 650 ghế bar cocoon vale trang trí  Ghế bar Cocoon Vale kết hợp nệm mousse và chân gỗ Tần bì, với tựa lưng cong, khung gỗ thanh gọn, phù hợp bàn đảo hoặc quầy bar. Chiều cao mặt ngồi 650"
   },
   {
    "MaSP": "SP066",
-   "text": "Ghế bập bênh gỗ uốn cong Phòng khách Atelier Home Gỗ tần bì uốn hơi nước, đệm vải boucle Ghế bập bênh thư giãn cho người lớn tuổi ghe bap benh go uon cong thu gian Ghế bập bênh thư giãn cho người lớn tuổi"
+   "text": "Bàn console Elio Phòng khách WoodLine Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn console Elio có thiết kế kéo dài D1400mm với chiều sâu R400mm, tạo bề mặt sử dụng rộng nhưng vẫn dễ bố trí tại sảnh, lối vào hoặc phía sau sofa. T bàn console elio phòng khách  Bàn console Elio có thiết kế kéo dài D1400mm với chiều sâu R400mm, tạo bề mặt sử dụng rộng nhưng vẫn dễ bố trí tại sảnh, lối vào hoặc phía sau sofa. T"
   },
   {
    "MaSP": "SP067",
-   "text": "Bộ bàn ghế mây ngoài trời Phòng khách Nordic Craft Mây tổng hợp PE chống UV, khung nhôm Bộ bàn ghế ban công sân vườn thư giãn ban ghe may ngoai troi ban cong san vuon Bộ bàn ghế ban công sân vườn thư giãn"
+   "text": "Bàn Làm Việc Gỗ MOHO FYN 601 Màu Nâu Làm việc Atelier Home Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn Làm Việc Gỗ MOHO FYN 601 Màu Nâu 1. THÔNG SỐ KỸ THUẬT 2. CHI TIẾT VẬT LIỆU Gỗ tràm tự nhiên Giúp cho phần khung bàn giúp sản phẩm có khả năng chịu bàn làm việc gỗ moho fyn 601 màu nâu làm việc  Bàn Làm Việc Gỗ MOHO FYN 601 Màu Nâu 1. THÔNG SỐ KỸ THUẬT 2. CHI TIẾT VẬT LIỆU Gỗ tràm tự nhiên Giúp cho phần khung bàn giúp sản phẩm có khả năng chịu"
   },
   {
    "MaSP": "SP068",
-   "text": "Tủ rượu âm tường LED Phòng khách Nordic Craft Gỗ óc chó, ánh sáng LED trang trí tủ rượu Tủ rượu trưng bày cho phòng khách hiện đại tu ruou am tuong led trung bay Tủ rượu trưng bày cho phòng khách hiện đại"
+   "text": "Bàn console Aria Phòng khách HZ Signature Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn console Aria có thiết kế thanh gọn với mặt bàn veneer kết hợp hệ chân sắt, tạo bề mặt trang trí tiện dụng mà không chiếm nhiều diện tích. Thông số bàn console aria phòng khách  Bàn console Aria có thiết kế thanh gọn với mặt bàn veneer kết hợp hệ chân sắt, tạo bề mặt trang trí tiện dụng mà không chiếm nhiều diện tích. Thông số"
   },
   {
    "MaSP": "SP069",
-   "text": "Kệ sách đứng 5 tầng hình thang Phòng khách WoodLine Gỗ thông tự nhiên phủ dầu thực vật Kệ sách trang trí tiết kiệm diện tích góc phòng ke sach dung tang thang goc phong Kệ sách trang trí tiết kiệm diện tích góc phòng"
+   "text": "Bàn sofa Elephant Square Phòng khách Nordic Craft Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn sofa Elephant Square có dáng vuông rõ nét, kết hợp mặt MDF chống ẩm phủ veneer và chân gỗ Tần bì để tạo hình khối gọn gàng. Thông số và cấu tạo Ki bàn sofa elephant square phòng khách  Bàn sofa Elephant Square có dáng vuông rõ nét, kết hợp mặt MDF chống ẩm phủ veneer và chân gỗ Tần bì để tạo hình khối gọn gàng. Thông số và cấu tạo Ki"
   },
   {
    "MaSP": "SP070",
-   "text": "Sofa daybed gấp đa năng Phòng khách Nordic Craft Khung gấp thép, nệm foam 15cm tháo giặt Sofa giường gấp cho khách ghé chơi, phòng nhỏ sofa giuong gap da nang phong nho Sofa giường gấp cho khách ghé chơi, phòng nhỏ"
+   "text": "Bàn console Chandler Phòng khách WoodLine Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn console Chandler kết hợp mặt đá Travertine với chân gỗ Tần bì, tạo điểm nhấn vật liệu tự nhiên trong thiết kế thanh gọn phù hợp sảnh và phòng khác bàn console chandler phòng khách  Bàn console Chandler kết hợp mặt đá Travertine với chân gỗ Tần bì, tạo điểm nhấn vật liệu tự nhiên trong thiết kế thanh gọn phù hợp sảnh và phòng khác"
   },
   {
    "MaSP": "SP071",
-   "text": "Bàn trà kiêm bàn ăn thu gọn Phòng khách Nordic Craft Mặt gỗ cao su ghép, cơ chế gập mở 2 mức Bàn đa năng tiết kiệm diện tích căn hộ studio ban tra an thu gon studio da nang Bàn đa năng tiết kiệm diện tích căn hộ studio"
+   "text": "Bàn trang điểm Cici Phòng ngủ Atelier Home Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn trang điểm Cici có cấu hình bàn đơn D1100mm với tỷ lệ gọn, phù hợp tạo góc trang điểm riêng mà không chiếm quá nhiều diện tích phòng ngủ. Thông số bàn trang điểm cici phòng ngủ  Bàn trang điểm Cici có cấu hình bàn đơn D1100mm với tỷ lệ gọn, phù hợp tạo góc trang điểm riêng mà không chiếm quá nhiều diện tích phòng ngủ. Thông số"
   },
   {
    "MaSP": "SP072",
-   "text": "Rèm cuốn cản sáng phòng khách Phòng khách HZ Signature Vải polyester cản sáng 95%, cơ chế cuốn êm Kiểm soát ánh sáng tự nhiên phòng khách rem cuon can sang phong khach lua sang Kiểm soát ánh sáng tự nhiên phòng khách"
+   "text": "Bàn sofa Mani Phòng khách HZ Signature Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn sofa Mani có kích thước nhỏ gọn và được hoàn thiện bằng MDF chống ẩm sơn hoàn thiện, phù hợp làm bàn phụ hoặc bố trí trong phòng khách có diện tíc bàn sofa mani phòng khách  Bàn sofa Mani có kích thước nhỏ gọn và được hoàn thiện bằng MDF chống ẩm sơn hoàn thiện, phù hợp làm bàn phụ hoặc bố trí trong phòng khách có diện tíc"
   },
   {
    "MaSP": "SP073",
-   "text": "Cây olive giả trang trí góc phòng Phòng khách Atelier Home Thân giả tự nhiên, lá vải silk cao cấp Cây trang trí góc phòng tạo mảng xanh boho cay olive gia trang tri goc phong xanh Cây trang trí góc phòng tạo mảng xanh boho"
+   "text": "Bàn trang điểm Hana Compact Phòng ngủ Nordic Craft Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn trang điểm Hana Compact là phiên bản bàn đơn D1000mm của dòng Hana, phù hợp phòng ngủ nhỏ hoặc không gian cần một góc trang điểm dễ bố trí. Thông  bàn trang điểm hana compact phòng ngủ  Bàn trang điểm Hana Compact là phiên bản bàn đơn D1000mm của dòng Hana, phù hợp phòng ngủ nhỏ hoặc không gian cần một góc trang điểm dễ bố trí. Thông "
   },
   {
    "MaSP": "SP074",
-   "text": "Giường tầng gỗ cho bé Phòng ngủ HZ Signature Gỗ thông nhập khẩu, sơn gốc nước an toàn cho trẻ Giường tầng an toàn tiết kiệm diện tích phòng trẻ em giuong tang go cho be phong tre an toan Giường tầng an toàn tiết kiệm diện tích phòng trẻ em"
+   "text": "Ghế ăn Bull Trang trí WoodLine Chất liệu: gỗ/vải theo mô tả sản phẩm Ghế ăn Bull kết hợp nệm mousse và chân gỗ Tần bì, với kiểu dáng vuông gọn, phù hợp khu vực bàn ăn. Thông số và cấu tạo Kiểu dáng Ghế ăn Đệm Nệm mousse ghế ăn bull trang trí  Ghế ăn Bull kết hợp nệm mousse và chân gỗ Tần bì, với kiểu dáng vuông gọn, phù hợp khu vực bàn ăn. Thông số và cấu tạo Kiểu dáng Ghế ăn Đệm Nệm mousse"
   },
   {
    "MaSP": "SP075",
-   "text": "Giường bọc da đầu giường cao Phòng ngủ HZ Signature Da PU cao cấp, đệm foam, khung gỗ thông Giường ngủ sang trọng phong cách khách sạn tại nhà giuong boc da dau giuong cao sang trong Giường ngủ sang trọng phong cách khách sạn tại nhà"
+   "text": "Ghế thư giãn Togo Phòng ngủ Atelier Home Chất liệu: gỗ/vải theo mô tả sản phẩm Ghế thư giãn Togo phù hợp tạo góc nghỉ ngơi, đọc sách hoặc chỗ ngồi thư giãn. Dáng ngồi thấp, bề mặt bọc nệm liền khối bằng da PU. Thông số và cấu tạo ghế thư giãn togo phòng ngủ  Ghế thư giãn Togo phù hợp tạo góc nghỉ ngơi, đọc sách hoặc chỗ ngồi thư giãn. Dáng ngồi thấp, bề mặt bọc nệm liền khối bằng da PU. Thông số và cấu tạo"
   },
   {
    "MaSP": "SP076",
-   "text": "Tủ quần áo cánh lùa thông minh Phòng ngủ WoodLine Lõi xanh chống ẩm, ray lùa giảm chấn Tủ quần áo tiết kiệm diện tích phòng ngủ hẹp tu quan ao canh lua phong ngu hep Tủ quần áo tiết kiệm diện tích phòng ngủ hẹp"
+   "text": "Bàn trang điểm Vista Extended Phòng ngủ HZ Signature Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn trang điểm Vista Extended là phiên bản mở rộng của dòng Vista với tổng chiều dài D2250mm, kết hợp bàn chính và tủ lưu trữ lớn để tăng đáng kể khả  bàn trang điểm vista extended phòng ngủ  Bàn trang điểm Vista Extended là phiên bản mở rộng của dòng Vista với tổng chiều dài D2250mm, kết hợp bàn chính và tủ lưu trữ lớn để tăng đáng kể khả "
   },
   {
    "MaSP": "SP077",
-   "text": "Bàn phấn gương gập thông minh Phòng ngủ Atelier Home Gỗ sồi, gương gập 3 mặt, ngăn kéo chống kẹt Bàn trang điểm gọn gàng cho phòng ngủ nhỏ ban phan guong gap phong ngu nho Bàn trang điểm gọn gàng cho phòng ngủ nhỏ"
+   "text": "Bàn trang điểm Loli Phòng ngủ Nordic Craft Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn trang điểm Loli kết hợp bàn chính và tủ lưu trữ, tạo một khu vực trang điểm đầy đủ công năng đồng thời bổ sung không gian sắp xếp vật dụng cho phò bàn trang điểm loli phòng ngủ  Bàn trang điểm Loli kết hợp bàn chính và tủ lưu trữ, tạo một khu vực trang điểm đầy đủ công năng đồng thời bổ sung không gian sắp xếp vật dụng cho phò"
   },
   {
    "MaSP": "SP078",
-   "text": "Đèn tường đầu giường hắt sáng Phòng ngủ Nordic Craft Hợp kim nhôm, LED ấm 2700K điều chỉnh độ sáng Đèn tường đầu giường đọc sách ban đêm den tuong dau giuong doc sach am Đèn tường đầu giường đọc sách ban đêm"
+   "text": "Bàn ăn Diamond Phòng ăn WoodLine Chất liệu: gỗ/vải theo mô tả sản phẩm Giá sản phẩm chỉ bao gồm bàn, không bao gồm ghế. Bàn ăn Diamond có mặt bàn chữ nhật bo góc kết hợp chân trụ lớn với chi tiết vân sọc, tạo điểm nhận di bàn ăn diamond phòng ăn  Giá sản phẩm chỉ bao gồm bàn, không bao gồm ghế. Bàn ăn Diamond có mặt bàn chữ nhật bo góc kết hợp chân trụ lớn với chi tiết vân sọc, tạo điểm nhận di"
   },
   {
    "MaSP": "SP079",
-   "text": "Chăn ga cotton tencel mát lạnh Phòng ngủ WoodLine Sợi tencel thoáng mát, kháng khuẩn, mềm mượt Bộ chăn ga cho mùa hè nóng ẩm, ngủ mát chan ga tencel mat lanh mua he Bộ chăn ga cho mùa hè nóng ẩm, ngủ mát"
+   "text": "Bàn sofa Neylie Phòng khách Atelier Home Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn sofa Neylie kết hợp mặt MDF chống ẩm phủ veneer và chân gỗ Tần bì, mang tỷ lệ rộng thấp và cảm giác ấm áp cho phòng khách. Thông số và cấu tạo Kiể bàn sofa neylie phòng khách  Bàn sofa Neylie kết hợp mặt MDF chống ẩm phủ veneer và chân gỗ Tần bì, mang tỷ lệ rộng thấp và cảm giác ấm áp cho phòng khách. Thông số và cấu tạo Kiể"
   },
   {
    "MaSP": "SP080",
-   "text": "Gối ôm chữ U cho bà bầu Phòng ngủ WoodLine Bông hạt vi sợi silicon, vỏ cotton hữu cơ Gối ôm hỗ trợ bà bầu và người đau lưng goi om chu u ba bau dau lung Gối ôm hỗ trợ bà bầu và người đau lưng"
+   "text": "Ghế ăn Windsor Phòng ăn HZ Signature Chất liệu: gỗ/vải theo mô tả sản phẩm Ghế ăn Windsor kết hợp chân gỗ cao su, với lưng nan cong, phù hợp khu vực bàn ăn. Thông số và cấu tạo Kiểu dáng Ghế ăn Chân Gỗ cao su Đặc điểm thiết k ghế ăn windsor phòng ăn  Ghế ăn Windsor kết hợp chân gỗ cao su, với lưng nan cong, phù hợp khu vực bàn ăn. Thông số và cấu tạo Kiểu dáng Ghế ăn Chân Gỗ cao su Đặc điểm thiết k"
   },
   {
    "MaSP": "SP081",
-   "text": "Kệ sách đầu giường đa năng Phòng ngủ Atelier Home Thép sơn tĩnh điện, mặt gỗ óc chó Kệ kiêm bàn laptop nhỏ tiện lợi tại giường ke dau giuong laptop da nang Kệ kiêm bàn laptop nhỏ tiện lợi tại giường"
+   "text": "Bàn ăn Colin Phòng ăn Nordic Craft Chất liệu: gỗ/vải theo mô tả sản phẩm Giá sản phẩm chỉ bao gồm bàn, không bao gồm ghế. Bàn ăn Colin có mặt bàn tròn D900mm kết hợp phần chân ghép khối bo tròn, tạo hình chắc chắn nhưng vẫn bàn ăn colin phòng ăn  Giá sản phẩm chỉ bao gồm bàn, không bao gồm ghế. Bàn ăn Colin có mặt bàn tròn D900mm kết hợp phần chân ghép khối bo tròn, tạo hình chắc chắn nhưng vẫn"
   },
   {
    "MaSP": "SP082",
-   "text": "Tủ tab đầu giường ngăn kéo ẩn Phòng ngủ WoodLine Gỗ sồi tự nhiên, tay nắm da thật Tủ tab đầu giường cất đồ cá nhân gọn gàng tu tab dau giuong ngan keo an Tủ tab đầu giường cất đồ cá nhân gọn gàng"
+   "text": "Bàn trang điểm Kooper Storage Phòng ngủ WoodLine Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn trang điểm Kooper Storage kết hợp bàn chính và tủ phụ trong tổng chiều dài D1500mm, tạo thêm không gian lưu trữ đồng thời giữ tổng thể thanh gọn.  bàn trang điểm kooper storage phòng ngủ  Bàn trang điểm Kooper Storage kết hợp bàn chính và tủ phụ trong tổng chiều dài D1500mm, tạo thêm không gian lưu trữ đồng thời giữ tổng thể thanh gọn. "
   },
   {
    "MaSP": "SP083",
-   "text": "Nệm lò xo túi độc lập Phòng ngủ WoodLine Lò xo túi 7 vùng, foam lạnh, không truyền rung Nệm lò xo không làm phiền người nằm cạnh nem lo xo tui doc lap ngu sau khong rung Nệm lò xo không làm phiền người nằm cạnh"
+   "text": "Ghế ăn Donut Trang trí Atelier Home Chất liệu: gỗ/vải theo mô tả sản phẩm Ghế ăn Donut kết hợp nệm mousse và chân gỗ Tần bì, với tựa lưng tròn, phù hợp khu vực bàn ăn. Thông số và cấu tạo Kiểu dáng Ghế ăn Đệm Nệm mousse Chân ghế ăn donut trang trí  Ghế ăn Donut kết hợp nệm mousse và chân gỗ Tần bì, với tựa lưng tròn, phù hợp khu vực bàn ăn. Thông số và cấu tạo Kiểu dáng Ghế ăn Đệm Nệm mousse Chân"
   },
   {
    "MaSP": "SP084",
-   "text": "Thảm đầu giường lông ngắn Phòng ngủ WoodLine Sợi microfiber siêu mềm, đế chống trượt Thảm êm chân khi bước xuống giường buổi sáng tham dau giuong em chan chong truot Thảm êm chân khi bước xuống giường buổi sáng"
+   "text": "Bàn ăn Raven Phòng ăn HZ Signature Chất liệu: gỗ/vải theo mô tả sản phẩm Giá sản phẩm chỉ bao gồm bàn, không bao gồm ghế. Bàn ăn Raven được hoàn thiện bằng gỗ Tần bì với mặt bàn D1800mm, mang lại diện tích sử dụng rộng và c bàn ăn raven phòng ăn  Giá sản phẩm chỉ bao gồm bàn, không bao gồm ghế. Bàn ăn Raven được hoàn thiện bằng gỗ Tần bì với mặt bàn D1800mm, mang lại diện tích sử dụng rộng và c"
   },
   {
    "MaSP": "SP085",
-   "text": "Đèn bàn đá cẩm thạch Phòng ngủ Atelier Home Đá cẩm thạch tự nhiên, chụp vải linen Đèn bàn ngủ sang trọng điểm nhấn tab đầu giường den ban da cam thach sang trong dau giuong Đèn bàn ngủ sang trọng điểm nhấn tab đầu giường"
+   "text": "Bàn sofa Hani Phòng khách Nordic Craft Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn sofa Hani kết hợp mặt đá Marble Rosa Light và chân gỗ Tần bì, tạo sắc độ nhẹ nhàng và điểm nhấn vật liệu tự nhiên cho phòng khách. Thông số và cấu bàn sofa hani phòng khách  Bàn sofa Hani kết hợp mặt đá Marble Rosa Light và chân gỗ Tần bì, tạo sắc độ nhẹ nhàng và điểm nhấn vật liệu tự nhiên cho phòng khách. Thông số và cấu"
   },
   {
    "MaSP": "SP086",
-   "text": "Ghế thư giãn đọc sách bọc nỉ Phòng ngủ Nordic Craft Khung gỗ, đệm nỉ lông tổng hợp mềm Ghế góc phòng ngủ thư giãn đọc sách ghe thu gian doc sach boc ni phong ngu Ghế góc phòng ngủ thư giãn đọc sách"
+   "text": "Bàn ăn Cole Phòng ăn WoodLine Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn ăn Cole kết hợp mặt Ceramic với chân gỗ Tần bì, mang lại bề mặt sử dụng rõ nét về vật liệu và kích thước D1400mm phù hợp nhiều phòng ăn gia đình.  bàn ăn cole phòng ăn  Bàn ăn Cole kết hợp mặt Ceramic với chân gỗ Tần bì, mang lại bề mặt sử dụng rõ nét về vật liệu và kích thước D1400mm phù hợp nhiều phòng ăn gia đình. "
   },
   {
    "MaSP": "SP087",
-   "text": "Bàn làm việc treo tường gấp gọn Phòng ngủ Atelier Home Bản lề thép chịu lực 50kg, mặt gỗ sồi Bàn làm việc treo tường cho phòng ngủ nhỏ ban lam viec treo tuong gap gon Bàn làm việc treo tường cho phòng ngủ nhỏ"
+   "text": "Bàn sofa Calmo Phòng khách Atelier Home Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn sofa Calmo kết hợp mặt đá Beige Diana và chân gỗ Tần bì, mang sắc độ trung tính, ấm áp và dễ phối cùng nhiều kiểu sofa. Thông số và cấu tạo Kiểu d bàn sofa calmo phòng khách  Bàn sofa Calmo kết hợp mặt đá Beige Diana và chân gỗ Tần bì, mang sắc độ trung tính, ấm áp và dễ phối cùng nhiều kiểu sofa. Thông số và cấu tạo Kiểu d"
   },
   {
    "MaSP": "SP088",
-   "text": "Phòng thay đồ mở hiện đại Phòng ngủ HZ Signature Khung thép, thanh treo inox, hộp lưu trữ Khu thay đồ mở không cánh tủ hiện đại phong thay do mo khong canh hien dai Khu thay đồ mở không cánh tủ hiện đại"
+   "text": "Combo Bàn Làm Việc Gỗ MOHO VLINE 1m1 Làm việc HZ Signature Chất liệu: gỗ/vải theo mô tả sản phẩm THÔNG SỐ KỸ THUẬT Bàn làm việc VLINE kích thước: Dài 110cm x Rộng 55cm x Cao 74cm CHI TIẾT VẬT LIỆU Gỗ công nghiệp, Veneer gỗ sồi Sử dụng chất liệu gỗ combo bàn làm việc gỗ moho vline 1m1 làm việc  THÔNG SỐ KỸ THUẬT Bàn làm việc VLINE kích thước: Dài 110cm x Rộng 55cm x Cao 74cm CHI TIẾT VẬT LIỆU Gỗ công nghiệp, Veneer gỗ sồi Sử dụng chất liệu gỗ"
   },
   {
    "MaSP": "SP089",
-   "text": "Tranh canvas phong thủy đầu giường Phòng ngủ WoodLine Canvas in UV chống phai, khung gỗ thông Tranh treo đầu giường tạo cảm giác bình an tranh canvas phong thuy dau giuong Tranh treo đầu giường tạo cảm giác bình an"
+   "text": "Ghế ăn Neva Trang trí Nordic Craft Chất liệu: gỗ/vải theo mô tả sản phẩm Ghế ăn Neva kết hợp nệm mousse và chân gỗ Tần bì, với tay vịn liền tựa lưng, phù hợp khu vực bàn ăn. Thông số và cấu tạo Kiểu dáng Ghế ăn Đệm Nệm mous ghế ăn neva trang trí  Ghế ăn Neva kết hợp nệm mousse và chân gỗ Tần bì, với tay vịn liền tựa lưng, phù hợp khu vực bàn ăn. Thông số và cấu tạo Kiểu dáng Ghế ăn Đệm Nệm mous"
   },
   {
    "MaSP": "SP090",
-   "text": "Máy khuếch tán tinh dầu gỗ Phòng ngủ WoodLine Thân giả vân gỗ, sóng siêu âm êm dịu Khuếch tán hương phòng ngủ giúp thư giãn ngủ ngon may khuech tan tinh dau phong ngu thu gian Khuếch tán hương phòng ngủ giúp thư giãn ngủ ngon"
+   "text": "Bàn sofa Calmo Side Phòng khách WoodLine Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn sofa Calmo Side có kích thước gọn và hình khối liền mạch, phù hợp đặt cạnh sofa hoặc sử dụng như bàn phụ trong góc thư giãn. Thông số và cấu tạo K bàn sofa calmo side phòng khách  Bàn sofa Calmo Side có kích thước gọn và hình khối liền mạch, phù hợp đặt cạnh sofa hoặc sử dụng như bàn phụ trong góc thư giãn. Thông số và cấu tạo K"
   },
   {
    "MaSP": "SP091",
-   "text": "Khung ảnh cưới gỗ đồng quê Phòng ngủ Nordic Craft Gỗ thông mộc, kính acrylic chống vỡ Trưng ảnh cưới trang trí đầu giường ấm áp khung anh cuoi go dong que dau giuong Trưng ảnh cưới trang trí đầu giường ấm áp"
+   "text": "Bàn trang điểm Mori Phòng ngủ Atelier Home Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn trang điểm Mori có cấu hình bàn đơn D1100mm với bề mặt MDF chống ẩm phủ veneer, phù hợp phòng ngủ ưu tiên cảm giác vật liệu gỗ và bố cục trang điể bàn trang điểm mori phòng ngủ  Bàn trang điểm Mori có cấu hình bàn đơn D1100mm với bề mặt MDF chống ẩm phủ veneer, phù hợp phòng ngủ ưu tiên cảm giác vật liệu gỗ và bố cục trang điể"
   },
   {
    "MaSP": "SP092",
-   "text": "Bàn trang điểm phong cách Hàn Phòng ngủ Nordic Craft Gỗ trắng sứ, ngăn kéo trượt êm, gương tròn Bàn phấn xinh xắn phong cách Hàn Quốc ban trang diem han quoc xinh xan Bàn phấn xinh xắn phong cách Hàn Quốc"
+   "text": "Bàn làm việc Luna Làm việc HZ Signature Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn làm việc Luna có dáng chữ U liền mạch với các góc bo tròn và 2 hộc kéo tích hợp, tạo khu vực làm việc nhỏ gọn mà vẫn có không gian cất giữ vật dụn bàn làm việc luna làm việc  Bàn làm việc Luna có dáng chữ U liền mạch với các góc bo tròn và 2 hộc kéo tích hợp, tạo khu vực làm việc nhỏ gọn mà vẫn có không gian cất giữ vật dụn"
   },
   {
    "MaSP": "SP093",
-   "text": "Giường pallet Nhật tối giản Phòng ngủ Atelier Home Gỗ thông pallet xử lý nhẵn, nan thoáng khí Giường ngủ phong cách Nhật tối giản, thoáng mát giuong pallet nhat toi gian thoang khi Giường ngủ phong cách Nhật tối giản, thoáng mát"
+   "text": "Bàn trang điểm Haru Phòng ngủ Nordic Craft Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn trang điểm Haru có cấu hình bàn đơn D1000mm nhỏ gọn, phù hợp tạo khu vực trang điểm riêng trong phòng ngủ có diện tích vừa hoặc nhỏ. Thông số và c bàn trang điểm haru phòng ngủ  Bàn trang điểm Haru có cấu hình bàn đơn D1000mm nhỏ gọn, phù hợp tạo khu vực trang điểm riêng trong phòng ngủ có diện tích vừa hoặc nhỏ. Thông số và c"
   },
   {
    "MaSP": "SP094",
-   "text": "Bàn ăn thông minh kéo dài Phòng ăn Atelier Home Mặt gỗ sồi, ray kéo thép chịu lực 80kg Bàn ăn mở rộng thêm chỗ khi có khách đến ban an keo dai mo rong tiep khach Bàn ăn mở rộng thêm chỗ khi có khách đến"
+   "text": "Ghế ăn Zen Trang trí WoodLine Chất liệu: gỗ/vải theo mô tả sản phẩm Ghế ăn Zen kết hợp nệm mousse và chân gỗ Tần bì, với tay vịn liền mạch, phù hợp khu vực bàn ăn. Thông số và cấu tạo Kiểu dáng Ghế ăn Đệm Nệm mousse Ch ghế ăn zen trang trí  Ghế ăn Zen kết hợp nệm mousse và chân gỗ Tần bì, với tay vịn liền mạch, phù hợp khu vực bàn ăn. Thông số và cấu tạo Kiểu dáng Ghế ăn Đệm Nệm mousse Ch"
   },
   {
    "MaSP": "SP095",
-   "text": "Ghế ăn Wishbone đan tay Phòng ăn Nordic Craft Nan gỗ đan tay, đệm da bò ngồi Ghế ăn phong cách Đan Mạch kinh điển ghe an wishbone dan mach kinh dien Ghế ăn phong cách Đan Mạch kinh điển"
+   "text": "Bàn Làm Việc Gỗ MOHO VLINE 601 Màu Tự Nhiên Làm việc Atelier Home Chất liệu: gỗ/vải theo mô tả sản phẩm BÀN LÀM VIỆC GỖ MOHO VLINE 601 MÀU TỰ NHIÊN 1. THÔNG SỐ KỸ THUẬT 2. CHI TIẾT VẬT LIỆU Gỗ công nghiệp, Veneer gỗ sồi Sử dụng chất liệu gỗ công nghiệp ( bàn làm việc gỗ moho vline 601 màu tự nhiên làm việc  BÀN LÀM VIỆC GỖ MOHO VLINE 601 MÀU TỰ NHIÊN 1. THÔNG SỐ KỸ THUẬT 2. CHI TIẾT VẬT LIỆU Gỗ công nghiệp, Veneer gỗ sồi Sử dụng chất liệu gỗ công nghiệp ("
   },
   {
    "MaSP": "SP096",
-   "text": "Tủ wine cooler âm tủ Phòng ăn WoodLine Thép không gỉ, kính đen chống tia UV Tủ bảo quản rượu vang âm tủ bếp sang trọng tu wine cooler ruou vang sang trong Tủ bảo quản rượu vang âm tủ bếp sang trọng"
+   "text": "Combo Nệm Foam Signature & Giường VLINE 1m8  - Màu Tự nhiên Phòng ngủ HZ Signature Chất liệu: gỗ/vải theo mô tả sản phẩm Combo Giường MOHO & Nệm MOHO Foam Sleep Signature Một giấc ngủ ngon là nền tảng cho một ngày mới tràn đầy năng lượng. Sự kết hợp hoàn hảo giữa Giường  combo nệm foam signature & giường vline 1m8  - màu tự nhiên phòng ngủ  Combo Giường MOHO & Nệm MOHO Foam Sleep Signature Một giấc ngủ ngon là nền tảng cho một ngày mới tràn đầy năng lượng. Sự kết hợp hoàn hảo giữa Giường "
   },
   {
    "MaSP": "SP097",
-   "text": "Đèn thả bàn ăn thủy tinh màu Phòng ăn Nordic Craft Thủy tinh màu thủ công, ánh sáng vàng ấm Đèn thả trang trí bàn ăn nghệ thuật den tha ban an thuy tinh mau nghe thuat Đèn thả trang trí bàn ăn nghệ thuật"
+   "text": "Bàn ăn Totem Wood Phòng ăn Nordic Craft Chất liệu: gỗ/vải theo mô tả sản phẩm Giá sản phẩm chỉ bao gồm bàn, không bao gồm ghế. Bàn ăn Totem Wood nổi bật với mặt bàn thanh gọn kết hợp hệ chân trụ xếp lớp tạo hình chắc chắn và có  bàn ăn totem wood phòng ăn  Giá sản phẩm chỉ bao gồm bàn, không bao gồm ghế. Bàn ăn Totem Wood nổi bật với mặt bàn thanh gọn kết hợp hệ chân trụ xếp lớp tạo hình chắc chắn và có "
   },
   {
    "MaSP": "SP098",
-   "text": "Bàn đảo bếp có bồn rửa phụ Phòng ăn WoodLine Mặt đá quartz, bồn inox 304 chống gỉ Đảo bếp tiện ích nấu ăn và chuẩn bị món ban dao bep bon rua phu tien ich Đảo bếp tiện ích nấu ăn và chuẩn bị món"
+   "text": "Bàn trang điểm Gwen Standard Phòng ngủ WoodLine Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn trang điểm Gwen Standard kết hợp bàn chính và tủ lưu trữ trong tổng chiều dài D2050mm, đáp ứng đồng thời nhu cầu trang điểm và sắp xếp vật dụng tr bàn trang điểm gwen standard phòng ngủ  Bàn trang điểm Gwen Standard kết hợp bàn chính và tủ lưu trữ trong tổng chiều dài D2050mm, đáp ứng đồng thời nhu cầu trang điểm và sắp xếp vật dụng tr"
   },
   {
    "MaSP": "SP099",
-   "text": "Kệ bếp treo thanh ray inox Phòng ăn Atelier Home Thanh inox 304, móc treo đa năng Treo phụ kiện bếp lên tường gọn gàng ke bep treo ray inox phu kien gon Treo phụ kiện bếp lên tường gọn gàng"
+   "text": "Ghế ăn Hugo Trang trí Atelier Home Chất liệu: gỗ/vải theo mô tả sản phẩm Ghế ăn Hugo kết hợp nệm mousse và chân gỗ Tần bì, với tựa lưng bo cong, chân tròn, phù hợp khu vực bàn ăn. Thông số và cấu tạo Kiểu dáng Ghế ăn Đệm Nệ ghế ăn hugo trang trí  Ghế ăn Hugo kết hợp nệm mousse và chân gỗ Tần bì, với tựa lưng bo cong, chân tròn, phù hợp khu vực bàn ăn. Thông số và cấu tạo Kiểu dáng Ghế ăn Đệm Nệ"
   },
   {
    "MaSP": "SP100",
-   "text": "Ghế quầy bar xoay lưng cao Phòng ăn Atelier Home Ghế xoay 360 độ, đệm da, chân đĩa thép Ghế quầy ăn sáng và đảo bếp hiện đại ghe quay bar xoay lung cao hien dai Ghế quầy ăn sáng và đảo bếp hiện đại"
+   "text": "Bàn làm việc Boltra Làm việc HZ Signature Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn làm việc Boltra có mặt bàn dài D1800mm kết hợp cụm hộc kéo tạo rãnh Fluted, tạo điểm nhận diện hình khối rõ ràng và bổ sung không gian lưu trữ cho bàn làm việc boltra làm việc  Bàn làm việc Boltra có mặt bàn dài D1800mm kết hợp cụm hộc kéo tạo rãnh Fluted, tạo điểm nhận diện hình khối rõ ràng và bổ sung không gian lưu trữ cho"
   },
   {
    "MaSP": "SP101",
-   "text": "Tủ chén kính cường lực Phòng ăn Atelier Home Khung nhôm phủ sơn, kính cường lực 8mm Tủ đựng bát đĩa trưng bày phòng ăn tu chen kinh cuong luc trung bay Tủ đựng bát đĩa trưng bày phòng ăn"
+   "text": "Ghế đôn Mori Vanity Phòng ngủ Nordic Craft Chất liệu: gỗ/vải theo mô tả sản phẩm Ghế đôn Mori Vanity là phiên bản nhỏ gọn trong dòng Mori, phù hợp với bàn trang điểm hoặc khu vực cần thêm một vị trí ngồi. Sản phẩm kết hợp đệm mouss ghế đôn mori vanity phòng ngủ  Ghế đôn Mori Vanity là phiên bản nhỏ gọn trong dòng Mori, phù hợp với bàn trang điểm hoặc khu vực cần thêm một vị trí ngồi. Sản phẩm kết hợp đệm mouss"
   },
   {
    "MaSP": "SP102",
-   "text": "Bộ ấm chén trà gốm Nhật Phòng ăn HZ Signature Gốm Nhật nung nhiệt cao, men trà đạo Bộ trà đạo tiếp khách phong cách Nhật bo tra gom nhat tiep khach Bộ trà đạo tiếp khách phong cách Nhật"
+   "text": "Bàn ăn Carin Phòng ăn WoodLine Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn ăn Carin có mặt bàn tròn bằng gỗ Tần bì kết hợp hệ chân xếp chéo tạo điểm nhận diện rõ ràng, phù hợp phòng ăn cần một bố cục gọn và linh hoạt. Giá bàn ăn carin phòng ăn  Bàn ăn Carin có mặt bàn tròn bằng gỗ Tần bì kết hợp hệ chân xếp chéo tạo điểm nhận diện rõ ràng, phù hợp phòng ăn cần một bố cục gọn và linh hoạt. Giá"
   },
   {
    "MaSP": "SP103",
-   "text": "Đèn LED âm tủ bếp cảm biến Phòng ăn Nordic Craft LED thanh dài, cảm biến chuyển động Đèn chiếu sáng mặt bếp tự động thông minh den led am tu bep cam bien thong minh Đèn chiếu sáng mặt bếp tự động thông minh"
+   "text": "Ghế ăn Oleandro Trang trí Atelier Home Chất liệu: gỗ/vải theo mô tả sản phẩm Ghế ăn Oleandro kết hợp nệm mousse và chân gỗ Tần bì, với tựa lưng bo tròn, phù hợp khu vực bàn ăn. Thông số và cấu tạo Kiểu dáng Ghế ăn Đệm Nệm mouss ghế ăn oleandro trang trí  Ghế ăn Oleandro kết hợp nệm mousse và chân gỗ Tần bì, với tựa lưng bo tròn, phù hợp khu vực bàn ăn. Thông số và cấu tạo Kiểu dáng Ghế ăn Đệm Nệm mouss"
   },
   {
    "MaSP": "SP104",
-   "text": "Bàn ăn ngoài trời 6 chỗ Phòng ăn WoodLine Nhôm đúc sơn tĩnh điện, mặt kính cường lực Bàn ăn sân vườn chống chịu thời tiết ban an ngoai troi san vuon 6 cho Bàn ăn sân vườn chống chịu thời tiết"
+   "text": "Bàn trang điểm Kipper Phòng ngủ HZ Signature Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn trang điểm Kipper kết hợp bàn chính và tủ phụ trong tổng chiều dài D1350mm, bổ sung khu vực lưu trữ thuận tiện bên cạnh mặt bàn trang điểm. Thông  bàn trang điểm kipper phòng ngủ  Bàn trang điểm Kipper kết hợp bàn chính và tủ phụ trong tổng chiều dài D1350mm, bổ sung khu vực lưu trữ thuận tiện bên cạnh mặt bàn trang điểm. Thông "
   },
   {
    "MaSP": "SP105",
-   "text": "Ghế ăn xếp gọn cao cấp Phòng ăn HZ Signature Nhựa PP chịu lực, đệm ngồi tháo rời Ghế ăn dự phòng xếp gọn tiết kiệm chỗ ghe an xep gon du phong tiet kiem Ghế ăn dự phòng xếp gọn tiết kiệm chỗ"
+   "text": "Bàn ăn Hani Phòng ăn Nordic Craft Chất liệu: gỗ/vải theo mô tả sản phẩm Giá sản phẩm chỉ bao gồm bàn, không bao gồm ghế. Bàn ăn Hani kết hợp mặt đá Marble Rosa với chân gỗ Tần bì, tạo sự tương phản rõ nét giữa bề mặt đá và bàn ăn hani phòng ăn  Giá sản phẩm chỉ bao gồm bàn, không bao gồm ghế. Bàn ăn Hani kết hợp mặt đá Marble Rosa với chân gỗ Tần bì, tạo sự tương phản rõ nét giữa bề mặt đá và"
   },
   {
    "MaSP": "SP106",
-   "text": "Kệ gia vị gỗ xoay tròn Phòng ăn HZ Signature Gỗ tre tự nhiên, đế xoay 360 độ Kệ gia vị xoay tiện lấy đồ khi nấu ăn ke gia vi xoay tron nau an tien loi Kệ gia vị xoay tiện lấy đồ khi nấu ăn"
+   "text": "Ghế ăn Hirosima Trang trí WoodLine Chất liệu: gỗ/vải theo mô tả sản phẩm Ghế ăn Hirosima kết hợp nệm mousse và chân gỗ Tần bì, với thiết kế có tay vịn ôm nhẹ, phù hợp khu vực bàn ăn. Thông số và cấu tạo Kiểu dáng Ghế ăn Đệm ghế ăn hirosima trang trí  Ghế ăn Hirosima kết hợp nệm mousse và chân gỗ Tần bì, với thiết kế có tay vịn ôm nhẹ, phù hợp khu vực bàn ăn. Thông số và cấu tạo Kiểu dáng Ghế ăn Đệm"
   },
   {
    "MaSP": "SP107",
-   "text": "Bộ nồi inox đáy 5 lớp Phòng ăn Nordic Craft Inox 304 đáy năm lớp truyền nhiệt đều Bộ nồi nấu ăn dùng mọi loại bếp bo noi inox day 5 lop moi bep Bộ nồi nấu ăn dùng mọi loại bếp"
+   "text": "Bàn sofa Moli Phòng khách Atelier Home Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn sofa Moli gồm hai bàn với mặt MDF chống ẩm phủ veneer và chân sắt sơn tĩnh điện, có hai kích thước và chiều cao khác nhau để linh hoạt khi bố trí. bàn sofa moli phòng khách  Bàn sofa Moli gồm hai bàn với mặt MDF chống ẩm phủ veneer và chân sắt sơn tĩnh điện, có hai kích thước và chiều cao khác nhau để linh hoạt khi bố trí."
   },
   {
    "MaSP": "SP108",
-   "text": "Tủ bếp góc xoay liên hoàn Phòng ăn Nordic Craft Ray thép, gỗ chống ẩm lõi xanh Tối ưu góc chết tủ bếp bằng kệ xoay tu bep goc xoay toi uu goc chet Tối ưu góc chết tủ bếp bằng kệ xoay"
+   "text": "Bàn sofa Gwen Phòng khách HZ Signature Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn sofa Gwen kết hợp mặt MDF chống ẩm sơn hoàn thiện và chân gỗ Tần bì, tạo điểm nhấn hiện đại nhưng vẫn giữ cảm giác ấm áp của gỗ. Thông số và cấu t bàn sofa gwen phòng khách  Bàn sofa Gwen kết hợp mặt MDF chống ẩm sơn hoàn thiện và chân gỗ Tần bì, tạo điểm nhấn hiện đại nhưng vẫn giữ cảm giác ấm áp của gỗ. Thông số và cấu t"
   },
   {
    "MaSP": "SP109",
-   "text": "Bàn ăn gỗ nguyên khối 8 chỗ Phòng ăn Nordic Craft Gỗ xoan đào nguyên khối dày 6cm Bàn ăn gia đình lớn ấm cúng cuối tuần ban an go nguyen khoi 8 cho gia dinh Bàn ăn gia đình lớn ấm cúng cuối tuần"
+   "text": "Bàn ăn Calary Phòng ăn Nordic Craft Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn ăn Calary có mặt bàn oval với đường rãnh tạo điểm nhấn quanh viền, kết hợp chân gỗ Tần bì thanh gọn để tạo tổng thể nhẹ nhàng cho phòng ăn. Giá sả bàn ăn calary phòng ăn  Bàn ăn Calary có mặt bàn oval với đường rãnh tạo điểm nhấn quanh viền, kết hợp chân gỗ Tần bì thanh gọn để tạo tổng thể nhẹ nhàng cho phòng ăn. Giá sả"
   },
   {
    "MaSP": "SP110",
-   "text": "Khăn trải bàn vải lanh thô Phòng ăn Nordic Craft Vải lanh tự nhiên, may viền thủ công Khăn bàn phong cách rustic mộc mạc khan trai ban lanh tho rustic moc mac Khăn bàn phong cách rustic mộc mạc"
+   "text": "Bàn sofa Cloud Drawer Phòng khách WoodLine Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn sofa Cloud Drawer phát triển từ thiết kế Cloud với mặt bàn rộng thấp và đường nét mềm mại, đồng thời bổ sung chân khối tích hợp hộc kéo để tăng kh bàn sofa cloud drawer phòng khách  Bàn sofa Cloud Drawer phát triển từ thiết kế Cloud với mặt bàn rộng thấp và đường nét mềm mại, đồng thời bổ sung chân khối tích hợp hộc kéo để tăng kh"
   },
   {
    "MaSP": "SP111",
-   "text": "Máy xay sinh tố đa năng Phòng ăn Atelier Home Cối thủy tinh 1.8L, lưỡi thép 6 cánh Xay sinh tố, đá và thực phẩm cho gia đình may xay sinh to da nang gia dinh Xay sinh tố, đá và thực phẩm cho gia đình"
+   "text": "Bàn sofa Cloud Phòng khách Atelier Home Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn sofa Cloud có tỷ lệ rộng thấp và hình khối mềm mại, sử dụng MDF chống ẩm sơn hoàn thiện để tạo bề mặt gọn và đồng nhất. Thông số và cấu tạo Kiểu d bàn sofa cloud phòng khách  Bàn sofa Cloud có tỷ lệ rộng thấp và hình khối mềm mại, sử dụng MDF chống ẩm sơn hoàn thiện để tạo bề mặt gọn và đồng nhất. Thông số và cấu tạo Kiểu d"
   },
   {
    "MaSP": "SP112",
-   "text": "Thảm bàn ăn chống thấm Phòng ăn Nordic Craft Sợi tổng hợp chống thấm, dệt hoa văn Thảm lót bàn ăn chịu nhiệt, dễ vệ sinh tham ban an chong tham chiu nhiet Thảm lót bàn ăn chịu nhiệt, dễ vệ sinh"
+   "text": "Bàn sofa Noguchi Glass Phòng khách HZ Signature Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn sofa Noguchi Glass có mặt bàn tam giác bằng kính cường lực kết hợp chân gỗ Tần bì, tạo cảm giác nhẹ về thị giác và làm nổi bật kết cấu đặc trưng c bàn sofa noguchi glass phòng khách  Bàn sofa Noguchi Glass có mặt bàn tam giác bằng kính cường lực kết hợp chân gỗ Tần bì, tạo cảm giác nhẹ về thị giác và làm nổi bật kết cấu đặc trưng c"
   },
   {
    "MaSP": "SP113",
-   "text": "Bộ dao kéo inox cao cấp Phòng ăn WoodLine Thép không gỉ 18/10, cán ergonomic Bộ dụng cụ ăn uống cao cấp hằng ngày bo dao keo inox cao cap hang ngay Bộ dụng cụ ăn uống cao cấp hằng ngày"
+   "text": "Bàn sofa Mori Side Phòng khách Nordic Craft Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn sofa Mori Side có kích thước gọn, mặt bàn kính khắc sọc cường lực và hệ chân MDF chống ẩm phủ veneer, phù hợp đặt cạnh sofa hoặc sử dụng như bàn p bàn sofa mori side phòng khách  Bàn sofa Mori Side có kích thước gọn, mặt bàn kính khắc sọc cường lực và hệ chân MDF chống ẩm phủ veneer, phù hợp đặt cạnh sofa hoặc sử dụng như bàn p"
   },
   {
    "MaSP": "SP114",
-   "text": "Bàn làm việc đứng ngồi nâng hạ điện Làm việc WoodLine Khung thép điện 2 động cơ, mặt gỗ sồi Bàn làm việc nâng hạ điện bảo vệ cột sống ban lam viec nang ha dien bao ve cot song Bàn làm việc nâng hạ điện bảo vệ cột sống"
+   "text": "Bàn làm việc Peru Làm việc WoodLine Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn làm việc Peru có kích thước D1200 × R500mm với cấu trúc bàn đơn gọn, tạo mặt bàn vừa phải cho nhu cầu làm việc, học tập hoặc sử dụng máy tính tại  bàn làm việc peru làm việc  Bàn làm việc Peru có kích thước D1200 × R500mm với cấu trúc bàn đơn gọn, tạo mặt bàn vừa phải cho nhu cầu làm việc, học tập hoặc sử dụng máy tính tại "
   },
   {
    "MaSP": "SP115",
-   "text": "Ghế gaming đệm memory foam Làm việc WoodLine Đệm foam định hình, tựa đầu tháo lắp Ghế gaming êm cho game thủ chơi lâu ghe gaming memory foam choi lau em Ghế gaming êm cho game thủ chơi lâu"
+   "text": "Giường gỗ Mori Base Phòng ngủ Atelier Home Chất liệu: gỗ/vải theo mô tả sản phẩm Giường gỗ Mori Base — có hệ phản thấp kết hợp đầu giường bọc nệm, phù hợp bố trí trong không gian phòng ngủ. Thông số và cấu tạo Kích thước nệm phù hợ giường gỗ mori base phòng ngủ  Giường gỗ Mori Base — có hệ phản thấp kết hợp đầu giường bọc nệm, phù hợp bố trí trong không gian phòng ngủ. Thông số và cấu tạo Kích thước nệm phù hợ"
   },
   {
    "MaSP": "SP116",
-   "text": "Giá sách treo tường đa ô Làm việc WoodLine Gỗ MDF chống ẩm, khung thép ẩn Giá sách treo tường tiết kiệm sàn làm việc gia sach treo tuong tiet kiem san Giá sách treo tường tiết kiệm sàn làm việc"
+   "text": "Bàn sofa Lavine Phòng khách HZ Signature Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn sofa Lavine kết hợp mặt đá Marble Carrara và chân gỗ Tần bì, tạo tổng thể thanh thoát và cân bằng giữa sắc đá sáng với gỗ tự nhiên. Thông số và cấ bàn sofa lavine phòng khách  Bàn sofa Lavine kết hợp mặt đá Marble Carrara và chân gỗ Tần bì, tạo tổng thể thanh thoát và cân bằng giữa sắc đá sáng với gỗ tự nhiên. Thông số và cấ"
   },
   {
    "MaSP": "SP117",
-   "text": "Đèn LED thanh kẹp màn hình Làm việc Nordic Craft Kẹp màn hình, ánh sáng không chói mắt Đèn thanh màn hình bảo vệ mắt dân văn phòng den led kep man hinh bao ve mat Đèn thanh màn hình bảo vệ mắt dân văn phòng"
+   "text": "Bàn trang điểm Amy Phòng ngủ Nordic Craft Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn trang điểm Amy kết hợp bàn chính và tủ phụ trong kích thước tổng gọn D1150mm, giúp tăng khả năng lưu trữ mà vẫn dễ bố trí trong phòng ngủ. Thông s bàn trang điểm amy phòng ngủ  Bàn trang điểm Amy kết hợp bàn chính và tủ phụ trong kích thước tổng gọn D1150mm, giúp tăng khả năng lưu trữ mà vẫn dễ bố trí trong phòng ngủ. Thông s"
   },
   {
    "MaSP": "SP118",
-   "text": "Bàn chữ L tiết kiệm góc phòng Làm việc HZ Signature Mặt gỗ công nghiệp vân sồi, chân thép Bàn làm việc chữ L tận dụng góc phòng ban chu l goc phong tiet kiem Bàn làm việc chữ L tận dụng góc phòng"
+   "text": "Bàn Làm Việc Gỗ MOHO FYN 601 Màu Tự Nhiên Làm việc WoodLine Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn Làm Việc Gỗ MOHO FYN 601 Màu Tự Nhiên 1. THÔNG SỐ KỸ THUẬT 2. CHI TIẾT VẬT LIỆU Gỗ tự nhiên Giúp chân bàn có kết cấu vững chãi, kết hợp cùng vân g bàn làm việc gỗ moho fyn 601 màu tự nhiên làm việc  Bàn Làm Việc Gỗ MOHO FYN 601 Màu Tự Nhiên 1. THÔNG SỐ KỸ THUẬT 2. CHI TIẾT VẬT LIỆU Gỗ tự nhiên Giúp chân bàn có kết cấu vững chãi, kết hợp cùng vân g"
   },
   {
    "MaSP": "SP119",
-   "text": "Tủ tài liệu 4 ngăn khóa Làm việc Nordic Craft Thép sơn tĩnh điện, ổ khóa số cá nhân Tủ hồ sơ khóa bảo mật tài liệu quan trọng tu tai lieu 4 ngan khoa bao mat Tủ hồ sơ khóa bảo mật tài liệu quan trọng"
+   "text": "Giường gỗ Mori Phòng ngủ Atelier Home Chất liệu: gỗ/vải theo mô tả sản phẩm Giường gỗ Mori — có thiết kế gỗ gọn gàng và tỷ lệ cân đối, phù hợp bố trí trong không gian phòng ngủ. Thông số và cấu tạo Kích thước nệm phù hợp 1600  giường gỗ mori phòng ngủ  Giường gỗ Mori — có thiết kế gỗ gọn gàng và tỷ lệ cân đối, phù hợp bố trí trong không gian phòng ngủ. Thông số và cấu tạo Kích thước nệm phù hợp 1600 "
   },
   {
    "MaSP": "SP120",
-   "text": "Ghế bành văn phòng da thật Làm việc HZ Signature Da bò thật, khung gỗ chắc chắn Ghế giám đốc sang trọng phòng lãnh đạo ghe banh van phong da that giam doc Ghế giám đốc sang trọng phòng lãnh đạo"
+   "text": "Bàn trang điểm Gwen Compact Phòng ngủ HZ Signature Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn trang điểm Gwen Compact kết hợp bàn chính D1200mm và tủ lưu trữ trong tổng chiều dài D1600mm, phù hợp phòng ngủ muốn tăng công năng lưu trữ nhưng  bàn trang điểm gwen compact phòng ngủ  Bàn trang điểm Gwen Compact kết hợp bàn chính D1200mm và tủ lưu trữ trong tổng chiều dài D1600mm, phù hợp phòng ngủ muốn tăng công năng lưu trữ nhưng "
   },
   {
    "MaSP": "SP121",
-   "text": "Giá đỡ laptop nhôm tản nhiệt Làm việc HZ Signature Hợp kim nhôm, khe tản nhiệt, gập gọn Giá đỡ laptop chống nóng, ngồi chuẩn tư thế gia do laptop nhom tan nhiet chong nong Giá đỡ laptop chống nóng, ngồi chuẩn tư thế"
+   "text": "Ghế ăn Obi Side Trang trí Nordic Craft Chất liệu: gỗ/vải theo mô tả sản phẩm Ghế ăn Obi Side kết hợp nệm mousse và chân sắt sơn tĩnh điện, với không tay vịn, tựa lưng bo cong, khung chân thanh gọn, phù hợp khu vực bàn ăn. Thông ghế ăn obi side trang trí  Ghế ăn Obi Side kết hợp nệm mousse và chân sắt sơn tĩnh điện, với không tay vịn, tựa lưng bo cong, khung chân thanh gọn, phù hợp khu vực bàn ăn. Thông"
   },
   {
    "MaSP": "SP122",
-   "text": "Đèn bàn robot cảm biến ánh sáng Làm việc Atelier Home Cánh tay gập, cảm biến ánh sáng tự động Đèn bàn học tự chỉnh sáng bảo vệ mắt den ban cam bien anh sang bao ve mat Đèn bàn học tự chỉnh sáng bảo vệ mắt"
+   "text": "Bàn ăn Rustic Round Phòng ăn WoodLine Chất liệu: gỗ/vải theo mô tả sản phẩm Giá sản phẩm chỉ bao gồm bàn, không bao gồm ghế. Bàn ăn Rustic Round có mặt bàn tròn D1000mm và được hoàn thiện bằng gỗ Tần bì, tạo bố cục gọn cùng cả bàn ăn rustic round phòng ăn  Giá sản phẩm chỉ bao gồm bàn, không bao gồm ghế. Bàn ăn Rustic Round có mặt bàn tròn D1000mm và được hoàn thiện bằng gỗ Tần bì, tạo bố cục gọn cùng cả"
   },
   {
    "MaSP": "SP123",
-   "text": "Bàn họp oval 8 người Làm việc Atelier Home Mặt gỗ óc chó, chân thép sơn đen Bàn họp văn phòng cho 8 thành viên ban hop oval 8 nguoi van phong Bàn họp văn phòng cho 8 thành viên"
+   "text": "Bàn trang điểm Kooper Phòng ngủ Atelier Home Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn trang điểm Kooper có cấu hình bàn đơn D1100mm với tỷ lệ gọn và mặt bàn đủ rộng cho nhu cầu trang điểm hằng ngày, phù hợp nhiều cách bố trí trong p bàn trang điểm kooper phòng ngủ  Bàn trang điểm Kooper có cấu hình bàn đơn D1100mm với tỷ lệ gọn và mặt bàn đủ rộng cho nhu cầu trang điểm hằng ngày, phù hợp nhiều cách bố trí trong p"
   },
   {
    "MaSP": "SP124",
-   "text": "Kệ máy tính để bàn đa năng Làm việc Atelier Home Khung thép, tầng lưới thông gió Kệ kê máy tính, loa và phụ kiện gọn bàn ke may tinh de ban thong gio Kệ kê máy tính, loa và phụ kiện gọn bàn"
+   "text": "Bàn sofa Maxi Phòng khách HZ Signature Chất liệu: gỗ/vải theo mô tả sản phẩm Bàn sofa Maxi được hoàn thiện bằng gỗ Tần bì với tỷ lệ thấp và gọn, phù hợp nhiều cách bố trí sofa trong phòng khách. Thông số và cấu tạo Kiểu dáng Bà bàn sofa maxi phòng khách  Bàn sofa Maxi được hoàn thiện bằng gỗ Tần bì với tỷ lệ thấp và gọn, phù hợp nhiều cách bố trí sofa trong phòng khách. Thông số và cấu tạo Kiểu dáng Bà"
   },
   {
    "MaSP": "SP125",
-   "text": "Ghế đôn văn phòng bánh xe Làm việc Atelier Home Đệm nỉ, bánh xe êm di chuyển linh hoạt Ghế đôn trợ giúp lấy đồ trong văn phòng ghe don van phong banh xe linh hoat Ghế đôn trợ giúp lấy đồ trong văn phòng"
+   "text": "Bàn ăn Karen Phòng ăn Nordic Craft Chất liệu: gỗ/vải theo mô tả sản phẩm Giá sản phẩm chỉ bao gồm bàn, không bao gồm ghế. Bàn ăn Karen có mặt bàn tròn D1200mm kết hợp bề mặt Ceramic và chân gỗ Tần bì, tạo khu vực dùng bữa r bàn ăn karen phòng ăn  Giá sản phẩm chỉ bao gồm bàn, không bao gồm ghế. Bàn ăn Karen có mặt bàn tròn D1200mm kết hợp bề mặt Ceramic và chân gỗ Tần bì, tạo khu vực dùng bữa r"
   },
   {
    "MaSP": "SP126",
-   "text": "Tủ locker sắt 6 ngăn Làm việc Nordic Craft Thép sơn tĩnh điện, khóa vân tay tùy chọn Tủ locker văn phòng, trường học tu locker sat 6 ngan van phong truong hoc Tủ locker văn phòng, trường học"
+   "text": "Ghế ăn Obi Arm Trang trí WoodLine Chất liệu: gỗ/vải theo mô tả sản phẩm Ghế ăn Obi Arm kết hợp nệm mousse và chân sắt sơn tĩnh điện, với tay vịn nối liền khung chân, tựa lưng bo cong, phù hợp khu vực bàn ăn. Thông số và cấ ghế ăn obi arm trang trí  Ghế ăn Obi Arm kết hợp nệm mousse và chân sắt sơn tĩnh điện, với tay vịn nối liền khung chân, tựa lưng bo cong, phù hợp khu vực bàn ăn. Thông số và cấ"
   },
   {
    "MaSP": "SP127",
-   "text": "Bảng whiteboard di động Làm việc Nordic Craft Mặt bảng từ tính, chân bánh xe khóa Bảng họp di động ghi ý tưởng nhóm bang whiteboard di dong ghi y tuong Bảng họp di động ghi ý tưởng nhóm"
+   "text": "Ghế ăn Calmo Trang trí Atelier Home Chất liệu: gỗ/vải theo mô tả sản phẩm Ghế ăn Calmo kết hợp nệm mousse và chân sắt sơn tĩnh điện, với tựa lưng bo gọn, kết cấu thanh thoáng, phù hợp khu vực bàn ăn. Thông số và cấu tạo Kiểu ghế ăn calmo trang trí  Ghế ăn Calmo kết hợp nệm mousse và chân sắt sơn tĩnh điện, với tựa lưng bo gọn, kết cấu thanh thoáng, phù hợp khu vực bàn ăn. Thông số và cấu tạo Kiểu"
   },
   {
    "MaSP": "SP128",
-   "text": "Máy chiếu mini để bàn làm việc Làm việc Nordic Craft Độ phân giải Full HD, loa tích hợp Máy chiếu trình chiếu và xem phim tại bàn may chieu mini trinh chieu van phong Máy chiếu trình chiếu và xem phim tại bàn"
-  },
-  {
-   "MaSP": "SP129",
-   "text": "Ghế thư giãn văn phòng bọc vải Làm việc Nordic Craft Khung gỗ, vải chống xước, tựa nghiêng Ghế nghỉ trưa thư giãn tại văn phòng ghe thu gian van phong nghi trua Ghế nghỉ trưa thư giãn tại văn phòng"
-  },
-  {
-   "MaSP": "SP130",
-   "text": "Bàn phụ cafe góc làm việc Làm việc WoodLine Mặt gỗ thông, chân chữ C trượt sàn Bàn phụ đặt cà phê cạnh ghế làm việc ban phu cafe goc lam viec Bàn phụ đặt cà phê cạnh ghế làm việc"
-  },
-  {
-   "MaSP": "SP131",
-   "text": "Hộp đựng tài liệu gỗ để bàn Làm việc WoodLine Gỗ thông tự nhiên, ngăn phân loại Hộp đựng hồ sơ để bàn làm việc gọn hop dung tai lieu go de ban gon Hộp đựng hồ sơ để bàn làm việc gọn"
-  },
-  {
-   "MaSP": "SP132",
-   "text": "Đèn cây góc phòng làm việc Làm việc WoodLine Thân kim loại, chụp vải linen ấm Đèn cây góc phòng làm việc tạo ánh sáng thư giãn den cay goc phong lam viec thu gian Đèn cây góc phòng làm việc tạo ánh sáng thư giãn"
-  },
-  {
-   "MaSP": "SP133",
-   "text": "Ghế quỳ công thái học Làm việc Atelier Home Đệm đầu gối, tựa lưng điều chỉnh Ghế quỳ giảm áp lực cột sống khi ngồi lâu ghe quy cong thai hoc giam ap luc Ghế quỳ giảm áp lực cột sống khi ngồi lâu"
-  },
-  {
-   "MaSP": "SP134",
-   "text": "Tranh trừu tượng khổ lớn Trang trí WoodLine Canvas in UV chống phai, khung gỗ thông Tranh treo phòng khách điểm nhấn màu sắc lớn tranh truong tuong kho lon phong khach Tranh treo phòng khách điểm nhấn màu sắc lớn"
-  },
-  {
-   "MaSP": "SP135",
-   "text": "Gương đứng lệch hình nghệ thuật Trang trí HZ Signature Gương cường lực, khung kim loại sơn mờ Gương đứng nghệ thuật cho góc phòng và studio guong dung lech hinh nghe thuat studio Gương đứng nghệ thuật cho góc phòng và studio"
-  },
-  {
-   "MaSP": "SP136",
-   "text": "Đèn bàn pha lê mini Trang trí WoodLine Pha lê tổng hợp, đế kim loại mạ vàng Đèn bàn mini trang trí tab đầu giường den ban pha le mini trang tri Đèn bàn mini trang trí tab đầu giường"
-  },
-  {
-   "MaSP": "SP137",
-   "text": "Chậu cây giả Monstera lớn Trang trí Nordic Craft Lá vải silk cao cấp, chậu xi măng Cây giả trang trí tạo mảng xanh sống động cay gia monstera lon mang xanh Cây giả trang trí tạo mảng xanh sống động"
-  },
-  {
-   "MaSP": "SP138",
-   "text": "Bộ khung gallery tường 12 ô Trang trí Atelier Home Gỗ thông tự nhiên, kính acrylic chống vỡ Trưng ảnh kỷ niệm thành gallery tường khung gallery tuong 12 o anh ky niem Trưng ảnh kỷ niệm thành gallery tường"
-  },
-  {
-   "MaSP": "SP139",
-   "text": "Lọ hoa gốm men tro Nhật Trang trí Atelier Home Gốm nung tay men tro, bề mặt thô mộc Bình cắm hoa decor bàn trà phong cách Nhật lo hoa gom men tro nhat ban tra Bình cắm hoa decor bàn trà phong cách Nhật"
-  },
-  {
-   "MaSP": "SP140",
-   "text": "Nến thơm gỗ đàn hương Trang trí Nordic Craft Sáp đậu nành, tinh dầu gỗ đàn hương tự nhiên Nến thơm thư giãn phòng ngủ và phòng tắm nen thom dan huong thu gian phong ngu Nến thơm thư giãn phòng ngủ và phòng tắm"
-  },
-  {
-   "MaSP": "SP141",
-   "text": "Đồng hồ treo tường gỗ tròn Trang trí WoodLine Mặt kính chống xước, máy quartz Đức im lặng Đồng hồ trang trí hành lang phòng khách dong ho treo tuong go tron im lang Đồng hồ trang trí hành lang phòng khách"
-  },
-  {
-   "MaSP": "SP142",
-   "text": "Thảm chùi chân boho dệt tay Trang trí Nordic Craft Sợi cotton dệt tay, họa tiết boho Thảm chùi chân lối ra vào phong cách boho tham chui chan boho det tay loi ra vao Thảm chùi chân lối ra vào phong cách boho"
-  },
-  {
-   "MaSP": "SP143",
-   "text": "Gối tựa trang trí họa tiết Trang trí WoodLine Vỏ vải bố in họa tiết, ruột bông hơi Gối tựa sofa tăng điểm nhấn màu sắc goi tua trang tri hoa tiet sofa Gối tựa sofa tăng điểm nhấn màu sắc"
-  },
-  {
-   "MaSP": "SP144",
-   "text": "Khay trang trí marble vàng Trang trí HZ Signature Đá marble tự nhiên, tay cầm đồng Khay decor bàn trà đựng đồ trang trí khay trang tri marble ban tra Khay decor bàn trà đựng đồ trang trí"
-  },
-  {
-   "MaSP": "SP145",
-   "text": "Chuông gió tre phong thủy Trang trí Atelier Home Tre tự nhiên, chuông đồng kêu trong Chuông gió ban công tạo âm thanh thư giãn chuong gio tre phong thuy ban cong Chuông gió ban công tạo âm thanh thư giãn"
-  },
-  {
-   "MaSP": "SP146",
-   "text": "Tượng decor nghệ thuật trừu tượng Trang trí WoodLine Composite phủ sơn mờ cao cấp Tượng trang trí kệ và bàn làm việc tuong decor nghe thuat tru tuong ke Tượng trang trí kệ và bàn làm việc"
-  },
-  {
-   "MaSP": "SP147",
-   "text": "Đèn lồng giấy treo ngoài trời Trang trí WoodLine Giấy chống nước, khung tre uốn Đèn lồng sân vườn tạo không gian ấm cúng den long giay ngoai troi san vuon am cung Đèn lồng sân vườn tạo không gian ấm cúng"
-  },
-  {
-   "MaSP": "SP148",
-   "text": "Bộ bình gốm mini 3 chiếc Trang trí HZ Signature Gốm tráng men ngọc, nung nhiệt cao Bộ bình mini decor kệ sách và bàn làm việc bo binh gom mini ke sach ban lam viec Bộ bình mini decor kệ sách và bàn làm việc"
-  },
-  {
-   "MaSP": "SP149",
-   "text": "Thảm treo tường macrame Trang trí Atelier Home Dây cotton đan tay, thanh gỗ thông Treo tường trang trí phong cách boho ấm áp tham treo tuong macrame boho am ap Treo tường trang trí phong cách boho ấm áp"
-  },
-  {
-   "MaSP": "SP150",
-   "text": "Hộp đựng đồ decor mây tre Trang trí Atelier Home Mây tre đan tay, nắp gỗ thông Hộp đựng remote và đồ nhỏ trang trí phòng hop dung do may tre decor phong Hộp đựng remote và đồ nhỏ trang trí phòng"
-  },
-  {
-   "MaSP": "SP151",
-   "text": "Biển gỗ khắc chữ tùy chỉnh Trang trí Atelier Home Gỗ thông khắc laser, sơn mờ bảo vệ Biển tên phòng và trang trí cửa theo yêu cầu bien go khac chu tuy chinh cua phong Biển tên phòng và trang trí cửa theo yêu cầu"
-  },
-  {
-   "MaSP": "SP152",
-   "text": "Đèn dây bóng Edison vintage Trang trí WoodLine Bóng Edison sợi đốt, dây đồng chịu lực Đèn dây trang trí quán cafe và ban công den day edison vintage quan cafe ban cong Đèn dây trang trí quán cafe và ban công"
-  },
-  {
-   "MaSP": "SP153",
-   "text": "Chậu cây treo macrame boho Trang trí HZ Signature Dây cotton macrame, chậu đất nung Chậu cây treo góc cửa sổ tạo mảng xanh chau cay treo macrame boho cua so Chậu cây treo góc cửa sổ tạo mảng xanh"
+   "text": "Ghế ăn Calmo Curve Trang trí HZ Signature Chất liệu: gỗ/vải theo mô tả sản phẩm Ghế ăn Calmo Curve kết hợp nệm mousse và chân sắt sơn tĩnh điện, với tựa lưng cao bo cong, phù hợp khu vực bàn ăn. Thông số và cấu tạo Kiểu dáng Ghế ă ghế ăn calmo curve trang trí  Ghế ăn Calmo Curve kết hợp nệm mousse và chân sắt sơn tĩnh điện, với tựa lưng cao bo cong, phù hợp khu vực bàn ăn. Thông số và cấu tạo Kiểu dáng Ghế ă"
   }
  ]
 }
