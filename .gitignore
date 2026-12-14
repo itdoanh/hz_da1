@@ -13,3 +13,6 @@ node_modules/
 
 # File báo cáo mẫu của trường — giữ trên máy, không đưa lên repo
 /Báo cáo trang web bán máy in - Phạm Ngọc Thịnh.docx
+
+__pycache__/
+*.pyc
