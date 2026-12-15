@@ -35,7 +35,7 @@ $(function(){
   $('.hz-hamburger').on('click',function(){$('.hz-drawer,.hz-drawer-overlay').addClass('is-open');});
   $('.hz-drawer-overlay,.hz-drawer__close').on('click',function(){$('.hz-drawer,.hz-drawer-overlay').removeClass('is-open');});
   // Mobile search toggle
-  $('.hz-search-toggle').on('click',function(e){e.preventDefault();$('.hz-search').toggleClass('is-open');});
+  $('.hz-search-toggle').on('click',function(e){e.preventDefault();var $f=$('.hz-search').first(),$w=$f.closest('.hz-search-wrap'),open=$f.toggleClass('is-open').hasClass('is-open');$w.toggleClass('is-open',open);this.setAttribute('aria-expanded',open);this.setAttribute('aria-label',open?'Đóng tìm kiếm':'Mở tìm kiếm');if(open){var inp=$f.find('input')[0];if(inp){inp.focus();if(inp.setSelectionRange)try{inp.setSelectionRange(inp.value.length,inp.value.length)}catch(err){}}}});
   // Header search submit
   $('.hz-search form, form.hz-search').on('submit',function(e){e.preventDefault(); var q=$('.hz-search input').first().val().trim(); location.href='products.html'+(q?'?q='+encodeURIComponent(q):'');});
   var s=$('.hz-search input').first(); if(s.length&&!s.closest('form').length){s.on('keydown',function(e){if(e.key==='Enter'){e.preventDefault(); var q=$(this).val().trim(); location.href='products.html'+(q?'?q='+encodeURIComponent(q):'');}});}

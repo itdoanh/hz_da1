@@ -18,7 +18,7 @@ if($('#hz-home-featured').length){
   $('.hz-hero__arrow--prev').on('click',function(){go(idx-1);reset();});
   $('.hz-hero__arrow--next').on('click',function(){go(idx+1);reset();});
   $('.hz-hero__dot').on('click',function(){go($(this).index());reset();});
-  $('.hz-hero').on('mouseenter',function(){clearInterval(timer);}).on('mouseleave',function(){reset();});
+  $('.hz-banner').on('mouseenter',function(){clearInterval(timer);}).on('mouseleave',function(){reset();});
   function reset(){clearInterval(timer); timer=setInterval(function(){go(idx+1);},5000);}
   if(slides.length>1)reset();
   // Countdown to Dec 31

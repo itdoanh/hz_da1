@@ -7,5 +7,7 @@ ul{list-style:none}
 button,input,select,textarea{font:inherit}
 button{cursor:pointer}
 h1,h2,h3,h4{font-family:var(--font-heading);color:var(--color-text);line-height:1.3}
+/* Tiêu đề chỉ cho trình đọc màn hình: không chiếm chỗ trong bố cục banner */
+.hz-sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 :focus-visible{outline:3px solid var(--color-accent);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}

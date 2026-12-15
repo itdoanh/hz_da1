@@ -80,12 +80,16 @@ CRUMB=lambda cur:f'<nav class="hz-breadcrumb hz-container" aria-label="Breadcrum
 
 # INDEX
 put('index.html',f'''
-<section class="hz-hero" aria-label="Banner chính">
- <h1 class="hz-sr-only">Nội thất HZ — không gian sống ấm áp, sang trọng</h1>
- <div class="hz-hero__slide is-active"><img class="hz-hero__art" src="assets/images/banners/hero-1.webp" alt="Banner Nội thất HZ: phòng khách hiện đại với sofa gỗ và bàn trà"></div>
- <div class="hz-hero__slide"><img class="hz-hero__art" src="assets/images/banners/hero-2.webp" alt="Banner Nội Thất Tân Cổ Điển HZ: không gian phòng khách gỗ chạm khắc sang trọng"></div>
- <button type="button" class="hz-hero__arrow hz-hero__arrow--prev" aria-label="Banner trước">‹</button><button type="button" class="hz-hero__arrow hz-hero__arrow--next" aria-label="Banner sau">›</button>
- <div class="hz-hero__dots"><button type="button" class="hz-hero__dot is-active" aria-label="Banner 1"></button><button type="button" class="hz-hero__dot" aria-label="Banner 2"></button></div>
+<section class="hz-banner-wrap" aria-label="Banner chính">
+ <div class="hz-container">
+  <div class="hz-banner">
+   <h1 class="hz-sr-only">Nội thất HZ — không gian sống ấm áp, sang trọng</h1>
+   <div class="hz-hero__slide is-active"><img class="hz-hero__art" src="assets/images/banners/hero-1.webp" width="1672" height="941" fetchpriority="high" alt="Banner Nội thất HZ: phòng khách hiện đại với sofa gỗ và bàn trà"></div>
+   <div class="hz-hero__slide"><img class="hz-hero__art" src="assets/images/banners/hero-2.webp" width="1672" height="941" loading="lazy" alt="Banner Nội Thất Tân Cổ Điển HZ: không gian phòng khách gỗ chạm khắc sang trọng"></div>
+   <button type="button" class="hz-hero__arrow hz-hero__arrow--prev" aria-label="Banner trước">‹</button><button type="button" class="hz-hero__arrow hz-hero__arrow--next" aria-label="Banner sau">›</button>
+   <div class="hz-hero__dots"><button type="button" class="hz-hero__dot is-active" aria-label="Banner 1"></button><button type="button" class="hz-hero__dot" aria-label="Banner 2"></button></div>
+  </div>
+ </div>
 </section>
 <div class="hz-container"><div class="hz-trust">
  <div class="hz-trust__item"><span class="hz-trust__icon">🚚</span><div><b>Giao lắp tận nhà</b><span>Miễn phí lắp đặt nội thành</span></div></div>
@@ -123,7 +127,14 @@ put('index.html',f'''
 
 # ABOUT
 put('about.html',f'''{CRUMB('Giới thiệu')}
-<section class="hz-hero"><h1 class="hz-sr-only">Câu chuyện thương hiệu HZ — Nội Thất Tân Cổ Điển</h1><div class="hz-hero__slide is-active"><img class="hz-hero__art" src="assets/images/banners/about-banner.webp" alt="Banner Nội Thất Tân Cổ Điển HZ — xưởng chế tác và không gian sống cao cấp"></div></section>
+<section class="hz-banner-wrap" aria-label="Banner giới thiệu">
+ <div class="hz-container">
+  <div class="hz-banner">
+   <h1 class="hz-sr-only">Câu chuyện thương hiệu HZ — Nội Thất Tân Cổ Điển</h1>
+   <div class="hz-hero__slide is-active"><img class="hz-hero__art" src="assets/images/banners/about-banner.webp" width="1672" height="941" fetchpriority="high" alt="Banner Nội Thất Tân Cổ Điển HZ — xưởng chế tác và không gian sống cao cấp"></div>
+  </div>
+ </div>
+</section>
 <section class="hz-section"><div class="hz-container">
  <div class="hz-about-grid hz-about-grid--3">
   <div class="hz-panel hz-reveal"><h2>🎯 Tầm nhìn</h2><p>Trở thành thương hiệu nội thất tin cậy nhất cho không gian sống Việt, nơi gỗ tự nhiên kể câu chuyện của mỗi gia đình.</p></div>

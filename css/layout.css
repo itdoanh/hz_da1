@@ -45,5 +45,14 @@
 .hz-grid-products{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--space-2)}
 @media(min-width:576px){.hz-grid-products{gap:var(--space-3)}}
 @media(min-width:992px){.hz-grid-products{grid-template-columns:repeat(4,1fr)}}
-@media(max-width:991px){.hz-nav{display:none}.hz-hamburger{display:grid}.hz-search input{width:0;padding:0}.hz-search{display:none}.hz-search-toggle{display:grid}.hz-search.is-open{display:flex;position:absolute;left:16px;right:16px;top:76px;background:#fff;box-shadow:var(--shadow)}.hz-search.is-open input{flex:1;width:auto;padding:10px 16px}.hz-footer__grid{grid-template-columns:1fr 1fr}}
+@media(max-width:991px){.hz-nav{display:none}.hz-hamburger{display:grid}.hz-search input{width:0;padding:0}.hz-search{display:none}.hz-search-toggle{display:grid}.hz-footer__grid{grid-template-columns:1fr 1fr}
+ /* Mobile search: wrap (position:relative để chứa .hz-ac) bị co về 0 khi form display:none, nên KHÔNG neo form absolute theo wrap.
+    Khi mở, chính wrap absolute theo header (sticky) trải ngang màn hình, form tĩnh width:100% bên trong, .hz-ac neo theo wrap như desktop. */
+ .hz-search-wrap{position:static}
+ .hz-search-wrap.is-open,.hz-search-wrap:has(>.hz-search.is-open){position:absolute;left:16px;right:16px;top:76px;z-index:120}
+ .hz-search-wrap.is-open .hz-search,.hz-search-wrap:has(>.hz-search.is-open) .hz-search,.hz-search.is-open{display:flex;width:100%;background:#fff;box-shadow:var(--shadow)}
+ .hz-search-wrap.is-open .hz-search input,.hz-search-wrap:has(>.hz-search.is-open) .hz-search input,.hz-search.is-open input{flex:1;width:auto;min-width:0;padding:10px 16px}
+ .hz-search-wrap.is-open .hz-ac,.hz-search-wrap:has(>.hz-search.is-open) .hz-ac{left:0;right:0;top:calc(100% + 8px);min-width:0;width:auto}
+ .hz-search-wrap:not(.is-open):has(>.hz-search:not(.is-open)) .hz-ac{display:none!important}
+}
 @media(max-width:575px){.hz-footer__grid{grid-template-columns:1fr}.hz-section__head{flex-direction:column;align-items:flex-start}}

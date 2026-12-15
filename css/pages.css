@@ -1,21 +1,26 @@
-/* HERO */
-.hz-hero{position:relative;overflow:hidden;background:var(--color-primary);padding:12px 0 40px}
-.hz-hero__slide{display:none;position:relative}
-.hz-hero__slide.is-active{display:block}
-.hz-hero__slide img{width:100%;height:min(560px,68vw);object-fit:cover;object-position:center right;display:block}
-/* Banner có chữ sẵn trong ảnh: giữ tỉ lệ 16:9, không crop chữ, không chèn text/CTA bằng code */
-.hz-hero__slide img.hz-hero__art{display:block;width:100%;height:min(520px,68vw);object-fit:cover;object-position:left top}
+/* BANNER trang chủ + giới thiệu — ảnh có chữ sẵn trong ảnh: hiển thị nguyên vẹn tỉ lệ gốc 1672×941 (height:auto), KHÔNG crop (không object-fit:cover/height cố định), khung nằm trong .hz-container như các section khác */
+.hz-banner-wrap{padding:var(--space-3) 0 var(--space-2)}
+.hz-banner{position:relative;max-width:900px;margin:0 auto;border-radius:16px;overflow:hidden;background:var(--color-cream);box-shadow:var(--shadow-sm)}
+.hz-hero__slide{display:none}
+.hz-hero__slide.is-active{display:block;animation:hzBannerIn .45s ease}
+@keyframes hzBannerIn{from{opacity:0}to{opacity:1}}
+.hz-banner img.hz-hero__art{width:100%;height:auto;display:block}
+.hz-hero__arrow{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:rgba(43,30,23,.5);backdrop-filter:blur(4px);color:#fff;font-size:22px;line-height:1;z-index:3;display:grid;place-items:center;transition:background .2s}
+.hz-hero__arrow:hover{background:var(--color-accent-dark)}
+.hz-hero__arrow--prev{left:12px}.hz-hero__arrow--next{right:12px}
+.hz-hero__dots{position:absolute;left:50%;transform:translateX(-50%);bottom:8px;display:flex;gap:2px;z-index:3}
+.hz-hero__dot{width:28px;height:28px;display:grid;place-items:center;background:transparent;border:0;padding:0}
+.hz-hero__dot::after{content:"";width:10px;height:10px;border-radius:99px;background:rgba(255,255,255,.55);box-shadow:0 1px 4px rgba(43,30,23,.45);transition:width .25s,background .25s}
+.hz-hero__dot.is-active::after{width:26px;background:#fff}
 @media(max-width:640px){.hz-hero__arrow{display:none}}
+/* Lớp hero cũ — chỉ còn promotions.html dùng (.hz-hero__content/.hz-hero__box) */
+.hz-hero{position:relative;overflow:hidden;background:var(--color-bg)}
+.hz-hero__slide img{width:100%;object-fit:cover;display:block}
 .hz-hero__content{position:absolute;inset:0;display:flex;align-items:center;background:linear-gradient(90deg,rgba(43,30,23,.78),rgba(43,30,23,.42) 52%,rgba(43,30,23,.05) 78%);z-index:1}
 .hz-hero__box{background:rgba(30,20,14,.38);backdrop-filter:blur(3px);border-radius:var(--radius);padding:var(--space-3);max-width:620px}
 .hz-hero__box{max-width:620px;color:#fff}
 .hz-hero__box h1{color:#fff;font-size:clamp(30px,5vw,52px);margin-bottom:12px}
 .hz-hero__box p{font-size:18px;color:#F3E9DC;margin-bottom:var(--space-3)}
-.hz-hero__dots{position:absolute;left:50%;transform:translateX(-50%);bottom:16px;display:flex;gap:8px;z-index:3}
-.hz-hero__dot{width:11px;height:11px;border-radius:50%;border:2px solid #fff;background:transparent;padding:0}
-.hz-hero__dot.is-active{background:#fff}
-.hz-hero__arrow{position:absolute;top:50%;transform:translateY(-50%);width:46px;height:46px;border-radius:50%;border:0;background:rgba(255,255,255,.88);font-size:20px;z-index:3}
-.hz-hero__arrow--prev{left:14px}.hz-hero__arrow--next{right:14px}
 .hz-trust{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--space-2);padding:var(--space-3) 0}
 .hz-trust__item{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--color-border);border-radius:var(--radius);padding:var(--space-2)}
 .hz-trust__icon{font-size:26px}
